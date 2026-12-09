@@ -10,13 +10,13 @@
 #   return at day N   last traded price at day N vs launch price
 #   max loss          lowest price in the first 30 days vs launch price
 #   days underwater   days in the first 30 that closed below launch price
-#   pulled within X   a liquidity removal within X of pool creation
+#   pulled within X   a pull (pulls.py) within X of pool creation
 #--------------------------------------------------------------#
 
 # Imports libraries
 import pandas as pd
 
-from config import (CHECKPOINTS, HORIZON_DAYS, PULL_WINDOWS_MIN,
+from config import (CHECKPOINTS, HORIZON_DAYS,
                     ACTIVE_DAY_VOLUME_USD, MIN_CANDLE_VOLUME_USD)
 from discover import parse_ts
 #--------------------------------------------------------------#
@@ -83,7 +83,9 @@ def price_metrics(df, created, now):
     return out
 #--------------------------------------------------------------#
 
-# Liquidity removal metrics from the pool's liquidity events
+# Liquidity add/remove counts from the pool's liquidity events.
+# Any removal counts here; whether it was a pull (>= 50% of the pool's
+# SOL in one transaction) is decided in pulls.py (ADR 0004).
 def liquidity_metrics(events, created, now):
     if events is None:
         return {"liquidity_tracked": False}
@@ -93,33 +95,18 @@ def liquidity_metrics(events, created, now):
         [r for r in rows if r.get("kind") == "remove"],
         key=lambda r: r.get("block_timestamp") or "",
     )
-    age_min = (now - created).total_seconds() / 60
 
     out = {
         "liquidity_tracked": True,
         "liq_adds": sum(r.get("kind") == "add" for r in rows),
         "liq_removes": len(removes),
+        "first_removal_min": None,
+        "removed_usd": sum(float(r.get("volume_in_usd") or 0) for r in removes),
     }
-
     if removes:
-        first = removes[0]
-        first_t = parse_ts(first.get("block_timestamp"))
-        minutes = (first_t - created).total_seconds() / 60 if first_t else None
-
-        out["first_pull_min"] = minutes
-        out["first_pull_wallet"] = first.get("tx_from_address")
-        out["pull_wallets"] = ";".join(sorted({r.get("tx_from_address") or "" for r in removes} - {""}))
-        out["pulled_usd"] = sum(float(r.get("volume_in_usd") or 0) for r in removes)
-    else:
-        minutes = None
-
-    # A window only counts once the pool is old enough to have lived through it
-    for label, window_min in PULL_WINDOWS_MIN.items():
-        if age_min < window_min:
-            out[f"pulled_within_{label}"] = None
-        else:
-            out[f"pulled_within_{label}"] = minutes is not None and minutes <= window_min
-
+        first_t = parse_ts(removes[0].get("block_timestamp"))
+        if first_t:
+            out["first_removal_min"] = (first_t - created).total_seconds() / 60
     return out
 #--------------------------------------------------------------#
 
