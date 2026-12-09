@@ -155,6 +155,26 @@ class SolanaRPC:
             if len(page) < 1000:
                 return
 
+    # Helius getTransactionsForAddress: full parsed transactions, 100 a
+    # page, filtered to succeeded ones with since <= blockTime < until.
+    # Confirmed on the Free plan 2026-12-09; it returns the same
+    # migrations as getSignaturesForAddress + getTransaction, about five
+    # times faster. Pages of a window that has closed are cached.
+    def transactions_between(self, address, since, until):
+        token = None
+        closed = until < time.time() - 3600
+        while True:
+            opts = {"transactionDetails": "full", "limit": 100, "encoding": "jsonParsed",
+                    "maxSupportedTransactionVersion": 1, "sortOrder": "asc",
+                    "filters": {"blockTime": {"gte": since, "lt": until}, "status": "succeeded"}}
+            if token:
+                opts["paginationToken"] = token
+            page = self.call("getTransactionsForAddress", [address, opts], cache=closed)
+            yield from page.get("data") or []
+            token = page.get("paginationToken")
+            if not token or not page.get("data"):
+                return
+
     def account(self, address, encoding="base64"):
         return self.call("getAccountInfo", [address, {"encoding": encoding}])
 

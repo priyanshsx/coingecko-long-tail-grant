@@ -7,27 +7,28 @@ import { dammV2CandidatePools, dammV2Pool, isAddress, pumpswapExpectedPool, solV
 import { pullShare } from "../lib/measure";
 
 const fx = (n: string) => JSON.parse(readFileSync(join(__dirname, "../../tests/fixtures", n), "utf8"));
-const PUMP = fx("pumpswap_graduates.json");
-const DAMM = fx("damm_v2_graduates.json");
-const REM = fx("removal_vaults.json").removals;
+type Obj = Record<string, any>;
+const PUMP = fx("pumpswap_graduates.json") as Record<string, Obj[]>;
+const DAMM = fx("damm_v2_graduates.json") as Record<string, Obj[]>;
+const REM = fx("removal_vaults.json").removals as Obj[];
 
 describe("pump.fun graduate address", () => {
-  it.each(PUMP.graduates_sol)("$pool", (g: any) => expect(pumpswapExpectedPool(g.base)).toBe(g.pool));
-  it.each(PUMP.non_graduates)("not $pool", (g: any) => expect(pumpswapExpectedPool(g.base)).not.toBe(g.pool));
+  it.each(PUMP.graduates_sol)("$pool", (g: Obj) => expect(pumpswapExpectedPool(g.base)).toBe(g.pool));
+  it.each(PUMP.non_graduates)("not $pool", (g: Obj) => expect(pumpswapExpectedPool(g.base)).not.toBe(g.pool));
 });
 
 describe("Meteora graduate address", () => {
-  it.each(DAMM.graduates)("$pool", (g: any) => {
+  it.each(DAMM.graduates)("$pool", (g: Obj) => {
     expect(dammV2Pool(g.config, g.mint_a, g.mint_b)).toBe(g.pool);
     expect(dammV2Pool(g.config, g.mint_b, g.mint_a)).toBe(g.pool);
   });
-  it.each(DAMM.non_graduates)("not $pool", (g: any) => {
+  it.each(DAMM.non_graduates)("not $pool", (g: Obj) => {
     expect(dammV2CandidatePools(g.mint_a).map((c) => c.pool)).not.toContain(g.pool);
   });
 });
 
 describe("pull share on real removals", () => {
-  it.each(REM)("$venue $pool", (r: any) => {
+  it.each(REM)("$venue $pool", (r: Obj) => {
     const vault = solVault(r.venue, r.pool);
     const tx = {
       meta: {

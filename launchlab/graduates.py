@@ -114,33 +114,31 @@ def day_bounds(day):
     return int(start.timestamp()), int((start + timedelta(days=1)).timestamp())
 
 
-# Every graduate on one venue whose migration landed in [since, until)
-def scan(rpc, venue, since, until, configs, workers=8):
+# Every graduate on one venue whose migration landed in [since, until).
+# The range is split into one-day windows per account, fetched in parallel.
+def scan(rpc, venue, since, until, configs, workers=6):
     accounts = [PUMP_MIGRATION_ACCOUNT] if venue == "pumpswap" else configs
-    sigs = []
-    for acct in accounts:
-        sigs += [s for s in rpc.signatures_between(acct, since, until) if not s.get("err")]
-    # A transaction can touch more than one config; keep one copy
-    sigs = list({s["signature"]: s for s in sigs}.values())
-
     parse = parse_pump_migration if venue == "pumpswap" else parse_dbc_migration
-    found, failed = [], []
+    jobs = [(acct, t, min(t + 86400, until)) for acct in accounts for t in range(since, until, 86400)]
 
-    def one(s):
-        tx = rpc.transaction(s["signature"])
-        if tx is None or (tx.get("meta") or {}).get("err") is not None:
-            return s, None
-        return s, parse(tx)
+    def one(job):
+        acct, a, b = job
+        rows, n = [], 0
+        for tx in rpc.transactions_between(acct, a, b):
+            n += 1
+            sig = tx["transaction"]["signatures"][0]
+            for r in parse(tx):
+                rows.append({**r, "block_time": tx["blockTime"], "signature": sig})
+        return rows, n
 
+    found, total = [], 0
     with ThreadPoolExecutor(workers) as pool:
-        for s, rows in pool.map(one, sigs):
-            if rows is None:
-                failed.append(s["signature"])
-                continue
-            for r in rows:
-                found.append({**r, "block_time": s["blockTime"], "signature": s["signature"]})
-
-    return found, {"signatures": len(sigs), "tx_missing": len(failed)}
+        for rows, n in pool.map(one, jobs):
+            found += rows
+            total += n
+    # A transaction can touch more than one config; keep one copy
+    found = list({(g["signature"], g["pool"]): g for g in found}.values())
+    return found, {"transactions": total, "tx_missing": 0}
 #--------------------------------------------------------------#
 
 # Address check and quote filter. Returns (kept, counts, failures).
@@ -235,7 +233,7 @@ def build_days(rpc, venue, days, configs):
     per_day = defaultdict(list)
     for g in found:
         per_day[datetime.fromtimestamp(g["block_time"], timezone.utc).date()].append(g)
-    print(f"{venue}: {stats['signatures']} signatures, {stats['tx_missing']} transactions missing", flush=True)
+    print(f"{venue}: {stats['transactions']} transactions", flush=True)
 
     out = {}
     for day in missing:

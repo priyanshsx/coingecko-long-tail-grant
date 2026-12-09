@@ -48,14 +48,15 @@ def reference(venue, ages, pools, sha):
     va = ages[(ages["venue"] == venue) & ages["pool"].isin(index)]
 
     by_age = {str(a): [] for a in range(HORIZON_DAYS + 1)}
-    for r in va.itertuples(index=False):
-        by_age[str(int(r.age))].append([index[r.pool]] + [num(getattr(r, f)) for f in FIGURES])
+    # to_dict, not itertuples: "return" is a Python keyword and gets renamed
+    for r in va.to_dict("records"):
+        by_age[str(int(r["age"]))].append([index[r["pool"]]] + [num(r[f]) for f in FIGURES])
 
     outcomes = [[None, None] for _ in index]
     for n, k in ((15, 0), (30, 1)):
         at = va[va["age"] == n]
-        for r in at.itertuples(index=False):
-            outcomes[index[r.pool]][k] = 0 if bool(r.active) else 1
+        for r in at.to_dict("records"):
+            outcomes[index[r["pool"]]][k] = 0 if bool(r["active"]) else 1
 
     return {
         "venue": venue,

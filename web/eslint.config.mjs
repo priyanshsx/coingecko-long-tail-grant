@@ -5,6 +5,11 @@ import nextTs from "eslint-config-next/typescript";
 const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
+  {
+    // CoinGecko and RPC responses are untyped external JSON, read defensively
+    // with optional chaining; `any` is allowed but flagged.
+    rules: { "@typescript-eslint/no-explicit-any": "warn" },
+  },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:
