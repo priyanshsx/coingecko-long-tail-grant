@@ -1,6 +1,6 @@
 {
  "checked_at": "2026-12-09T15:36:04Z",
- "source": "DAMM v2 InitializePool CPIs in DBC MigrationDammV2 transactions, from signatures of each config",
+ "source": "DAMM v2 InitializePool CPIs in DBC MigrationDammV2 transactions, from signatures of each config; config A8gMrE... graduates come from initialize_pool_with_dynamic_config (21 accounts)",
  "graduates": [
   {
    "pool": "G5AQhd2oAKAzkp1uURcNkBZx6h3EsGJtB7wFAyzBmjTp",
@@ -144,6 +144,54 @@
    "mint_b": "So11111111111111111111111111111111111111112",
    "config": "Hv8Lmzmnju6m7kcokVKvwqz7QPmdX9XfKjJsXz8RXcjp",
    "block_time": 1796753187,
+   "sol": true
+  },
+  {
+   "pool": "2TPa4cSMaGzVCpXHhbUHioBs4CYgJaiC9e2ecPoKJp4V",
+   "mint_a": "5eRYwqW4Z1kGMZRamEEUcjGTagNhB8DFZPAZ6U3HCjtg",
+   "mint_b": "So11111111111111111111111111111111111111112",
+   "config": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+   "block_time": 1796688067,
+   "sol": true
+  },
+  {
+   "pool": "6c4jmMiYAPrSrjiZC4y5km7wmcQ6C635aoQMuWiYvr5B",
+   "mint_a": "E8WGGWHiqgsfQwYGG3x8DZTnHE9QbThBiHHzMQ6ta2T3",
+   "mint_b": "So11111111111111111111111111111111111111112",
+   "config": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+   "block_time": 1796688067,
+   "sol": true
+  },
+  {
+   "pool": "AU8ZM4S8SBv88gfg1yD9fX9zCc33JsGzpvMe619Ebfdb",
+   "mint_a": "EcxDQPm3JnrSBkWiJuEEMxQGSCcN1R1CYkHHHSEdWJxe",
+   "mint_b": "So11111111111111111111111111111111111111112",
+   "config": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+   "block_time": 1796688138,
+   "sol": true
+  },
+  {
+   "pool": "6Q9mLrW5Ejv6gWuJV7vqfdQVaCX1FzkaVPEPNzshTMH4",
+   "mint_a": "BdxU4L6P5Eb1hkL1cFNZyJ66m1U38fZ4MVf4Uvr4CvK8",
+   "mint_b": "So11111111111111111111111111111111111111112",
+   "config": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+   "block_time": 1796688170,
+   "sol": true
+  },
+  {
+   "pool": "FREhKvh3JmpTTya6KzR3axPBB2TinXrPSXeB5DzkuhbR",
+   "mint_a": "AamQWfwB2QtbiHSmU8WvVdrPB7mHt9dzVFYeZJxGAoWY",
+   "mint_b": "So11111111111111111111111111111111111111112",
+   "config": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+   "block_time": 1796688225,
+   "sol": true
+  },
+  {
+   "pool": "5xMKYsoCpudmc9GpaFppNoLjYyCMM3QimaFPqyxGhkhB",
+   "mint_a": "GyvXX8pKSq3ZpXEyvAdWCvinDaTomEMyZAVvMKCSA34g",
+   "mint_b": "So11111111111111111111111111111111111111112",
+   "config": "A8gMrEPJkacWkcb3DGwtJwTe16HktSEfvwtuDh2MCtck",
+   "block_time": 1796688337,
    "sol": true
   }
  ],

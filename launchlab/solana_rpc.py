@@ -12,6 +12,7 @@
 # Imports libraries
 import hashlib
 import json
+import threading
 import time
 
 import requests
@@ -50,16 +51,19 @@ class SolanaRPC:
         self.calls = 0
         self.cache_hits = 0
         self._last = 0.0
+        self._lock = threading.Lock()
         RPC_CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
     #----------------------------------------------------------#
 
-    # Waits so that requests stay under the plan's rate
+    # Waits so that requests stay under the plan's rate, across threads
     def _pace(self):
-        wait = RPC_MIN_INTERVAL_S - (time.monotonic() - self._last)
+        with self._lock:
+            slot = max(time.monotonic(), self._last + RPC_MIN_INTERVAL_S)
+            self._last = slot
+        wait = slot - time.monotonic()
         if wait > 0:
             time.sleep(wait)
-        self._last = time.monotonic()
 
     # Sends one JSON-RPC request, retrying on rate limits and server errors
     def _request(self, method, params):
