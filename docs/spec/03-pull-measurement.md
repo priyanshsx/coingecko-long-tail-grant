@@ -36,5 +36,8 @@ A pool only counts toward a window once it is old enough to have lived through i
 
 ## Unverified
 
-- **How to identify the pool's SOL account.** The likely way is: owner == pool address, mint == wSOL. Confirm it on 5 PumpSwap and 5 DAMM v2 removal transactions and save them as fixtures before coding against it. If the owner isn't the pool, read the vault address from the decoded pool account instead.
+- ~~How to identify the pool's SOL account.~~ **Confirmed on 6 PumpSwap and 6 DAMM v2 removals (2026-12-09, `tests/fixtures/removal_vaults.json`):**
+  - PumpSwap: the pool's wSOL associated token account. Its owner is the pool.
+  - DAMM v2: `PDA(["token_vault", wSOL, pool], DAMM v2 program)`. Its owner is the DAMM v2 pool authority `HLnpSz…`, which every pool shares, so an owner test would not work.
+  - In every case, pre minus post equals CoinGecko's `quote_token_amount` exactly.
 - Whether `tx_from_address` is always the wallet that received the liquidity. It's the transaction sender, which may be a bot acting for someone else.

@@ -17,4 +17,5 @@ The graduate list, pull shares and wallet balances need past transactions (`getS
 ## Consequences
 
 - The pipeline is limited to 10 requests a second, so a full 35-day build takes about an hour of RPC time.
-- Whether Helius's `getTransactionsForAddress` is available on the free plan is unverified. The design uses only the standard RPC methods.
+- **Update 2026-12-09:** Helius's `getTransactionsForAddress` works on the Free plan. It returns full parsed transactions, 100 a page, filtered by block time and status. On 2026-12-08 it gave the same migrations as `getSignaturesForAddress` + `getTransaction` for both venues (733 and 1,777), about five times faster, so `graduates.py` uses it. Measured throughput on single `getTransaction` calls was about 5 a second, not 10.
+- While the pipeline runs, it uses the whole rate limit. A lookup on the same key then gets `429`. Use a separate Helius key for the Vercel functions.

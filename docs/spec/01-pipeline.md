@@ -64,6 +64,12 @@ Unchanged: checkpoints 1/7/15/30, the 30-day horizon, the $500 activity threshol
 | Helius: pull shares | 1 credit per removal event |
 | CoinGecko | ~3,400 pools × ~4 calls ≈ 14k calls, well within 500k a month at a 500/min limit |
 
+## Decided while building (2026-12-09, for review)
+
+- **Non-graduate sample:** 2 pools per UTC hour of creation, by ascending SHA-256 of the pool address, the same rule as ADR 0003. The candidates are pools captured within 48h whose name ends in "/ SOL" and that fail the graduate check. The quote is then confirmed from the candle response. About 3,000 such pools a day are captured, too many to measure all of them.
+- **Per-age figures** (`ages.csv`, `metrics.age_figures`): age d describes the pool at the end of day d. Day 0 includes the hour the pool was created in, because candles are stamped at the start of their hour. Holders at age d is the latest reading at or before the end of day d.
+- **Inactive by day N** (base rates) means not active on day N, known once the pool has completed day N.
+
 ## Unverified
 
 - Whether CoinGecko still serves candles and liquidity events by address for pools it no longer lists. **Blocks ADR 0002.** Test with `tools/check_retention.py`.
