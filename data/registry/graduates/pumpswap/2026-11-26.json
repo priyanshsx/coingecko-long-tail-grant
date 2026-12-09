@@ -1,0 +1,447 @@
+{
+ "venue": "pumpswap",
+ "launch_date": "2026-11-26",
+ "built_at": "2026-12-09T16:12:54Z",
+ "counts": {
+  "graduations": 806,
+  "excluded_non_sol": 119,
+  "failed_check": 0,
+  "sol_graduates": 687,
+  "sampled": 48
+ },
+ "failures": [],
+ "sample": [
+  {
+   "pool": "4DC2kuPXiLniYQtSv7YoaBdBRuELsJFFHKELSFRX4RiZ",
+   "base": "9XNF68dxEMZoxAdgeZ49JxTQasyaXzqaHzDBd31Fpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795651756,
+   "signature": "3D32vP6AM35vgS2ANu1oWWa8azR5Z74NMtqyeLdsoqfTMLNRYGvoxZdmTizowGc43XQPe8kCYnVs5KKdEKfkV1rW",
+   "created_at": "2026-11-26T00:09:16Z",
+   "address_sha256": "03c17fbb9568c947fa8bf2219e95ebb7c1752e17eccf857b06995dd5652c55a9"
+  },
+  {
+   "pool": "F3NH9P8unmFVe8S8df7MruzUZQjAvWmZAWcNWZx46Qhg",
+   "base": "FDwyyB3g8ZcNyFt33rTBFh6bgn7sdtr7cq6QCoPypump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795653814,
+   "signature": "28LdVEwCuRw15nvxDHPqmTCikKAcnogdQru7S6u7WA2WnHiphdBLZhTsAWjFKQSgoQkkUvEhMoxwbGToz9VnLuga",
+   "created_at": "2026-11-26T00:43:34Z",
+   "address_sha256": "0aaa3eb9a121e99e594656c7ddde7ba0982a9046b285cb3fa771e88311b0bfd2"
+  },
+  {
+   "pool": "FT8qvqe4YamfdrAr4RA8arFvsWnecVk56cdnKw4qaUoq",
+   "base": "4GScEjAfj8eEyKQeD7quFRFBXmgUPBGC5NAmeJjipump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795657916,
+   "signature": "2VLpoYG9E2aDAb28yNQ9FhLQ8v8RjoUEpJ49hxr6GLmELGH2KohPeZPiAoRBuEceifZCrwEriyUpnyhZjJhfMnut",
+   "created_at": "2026-11-26T01:51:56Z",
+   "address_sha256": "00d03c52aa3be1a3a5eb2daf6c7d66fd6739d8bd93ac78ca84e2e4ba14e9070c"
+  },
+  {
+   "pool": "8atQjyEUYgG52eMR9MBsBGPjerJvqtCgkDGo9V3ti1Bd",
+   "base": "8HEMEDhrTD3t7YMZ7w1GVSzRT2wShvM6JhpKZoSGpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795656992,
+   "signature": "xx6bjQMRHu1qbZLkat2zfF4pUpEcejuqeq8fWamsLFdvXzc5xFXUVS6PXB5fATgqQwemEnkQEdfqSCLZPwf2J9B",
+   "created_at": "2026-11-26T01:36:32Z",
+   "address_sha256": "0d0edb22f8ad64cb599bafe40286f1d301743a054a58679f83286a3d64d86078"
+  },
+  {
+   "pool": "eqUmzyGTkttSiV5975TVgfTEWQxMzc7kuEkbzZ6qyau",
+   "base": "9p61PNUZryWrfhUE7cH7rfu7wBP24TJxzvkgX4d7pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795660282,
+   "signature": "5q2Y4P6XhTW997jsAiSPcXSVcuXxqrsqZ8ouJAPhAqkDBsbnaKx1FC82bW8XNUXPujE36RkukexNgZjdPAh9H1pf",
+   "created_at": "2026-11-26T02:31:22Z",
+   "address_sha256": "07136bdd83198e1ad519e7c93cec25b40084bd7f884c9cea7b81446450d9cda4"
+  },
+  {
+   "pool": "HHuToc2HwhG7NJppcq8XQ3TafJUBCCAxuAtx52LTx7tP",
+   "base": "672adgXh3xEHBt2DgUAVBCbBsbcGzDm5Um58fNWBpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795659128,
+   "signature": "5GzrB147wzVJZv4VW9vw7375u3rNzTpnGUXAowWxyDhfu9DpFBXC7pAakeidBMe2MPWY3GBN2xcBH9mYBKK98EuE",
+   "created_at": "2026-11-26T02:12:08Z",
+   "address_sha256": "1dc33a5ef48f5de3cc1f4dd757f4016a3bb34150b06a34f0822b125eff047c79"
+  },
+  {
+   "pool": "EQuRKn6vejsu2kv6ZcPftrbZmSfRAZumRRfNVnJLuHpT",
+   "base": "HAVbDao9NE8JYmyV97AJrKvf5dtYZqcwPrr8BX2jpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795664513,
+   "signature": "4w6KzaNs3Y45BcbYy8hd7tXGK9jyCyDPvXspSZfLT6uwqzuuVwwV8S9co1vNeGS3ewYes4fjNvs4y7fNeCb3maJE",
+   "created_at": "2026-11-26T03:41:53Z",
+   "address_sha256": "020a9dfa30502db8b7f5caaf1e6e9b7645337c035d4b12fe813558a8d3f9ecb1"
+  },
+  {
+   "pool": "4qH2FLZQ6FkB5J1FmnvcF7CEw9wzaeUAec8sh7tPHZd1",
+   "base": "DaaMHAPMRbu74rfi8iMphzAVcSmXBhb7F71AqrMYpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795662195,
+   "signature": "36dqTWfimesJGJraGcvv5h8Cxiy4k1UdN3VSeXAbvFBziUMFrZb9QUJvjZQvpX16KSPLR1NzUafw9uAMfNdYnyZx",
+   "created_at": "2026-11-26T03:03:15Z",
+   "address_sha256": "3658b14978d9579ddbe785970d23bbe2bcd04c1a5a5bb39b6d8dcbcc2887c542"
+  },
+  {
+   "pool": "9q98F6nWBwthC83mTr2WRVFY9ZB2z45QNasEsxy8sZaV",
+   "base": "ChFvaeEZqmcRMJDt3KfY9NuTBzbuVXzsiwrP3mN5pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795668023,
+   "signature": "4ieAmgmtQ7Q3QS2YLtqVUNp3ztdYPZyUKG81Mo6GMydK6BP9ST3VEJcjkyE52Ps4NhjYztmh8ECJZHCquTqigjNw",
+   "created_at": "2026-11-26T04:40:23Z",
+   "address_sha256": "046539acbe940d5d511df4ce9ab6f85f8a7faac9c9f2f31e4e4a8d57f82ddc0e"
+  },
+  {
+   "pool": "7svYXKgHBJeHVLm3qpHPD6wY6Z7GDH2dKaA3FyC14KgD",
+   "base": "XY5WnBs9GBN51ayWbiaSKmiwk5ZqKoFh9enHXuPpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795665943,
+   "signature": "5FErD6ckLKa15Px7xXWnJCrLP3Gmf4c5WExfpoDoof17QaXc2buiyh3feXWNBYSmPcyW7yheSLy5P3Fk6Ty61aTr",
+   "created_at": "2026-11-26T04:05:43Z",
+   "address_sha256": "146bbea8702442ddbf50c89abf0b0a0c22ff46cda2234d45c684bd131c341abc"
+  },
+  {
+   "pool": "42e7XfmA1mA5XZ9Mki2qJuXpDaExNdDkYzvwz4z3Wj3N",
+   "base": "FoxZ7vdSQvcZgZ9gaaWPuQe2GLrCRSDvtk9QJkkjpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795671242,
+   "signature": "jxictYnH5WymFRDzyuhZydBtqvocj1SS7wndrNZGBWd27w7aRgNBhRFdTBkx31EEiN1s4Mvq2XXEwgQ7iFsvunT",
+   "created_at": "2026-11-26T05:34:02Z",
+   "address_sha256": "01f532f7bed235fe9917c1be4a759f85c13192504e59049d56aa8cd319f22d10"
+  },
+  {
+   "pool": "DLCMm1UzoMtHQgFz5URWQD7LKG6tJv4wEDdGY2XSJYzb",
+   "base": "pC4WQuWeXaMDAMGpv4YrMJ8pcfX5pP9msYoZep2pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795671101,
+   "signature": "mUYcFFdkwzYCFSyUCSqz5icSUwDf548VVKf7aYvoY8PqS1wWzYg2akizoQNdxeqGCUSKhF3mbDAGxvnXFRdkMb8",
+   "created_at": "2026-11-26T05:31:41Z",
+   "address_sha256": "060b9cd1468d7e4884ed6f6f85cae1fe1c1902be28fdb47d47b2ab97557f21d1"
+  },
+  {
+   "pool": "CZ57AQDCDQxJSb97aivkt7e6gibFcX7s97vFFRLJpZom",
+   "base": "25u8kEVSiMAMGtJ1GQ2wuJeerckzpkBhEZhGjZGVpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795675969,
+   "signature": "3eg5La6kqThFzpPJveTzb8wY7yohfSM5Kpbe3G6PnDMkZe3YXKUeuwuPSPLDHi1ujs9th8Yri9cG5dEEpucKPE2B",
+   "created_at": "2026-11-26T06:52:49Z",
+   "address_sha256": "076f3ae55eb5f5c80f3f017cbec2dc58fcaea627ae6080fbb53239077414d71c"
+  },
+  {
+   "pool": "Avou5FBGP7KU9iCiycXU2cLPGkuGyP813vPoJyvngtKS",
+   "base": "DYKzUfMhug8j3Begn8gm2LkpYLXvJL33JnCn1DCZpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795674731,
+   "signature": "3t28KrwBgPcLJZmTGyTtD8g4KwAWJgLcjsYQv7FAcuVSESQpchG6yzcVztnNZVQ5UjKJvkmqFYmk9u6oESmggtTx",
+   "created_at": "2026-11-26T06:32:11Z",
+   "address_sha256": "27400b6fd562aa2fcd84d487ac5a520ecdd9359384491400407dcadd9f1621ed"
+  },
+  {
+   "pool": "8RZLMcwt3YJpQkjxxMyhFn8vAAQ9czHmQvrH6NnwsHRv",
+   "base": "B4nbyiK11LioXpcs7htExSZb1ZmPnNe8ieC4hpvmpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795678423,
+   "signature": "5PGf4UHpnx2cbuywdX6x7baReFKvYSz9k3MVixooSuXXepEyCX6nA2PTfrUftdy2LecGsuYWNH1q6TRW2aeXyKqd",
+   "created_at": "2026-11-26T07:33:43Z",
+   "address_sha256": "03bd15fd908d60338358e7d869386f2813eeba283101e1d027650db212287e9a"
+  },
+  {
+   "pool": "G9XYLkMnjsT46NkkeUUzL9qf3B7eYSeq31GuAcVZf4Jg",
+   "base": "8pbTCQ4gBgNYaviGC1Bi6TxNQAScHyTQ1UjTxwZYpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795678214,
+   "signature": "5fYJ9Wmg5Pn4iJpmy5qY7eX6r3k68C47c2BuBmLPMTbdK1oosjuePv5P2SFNcnXmw75yw3Q3rSpdCSoJPs7pAx8U",
+   "created_at": "2026-11-26T07:30:14Z",
+   "address_sha256": "05eeed7f6a3aecdd7803bd926bcf264a1708894b4ea0b59acd22187d6abc4daf"
+  },
+  {
+   "pool": "DngUrS1Q7UPan5GBCVqa2ihyfHsiizfeWxawwjs32vHP",
+   "base": "EGiRRwVAKQrD8gk7e4hNyPCRormANKiNo5uKtY46pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795682740,
+   "signature": "3br5BzesETbWVa6Zz6F8vUQaYbnFwckuhWrjfBoeE2D69bNnE4fiGcgGEFYEALN6iGnQcWtEPb33BEZQq6UQMwyM",
+   "created_at": "2026-11-26T08:45:40Z",
+   "address_sha256": "09c49198fd8b5ae971b9ee3fb8930a6ce2614eb679a55a9f50477cb58697ff96"
+  },
+  {
+   "pool": "2JwH2pNMdePcu3V4KvnMf3pdLqXcX5T3X2FCDSGqzqBQ",
+   "base": "28iZ2axBtH4h38FgtDDXRb7h8uvpDVtz9MDaqSMbpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795680069,
+   "signature": "4ZDJjCdWeZ1weAaaQyeUSWty912aS6VQ43J5DNRvFDyLfzP6pFWJUq3yExBFysgTCCmNuuCik78kvq2b33gExfLZ",
+   "created_at": "2026-11-26T08:01:09Z",
+   "address_sha256": "0ea518ee4df9a8de0adf83d1add75cce0c5d2103759d2830c75e3de099997474"
+  },
+  {
+   "pool": "66uFfhV94LLuv6QB8QAFRkDxxPCFYrJhkX4yLXrQZQKQ",
+   "base": "84ShfjQMGtb2vZNhnHyRrgnD9QoaVLumm87iiYhZpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795684459,
+   "signature": "524dsDeVo8nk3MiPj51v1rWHrJhoaS4LsmCjVxfSq8scBqoghCFCstNQvKBUJqp6BcnQKEsumXvuHMpCD7NiGYKM",
+   "created_at": "2026-11-26T09:14:19Z",
+   "address_sha256": "070770ddf25353d68d264b63df981c8873ae47fadde193a21a4024060473824a"
+  },
+  {
+   "pool": "CtC4XY4XAZmeoL9uBLTx2479K13zUB3XKJL3bFRvV9LW",
+   "base": "67QukvqWpwb29zBxvJpwyRY7wQnCq8T9vaAcSRCBpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795683953,
+   "signature": "2gMWSnoxvsP5aKiL27UN8DLNzjgDHDMwutZLZHEuWmgfvUWNtZqEqr6mckKDRnND5wKd5wQuLFFY5Nfgtgt2vTTB",
+   "created_at": "2026-11-26T09:05:53Z",
+   "address_sha256": "0a1437252b3cbddf4696af510038de83d2c5fb6a2ec9ac81daa28dd3b22745e5"
+  },
+  {
+   "pool": "Bgn9Wz33JFeoaa3mrJ5GRZsW4R5ji5QmKSjoDqdDEwv9",
+   "base": "5jxR88PJMBokD3PSNCES7Ui3TmuDJhoQcKcg9ZXcpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795689575,
+   "signature": "51rKDMB5M1MxCfFx7ktLPuuS2RKKNqejqzvmofx9Lro2eDSwVKH3p8aXakSqS9de75m2syveJR7Sk3b8zBXybby5",
+   "created_at": "2026-11-26T10:39:35Z",
+   "address_sha256": "05985f0502d937893430fbb28044553fb01ceb695f8b255a729cf06b0f59aad7"
+  },
+  {
+   "pool": "AFeFXmRb6KahgvvC6X42EeCRXrqsG2M2Sos5YdKoxtZU",
+   "base": "HzJt8k6Er6H8yBrrg17qhCJQMRqZfTcUhzp1bnJNpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795689178,
+   "signature": "4immz7NDF8eQNBzLweLk7fDmjoVQhQebPcNBxJeUCJaqMWUvAogyMRxcK8Q3MV8JKjme2RfohvkGKNymfk2YZP89",
+   "created_at": "2026-11-26T10:32:58Z",
+   "address_sha256": "1e6eee9395a4a7585fac1640381cdf3a3241bd2506d7db610833a2f25683082b"
+  },
+  {
+   "pool": "E8nNf1MAbFzyLEB7iqs8jX8AXVchzUb8u9uKco7yMwPG",
+   "base": "AJZtVLgzLtbVphE35kLMHZe8gmQXVSBKv3qdyKDWpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795690947,
+   "signature": "5Grr6WzaReLVXbyHVVwujSkQqvUuLjFjGHt2o2JwCNtEVcC2EvfBi6XNUTJ1gcimUcYMNyYPid5h7Dcr23pbjxAr",
+   "created_at": "2026-11-26T11:02:27Z",
+   "address_sha256": "008343744f4756ff5a16d2b1e2b3165b23abf64dfe68749519cfeef0926de002"
+  },
+  {
+   "pool": "DngndgxzHFP83ep32131HyFXb2w2E8q6VUaY9ANunrwk",
+   "base": "JBbjTmLDj4xnSbqYG7wWpakQEXAMN9yucN6hHJv3pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795693274,
+   "signature": "3w61JRehF3tKzyE9es2fPSBYsm2R1UBoNf3yu8Xer3VTmySs4PoDjibN2vp1pkek2sb7j2GMMVERSDbPFB2Fcxg6",
+   "created_at": "2026-11-26T11:41:14Z",
+   "address_sha256": "17c286ba17fcfe299014f914666d45d19f99ff50bd95ce07c775b4b345cc5532"
+  },
+  {
+   "pool": "BiqQ5t7NaTfM66oXCGV4goSwooc4Jibue24g9fVbiu8a",
+   "base": "EZZQw2EABejgY8XpZqN84Guq9EdF1VKhUyXNCqKopump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795696192,
+   "signature": "3mUTuDBaDv55srrKEczqTTNtsQQSKfDZ39u4mdX8jaAHGQZPMrPQzr5SBAipjAsYe7UwheL2fkgrnKhTTGjrJzrk",
+   "created_at": "2026-11-26T12:29:52Z",
+   "address_sha256": "0e42bf3822d3c229b62ec686bb6057910c952cb9592ab09b664ece60b3d92ab6"
+  },
+  {
+   "pool": "HkCs1PsRUaGgCUdDEwAQVcBARHFzhZ2siNMVVQLJAqKd",
+   "base": "7zFhiLEeDSWGKDtgQqccJa4w6Ph59fywkDKu36jipump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795696796,
+   "signature": "4WzHs9pyCwLtYccCBgFLGqyYkZrT49NUVTKCpQEo64SxTP66eUd53N9ZdaDueV7cHJiPGhFd5uVMwaPSDrugHYgd",
+   "created_at": "2026-11-26T12:39:56Z",
+   "address_sha256": "129bc2be9f9f03ed419ec4bb5ed23665cfdb0ebe0073ea003eabb3fdbb53e1f2"
+  },
+  {
+   "pool": "H1RQBQKv8fJKhNa6i4RNm7JJ397DP6n6gBj7f22J7fDE",
+   "base": "9fGGJvT4pFAhqwyhmWp932tMmzYCEjuxWDpmtS64pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795700000,
+   "signature": "5H2x5q56vgBQE2BBmvaNyjRTYGiMCLaiUvosXQ9ZzQSscXgapJTPzmMDyEFQFpQS16Ss3of4nW8JvRpcrg1ZzXWP",
+   "created_at": "2026-11-26T13:33:20Z",
+   "address_sha256": "0f61771c5d7f3aabf4d4d413046048880d71dd5872f995e7735e53a25c58abf0"
+  },
+  {
+   "pool": "Gh4uPiDXoj73jEaJq4gG1GpHWwMihB7MYaDQhxiYQwHk",
+   "base": "DCRBawVJ7NAGPaFgPmd12Htwez2SJBqJLW4NC9tUpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795701561,
+   "signature": "5R32aGRp7aAr1siJrFnakAL5Ds6uHPWp4FvhZ7qWowYtwFYJv6PrKtwmyFT8JEk9mKLLn36ATRgNq3auLwq22KKz",
+   "created_at": "2026-11-26T13:59:21Z",
+   "address_sha256": "15c3ef0a368622df4b8cd0716be2440b989ada97b70cd46a158316052a85404c"
+  },
+  {
+   "pool": "6pXRgyjnVE4ZzrkEus5QGyFutraxoFrTDYk1SfKNDUPv",
+   "base": "G6MgKXoipc6KhWyhxSqhmpTRwPJWnjsCK6WBpA69pump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795702988,
+   "signature": "649uBa569wFbaqTzVkHhCjn3H5gAjRdnkPuj6GH7uNV6uk2t3YvNL1PUmPTbkmVFFfeE4aM8oFaCcnNC8zgDqrDA",
+   "created_at": "2026-11-26T14:23:08Z",
+   "address_sha256": "017873e2225b9a22ad75cb6e5a4c5aef09155995407f392f3c2204b4b91c5637"
+  },
+  {
+   "pool": "E8HxKawM6HMkkzLicFYKL686qtFB5CTBJoQ3KNHTJ6Ee",
+   "base": "8XefdyFEBBLwvEWpGZqLmBDR9TmDeon1aLy16x2ipump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795704698,
+   "signature": "37631spfdaZEW7JYwDUnAgZcPqAauaUWsgt8XsEobyCbwWgLEcCBY7tAJKc1kS8sUowCQ86jy7dsYkKL8Hg4Wja9",
+   "created_at": "2026-11-26T14:51:38Z",
+   "address_sha256": "0fd218846631644f54a78a3f413ee61bc99d8ab7f63716afb28b2028ec39671b"
+  },
+  {
+   "pool": "EPPsLag2S6hJF4vtxczzbRVpNbSPoSNFt3Cm8M9rw96X",
+   "base": "CEn6mPbimtWHYbQbfX45bfxQMmiaQm9QMrymTMwXE28P",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795708460,
+   "signature": "ciKN2vx9fussLn4z3heSs18cmVm8HiS1qss5mKC6w2FAfv72pDFAtBAFdog3L3xvPMCq7rVTUMCi3D5E4YbZT3n",
+   "created_at": "2026-11-26T15:54:20Z",
+   "address_sha256": "1c3ff638793a35a2d2c1f40f72916ab2778f980d7a5ab4820e7292288a13637f"
+  },
+  {
+   "pool": "FKsoJxyVzu4a3m2eQk26p1P6hqcnm5Q6MBzkDni6Z4a9",
+   "base": "FpwA7KWG9HCk2NSzitDSf7hXKmLfEd1JxTmsn8CFpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795707687,
+   "signature": "31MsHo1fE32c8NPtBrJtpeqMtDpmxnv9Dsfd2wo7H9xmnoyfLDtDSu67UA13D3UP7bShHVkNYY3LYb6esCnfACkW",
+   "created_at": "2026-11-26T15:41:27Z",
+   "address_sha256": "23833376a5cc9402687cf696e9f6f162ec35f3c2fdc6d4819670fe67dfc991af"
+  },
+  {
+   "pool": "6ffZFQcNTGScyPErX7qNp8U5Kaz9Jb7QT5WzoYFqSHWg",
+   "base": "6tMxgWnpVGZgKwjXHYbrDKWDZM2RSPEc8DLkgagLpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795710189,
+   "signature": "545GPXEWy17P1P8PttVTG3MYSjvJ5p7jfaroGQDsLFzh86tyLMFePGhRT3WHFbvAgfRWGGkGy2p8jNu8MtjGTUKh",
+   "created_at": "2026-11-26T16:23:09Z",
+   "address_sha256": "0037c5654af92621095cbc695d9bc925f57bbc000cab7a5a87790539b22c757a"
+  },
+  {
+   "pool": "3DxZH5hchQysQoGqgfVTHKV6b64QkCZjyPE14WaEnp9E",
+   "base": "8m2igZ9JDKyHsioHvVz4bNmBEee99vc9XJKEfs4xpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795712280,
+   "signature": "4poPbwTDvCuRz7z9gwdnjKMwshytJQqVJmTfcW3Uk7iMyzd6se7qo2uoidgA7oxxGkCUxbuPvDM4bGfn6JgCdUtz",
+   "created_at": "2026-11-26T16:58:00Z",
+   "address_sha256": "008d5be7217c76e379f59e91b47468cc4549b801eb33cade457c42475a78551f"
+  },
+  {
+   "pool": "67toZHBhoMydnHcQj12MZDJ5KdzPBWeVBvJfwBRZ5Zpm",
+   "base": "JhCxUeVy4JC8JpcYfTj9FYRmcsMPC4aSXJVQdJApump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795714681,
+   "signature": "3jK374cjcmbpSWjiykoWZXZLj3LZmhSnN72P5WdHUkSHHrAPRRR2zDMLsZJq62i3w9UD7aPkMsK55Ur9BmUMc92U",
+   "created_at": "2026-11-26T17:38:01Z",
+   "address_sha256": "020477e7c8af8709e4a10ef5192ac66752f87f272e59c56757abd2875f0c379c"
+  },
+  {
+   "pool": "3g8mZNcdK2j6nNLPjw4tBxqJLXm92QmZMJaViBx1oMUj",
+   "base": "7UEjQsHnwJcHFDzCLVomvpwYWvnS7qzsXJppc8zwpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795712594,
+   "signature": "5k2gN3todfsDQLFmec5SHX8DbbJMo7gbUnbasqtnc8Fawo2WFceoR9mBgZLda6UUboJE1bRjfHiFskmphU21JZVe",
+   "created_at": "2026-11-26T17:03:14Z",
+   "address_sha256": "0342f363c71540cf8eb582e4fedfdfc4c395c5f948a8b8f88f95fb7a292a1d53"
+  },
+  {
+   "pool": "FWnfQZA5NEs7JbHkbrTQZChEVJPtqRC6P2bBpTqH9hkm",
+   "base": "5XVtumaJoc6XcN5cyBdNNCzDuHxutX71ssAdZJRBpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795716895,
+   "signature": "4dkngvRhXRXeVneYE9wmnxFvhEfrjQu6MyDkfAe3j7cbbm9hjiwtTZn5J8djAX8bStoDiT4vCuyoUbJckGKUo5vQ",
+   "created_at": "2026-11-26T18:14:55Z",
+   "address_sha256": "02acce31297fef2897fda3a71676b4d4aa1e353283982bc7efb03a7a651f6fd2"
+  },
+  {
+   "pool": "66rXNRCX3fydneLmTGT6HJjwah7GoVTxtnDxHx8xR1cT",
+   "base": "DyHYbb4qmBoRtkgxmgaqiYHLoFXCCWLUBys4LMPFpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795719030,
+   "signature": "3Nfw7t9Q7ZjGBw8W77vazoZoFLWG43kdxqpzBMs4cEfY4g7x3ZQu5MGzBeyVBfk5JmCiyduGC2M3rWT3RgTHDNPw",
+   "created_at": "2026-11-26T18:50:30Z",
+   "address_sha256": "079c25ee0c2124b673588881682cde9e803b13dc8de3a1f8f0ecccda0dee4c93"
+  },
+  {
+   "pool": "Gu41AP97rJA3eBvkkgCcJrhm8kcpdxzoC8ccG48t7EcD",
+   "base": "3zUCuK5APJAFhx6r8uYVGC2dKzcYLLmDUhTKf1nepump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795721727,
+   "signature": "4hNPGkX3qMkhyKrKdD8y4py9ggqfcHpCcKGcuf8HRrbKoCiKpsSPcf9qscsJJ2kP3WZfcZDTUpsLoSosZNF58hEU",
+   "created_at": "2026-11-26T19:35:27Z",
+   "address_sha256": "079188b58f7c75864e9d27d3940308acb379ef5c8839f30e4ec21ff8b1b7c834"
+  },
+  {
+   "pool": "4GfYAuNcvGSWUuab52XCPGWHbn1R4eMqEfZQweJgKBqB",
+   "base": "wB5HpQjBFEHCNgfhY11Sr76oQcTDi2syuziLSmQpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795721587,
+   "signature": "2HHReGjuVkaSfFWoTpkdHFgY4Viu3AfHDWxuEu4Rxw3q37a7s5xyfgobs1S8d4inWwiuQxTxwDJXjMNgJAQaK1Xu",
+   "created_at": "2026-11-26T19:33:07Z",
+   "address_sha256": "0baaa843a859879e13f8fba1eaccffccfee95265b720bbfafcb85312d31521f1"
+  },
+  {
+   "pool": "AyovWy6a7myRVznDjmBMjkBLmVwjxQDxSiPaiSkb8wN9",
+   "base": "F3nDjaP1jvdqg2QAt94Zh4jQon8aFDy257Y71U4gpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795723600,
+   "signature": "417biiY3krZsGFncUtT3xXpZvmw5jRMbhAYBmo2UUYrxsKpcyNwKehPUQTUmXLqpjRDVXLe35fdTp7rMZQrXyNci",
+   "created_at": "2026-11-26T20:06:40Z",
+   "address_sha256": "08951fd98f119aaa20a41ba4fe1d927bb331a6d77548c70df4390a5e083bfbe9"
+  },
+  {
+   "pool": "Gmn7AiDQFLkZ8PTQhuH7C9ZYqgzbj6BvYnWCTHdocHZ4",
+   "base": "4jA5ns72KMGDguig4PshLSLdQCzpzCqvJm7LHNxHpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795725892,
+   "signature": "6689P9ePA3snWxaJKt5orRaiwqa5PrrGYoZNRidxeAeyRhTapWqfavC8bFChGMB2G4Y9rwZtGwevX7faefW32iyj",
+   "created_at": "2026-11-26T20:44:52Z",
+   "address_sha256": "0cf8bcdb1aa6af3d94b6b1bd2a02bd9c85b63e97ae7186e9ea220f98e0b9a73a"
+  },
+  {
+   "pool": "6K4as5Cngz9t4W2cBR1L73kpkqKvg2rxg9DKTdf6C5Cq",
+   "base": "28CuFoe4kpsDZcuAKMU55Upu7ZaAHdqvq1qqtyRspump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795729231,
+   "signature": "r6pfabu2xMc7dyspH7pTmwdCFWxB62A8nky4rpNjbNLbmgfHoTPrLGtqAWE2xAJ2ERhmJtRB2FTQ4aMpjhYW8aU",
+   "created_at": "2026-11-26T21:40:31Z",
+   "address_sha256": "1445037c2ef68da5d3ba6b759ea9edf3eb9656dfd79adc5001f0775dbf694aea"
+  },
+  {
+   "pool": "Bhps6uU4QLXQiRmECDqhhRfNYNjxXLEbkUN8dwHXPBq5",
+   "base": "JCGH3CRgxgx5FhV865A6JmM7WdirSEgHBaFYXkuZpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795728629,
+   "signature": "gMDryM3EKeVYuGkZoPtQg8HixK9wj24u3BoCnnrqE7y2XvdGPuKEob9LDAFhMsujceghmL5iFNtJ2tiXSqT2tbT",
+   "created_at": "2026-11-26T21:30:29Z",
+   "address_sha256": "1fffe3bc7fc0b7d471a3922b1a868f009dea0fe55d2f56e9f53c628207871325"
+  },
+  {
+   "pool": "Fr223mRsno6WtHTLjoptGZ6m387z7iuQcGVQoAFrJdAh",
+   "base": "DGc9JmnZayqCwaCmu22JFCZKieSbb3271m1RstTrpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795731036,
+   "signature": "49BUAncfKWwqAhVQiT5fxmy4vUkA7mznDnpHbwKFiL267H8KNpiTaK7tN5iKigNytKg5Dd7jPZs2umJ3zAGvkDn1",
+   "created_at": "2026-11-26T22:10:36Z",
+   "address_sha256": "0933863199261fc8f5bfacddb8203542d0bb8d951696c91480325b2b18b80da8"
+  },
+  {
+   "pool": "5DLP1YFSSjHShz3eGZxXLnMMfjVrAyJ3791LRnWo6Uyr",
+   "base": "28DgmxRYxBt4sby2inUh2oV2RNw7CKHzE9QuJzvfpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795733644,
+   "signature": "9QoyrJ8mzsTM3eVB7DNcJbCYMM8HeuKrie2PV8dZV7ELXukf1U372B5mR9wWiRXAk9CJWD4Qvase2AMNEGV3m3u",
+   "created_at": "2026-11-26T22:54:04Z",
+   "address_sha256": "146276444ec782278743f470fc6ee84570113a6d55df06342c864b34ddc4ac4d"
+  },
+  {
+   "pool": "3oiUXBbqs4mZffpdPTQuL2RCEECtVCoAZWmTieoYmrWn",
+   "base": "JBVR6pWAVp4D6uRA21PQTCrHcLAqJr9Gz1r8zPGCpump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795734114,
+   "signature": "63u2CUDvMB8TAh8QAGZQYCJH8ab8zQsDj1vgpdjxzR7ugMJLQLctgh17MMCT2iXwS9S4hqLjS28TZWBYDUgpKSak",
+   "created_at": "2026-11-26T23:01:54Z",
+   "address_sha256": "0281002c87d70c451a7433eb39a596caf1f41914764af16ae8f6ca86c7df6575"
+  },
+  {
+   "pool": "9AZU6P7RQK2SoLWaN1ukfbs9UnCm6Kf6NuxzoFJK2Ugw",
+   "base": "FDCL7nXVYi4yHM7hbsPZwQSG65w3n3GpUeeyeVGupump",
+   "quote": "So11111111111111111111111111111111111111112",
+   "block_time": 1795734928,
+   "signature": "45rLQRrE6icyeWYc6kHNE1TYkQaH15ybUVNCV1Qu4Q5xc2RcN9HyEhKTnRboDeuVxnBqj9xiyUaTnMrR8yBffmfs",
+   "created_at": "2026-11-26T23:15:28Z",
+   "address_sha256": "0668ccce96e333a247ce43dc77c2593ee8b0debfc88af59ed31e7f38cbb49cd8"
+  }
+ ]
+}
