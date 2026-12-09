@@ -11,6 +11,7 @@
 # Imports libraries
 import hashlib
 import json
+import threading
 import time
 
 import requests
@@ -56,6 +57,8 @@ class CoinGecko:
         self.cache_hits = 0
         self.errors = []
         self.plan = None
+        self._lock = threading.Lock()
+        self._last = 0.0
 
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -72,11 +75,21 @@ class CoinGecko:
 
     #----------------------------------------------------------#
 
+    # Spaces requests PAUSE_S apart across threads (Analyst plan: 500/min)
+    def _pace(self):
+        with self._lock:
+            slot = max(time.monotonic(), self._last + PAUSE_S)
+            self._last = slot
+        wait = slot - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+
     # Sends one request, retrying on rate limits and server errors
     def _request(self, path, params=None):
         last = ("network", "no response")
 
         for attempt in range(4):
+            self._pace()
             self.calls += 1
             try:
                 r = self.session.get(
@@ -89,8 +102,6 @@ class CoinGecko:
                 last = ("network", str(e)[:200])
                 time.sleep(2 * (attempt + 1))
                 continue
-
-            time.sleep(PAUSE_S)
 
             if r.status_code == 200:
                 return 200, r.json(), None
@@ -154,7 +165,7 @@ class CoinGecko:
         })
 
     # Liquidity add/remove events, following the cursor across pages
-    def liquidity_events(self, pool_address, max_pages=5):
+    def liquidity_events(self, pool_address, max_pages=50):
         path = f"/onchain/networks/{NETWORK}/pools/{pool_address}/liquidity_events"
         events, params = [], None
 

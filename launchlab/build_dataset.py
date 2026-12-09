@@ -1,123 +1,203 @@
 #--------------------------------------------------------------#
 # build_dataset.py
-# Entry point. Builds the Launch Lab dataset from CoinGecko data:
+# Entry point. Builds the Launch Lab dataset:
 #
-#   discover -> fetch -> inspect -> measure -> aggregate -> publish
+#   onchain graduate sample (graduates.py)
+#     -> CoinGecko candles, liquidity events, holders, by pool address
+#     -> inspect -> measure -> pull shares onchain (pulls.py)
+#     -> aggregate -> publish
 #
-# Run from the repo root:
-#   python3 launchlab/build_dataset.py                    full run
-#   python3 launchlab/build_dataset.py --days 3 --per-day 8   quick check
+# plus the non-graduate group (ADR 0011) from data/young/.
+#
+# Run from the repo root, after graduates.py:
+#   .venv/bin/python launchlab/build_dataset.py
+#   .venv/bin/python launchlab/build_dataset.py --limit 5     quick check
 #
 # Outputs (data/processed/):
-#   pools.csv       one row per pool, every measured figure
-#   cohorts.csv     one row per venue x launch day
-#   summary.json    venue-level figures and the wallets behind pulls
-#   manifest.json   run settings and a SHA-256 of each output file
+#   pools.csv                one row per sampled graduate
+#   ages.csv                 figures for each graduate at each complete age 0-30
+#   young_pools.csv          one row per sampled non-graduate pool
+#   cohorts.csv              one row per venue x launch day
+#   removals.csv             every removal transaction measured, with its pull share
+#   wallets.csv              repeat-pull wallets and their labels (wallets.py)
+#   graduations_per_day.csv  onchain counts (graduates.py)
+#   summary.json             venue-level figures
+#   manifest.json            settings, API usage and SHA-256 of every output
 #--------------------------------------------------------------#
 
 # Imports libraries
 import argparse
 import hashlib
 import json
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 import pandas as pd
 
-from config import (VENUES, COHORT_DAYS, POOLS_PER_DAY, CHECKPOINTS,
-                    PULL_WINDOWS_MIN, OUTPUT_DIR, DECIMALS, NETWORK,
-                    ACTIVE_DAY_VOLUME_USD, ACTIVE_SENSITIVITY_USD)
+from config import (VENUES, CHECKPOINTS, PULL_WINDOWS_MIN, OUTPUT_DIR, DECIMALS,
+                    NETWORK, ACTIVE_DAY_VOLUME_USD, ACTIVE_SENSITIVITY_USD,
+                    GRADUATES_DIR, GRADUATES_PER_HOUR, PULL_SHARE, PULL_SHARE_SENSITIVITY,
+                    YOUNG_CAPTURE_MAX_H, YOUNG_VENUE, FREEZE_UTC, WSOL, DATA_DIR)
 from coingecko import CoinGecko
-from discover import launch_days, discover_day, parse_ts
+from solana_rpc import SolanaRPC
+from discover import parse_ts
 from inspector import candles_to_frame, inspect
-from metrics import price_metrics, liquidity_metrics, holder_metrics
+from metrics import (price_metrics, liquidity_metrics, holder_metrics,
+                     age_figures, candle_list, holder_list)
+from pulls import removal_shares, pull_metrics
+from verify import is_pumpswap_graduate
+from graduates import address_hash, write_counts
 #--------------------------------------------------------------#
 
-# Measures one pool end to end
-def measure_pool(cg, record, now):
+YOUNG_DIR = DATA_DIR / "young"
+YOUNG_LABEL = ("SOL-quoted PumpSwap pools not created by a pump.fun migration, "
+               "captured within 48h of creation")
+#--------------------------------------------------------------#
+
+# The graduate sample, as saved by graduates.py
+def load_graduates(limit=None):
+    out = []
+    for venue in VENUES:
+        for f in sorted((GRADUATES_DIR / venue).glob("*.json")):
+            d = json.loads(f.read_text())
+            picked = d["sample"][:limit] if limit else d["sample"]
+            for g in picked:
+                out.append({"pool": g["pool"], "venue": venue, "base_token": g["base"],
+                            "launch_date": d["launch_date"], "created_at": g["created_at"],
+                            "migration_tx": g["signature"]})
+    return out
+
+
+# Non-graduate group (ADR 0011): captured within 48h, failing the
+# graduate check, SOL-quoted by name (confirmed later from the candle
+# response). Sampled 2 per UTC hour of creation by address hash, the
+# same rule as the graduates (ADR 0003).
+def load_young(as_of, limit=None):
+    pools = {}
+    for f in sorted((YOUNG_DIR / YOUNG_VENUE).glob("*.json")):
+        pools.update(json.loads(f.read_text()))
+
+    by_hour = defaultdict(list)
+    for p in pools.values():
+        created = parse_ts(p.get("created_at"))
+        if created is None or created >= as_of:
+            continue
+        if p.get("age_h_at_capture", 1e9) > YOUNG_CAPTURE_MAX_H:
+            continue
+        if not (p.get("name") or "").endswith(" / SOL"):
+            continue
+        if is_pumpswap_graduate(p["pool"], p["base_token"]):
+            continue
+        by_hour[int(created.timestamp()) // 3600].append(p)
+
+    out = []
+    for hour in sorted(by_hour):
+        for p in sorted(by_hour[hour], key=lambda p: address_hash(p["pool"]))[:GRADUATES_PER_HOUR]:
+            out.append({"pool": p["pool"], "venue": YOUNG_VENUE, "base_token": p["base_token"],
+                        "launch_date": p["created_at"][:10], "created_at": p["created_at"],
+                        "captured_at": p["captured_at"], "age_h_at_capture": p["age_h_at_capture"]})
+    return out[:limit] if limit else out
+#--------------------------------------------------------------#
+
+# Measures one pool end to end. Returns (row, ages, removals).
+def measure_pool(cg, rpc, record, now):
     created = parse_ts(record["created_at"])
     row = dict(record)
+    row["age_days"] = (now - created).total_seconds() / 86400
 
     # Candles are inspected before anything is computed from them
     _, body = cg.hourly_candles(record["pool"])
+    quote = ((((body or {}).get("meta") or {}).get("quote")) or {}).get("address")
+    row["quote_token"] = quote
     df, status, flags = inspect(candles_to_frame(body), pd.Timestamp(created))
     row["status"] = status
     row["inspector_flags"] = ";".join(flags)
-    row["age_days"] = (now - created).total_seconds() / 86400
-
     if status != "excluded":
         row.update(price_metrics(df, created, now))
 
-    # Liquidity events and holders are recorded for every pool, excluded or not
+    # Holders and liquidity are recorded for every pool, excluded or not
+    _, holders = cg.holders_chart(record["base_token"])
+    row.update(holder_metrics(holders, created))
+
     _, events = cg.liquidity_events(record["pool"])
     row.update(liquidity_metrics(events, created, now))
+    removals = []
+    if events is not None:
+        removals = removal_shares(rpc, record["venue"], record["pool"], events)
+        row.update(pull_metrics(removals, created, now))
 
-    if record.get("base_token"):
-        _, holders = cg.holders_chart(record["base_token"])
-        row.update(holder_metrics(holders, created))
-
-    return row
+    ages = []
+    if status != "excluded":
+        ages = age_figures(candle_list(df), holder_list(holders),
+                           int(created.timestamp()), int(now.timestamp()))
+    for r in removals:
+        r["pool"] = record["pool"]
+        r["venue"] = record["venue"]
+    return row, ages, removals
 #--------------------------------------------------------------#
 
-# Share of True values in a column, ignoring pools not yet eligible
 def share(series):
     s = series.dropna()
     return float(s.astype(bool).mean()) if len(s) else None
 
 
-# Median of a column, ignoring blanks
 def median(series):
     s = pd.to_numeric(series, errors="coerce").dropna()
     return float(s.median()) if len(s) else None
+
+
+def col(df, name, dtype=object):
+    return df[name] if name in df else pd.Series(dtype=dtype)
 #--------------------------------------------------------------#
 
 # Summarises a group of pools (one cohort, or one whole venue)
 def summarise(group):
     included = group[group["status"] != "excluded"]
-    tracked = included[included.get("liquidity_tracked", False) == True]
+    tracked = group[col(group, "liquidity_tracked") == True]
 
-    out = {"pools": len(group), "excluded": len(group) - len(included)}
+    out = {"pools": len(group), "excluded": len(group) - len(included),
+           "liquidity_tracked": len(tracked)}
 
     for n in CHECKPOINTS:
-        col = included.get(f"active_d{n}", pd.Series(dtype=object))
-        volume = pd.to_numeric(included.get(f"volume_d{n}", pd.Series(dtype=float)), errors="coerce").dropna()
-        out[f"eligible_d{n}"] = int(col.notna().sum())
-        out[f"share_active_d{n}"] = share(col)
-        out[f"median_return_d{n}"] = median(included.get(f"return_d{n}", pd.Series(dtype=float)))
-
-        # The same share at other volume thresholds, to show how much the line matters
+        active = col(included, f"active_d{n}")
+        volume = pd.to_numeric(col(included, f"volume_d{n}", float), errors="coerce").dropna()
+        out[f"eligible_d{n}"] = int(active.notna().sum())
+        out[f"share_active_d{n}"] = share(active)
+        out[f"median_return_d{n}"] = median(col(included, f"return_d{n}", float))
         out[f"share_active_d{n}_by_threshold"] = {
             str(usd): (float((volume >= usd).mean()) if len(volume) else None)
-            for usd in ACTIVE_SENSITIVITY_USD
-        }
+            for usd in ACTIVE_SENSITIVITY_USD}
 
+    # Pulls (ADR 0004): any removal is secondary; pulls at 25/50/90%
+    out["share_any_removal"] = share(col(tracked, "removals_any", float) > 0) if len(tracked) else None
+    for t in PULL_SHARE_SENSITIVITY:
+        out[f"share_pull_{int(t * 100)}"] = share(col(tracked, f"pull_{int(t * 100)}"))
     for label in PULL_WINDOWS_MIN:
-        out[f"share_pulled_within_{label}"] = share(tracked.get(f"pulled_within_{label}", pd.Series(dtype=object)))
-    out["share_ever_pulled"] = share(tracked["liq_removes"] > 0) if len(tracked) else None
-    out["median_first_pull_min"] = median(tracked.get("first_pull_min", pd.Series(dtype=float)))
+        out[f"share_pulled_within_{label}"] = share(col(tracked, f"pulled_within_{label}"))
+    out["median_first_pull_min"] = median(col(tracked, "first_pull_min", float))
+    out["removals_measured"] = int(pd.to_numeric(col(tracked, "removals_any", float)).sum()) if len(tracked) else 0
+    out["removals_share_unknown"] = int(pd.to_numeric(col(tracked, "pull_shares_unknown", float)).sum()) if len(tracked) else 0
 
-    out["median_max_loss_from_launch"] = median(included.get("max_loss_from_launch", pd.Series(dtype=float)))
-    out["median_peak_multiple"] = median(included.get("peak_multiple", pd.Series(dtype=float)))
-    out["median_days_underwater"] = median(included.get("days_underwater", pd.Series(dtype=float)))
-    out["median_holders_d7"] = median(included.get("holders_d7", pd.Series(dtype=float)))
+    out["median_max_loss_from_launch"] = median(col(included, "max_loss_from_launch", float))
+    out["median_peak_multiple"] = median(col(included, "peak_multiple", float))
+    out["median_days_underwater"] = median(col(included, "days_underwater", float))
+    out["median_holders_d1"] = median(col(included, "holders_d1", float))
+    out["median_holders_d7"] = median(col(included, "holders_d7", float))
     return out
+
+
+# The non-graduate group reports day 1 and pull windows only (ADR 0011)
+def summarise_young(group):
+    s = summarise(group) if len(group) else {"pools": 0}
+    keep = ["pools", "excluded", "liquidity_tracked", "eligible_d1", "share_active_d1",
+            "median_return_d1", "share_active_d1_by_threshold", "share_any_removal",
+            "share_pull_25", "share_pull_50", "share_pull_90",
+            "share_pulled_within_1h", "share_pulled_within_24h", "median_first_pull_min",
+            "removals_measured", "removals_share_unknown", "median_holders_d1"]
+    return {"label": YOUNG_LABEL, **{k: s.get(k) for k in keep}}
 #--------------------------------------------------------------#
 
-# Wallets that removed liquidity from the most pools
-def top_pull_wallets(pools, n=10):
-    if "pull_wallets" not in pools:
-        return []
-
-    pulled = pools.dropna(subset=["pull_wallets"])
-    pulled = pulled[pulled["pull_wallets"] != ""]
-    wallets = pulled.assign(wallet=pulled["pull_wallets"].str.split(";")).explode("wallet")
-    counts = wallets.groupby("wallet")["pool"].nunique().sort_values(ascending=False)
-    total = len(pulled)
-
-    return [{"wallet": w, "pools_pulled": int(c), "share_of_pulled_pools": c / total}
-            for w, c in counts.head(n).items()]
-#--------------------------------------------------------------#
-
-# Rounds every float in a nested structure, for reproducible JSON
 def rounded(obj):
     if isinstance(obj, float):
         return round(obj, DECIMALS)
@@ -130,82 +210,121 @@ def rounded(obj):
 
 def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def measure_all(cg, rpc, records, now, label, workers=4):
+    rows, ages, removals = [], [], []
+
+    def one(r):
+        return measure_pool(cg, rpc, r, now)
+
+    with ThreadPoolExecutor(workers) as pool:
+        for i, (row, a, rem) in enumerate(pool.map(one, records), 1):
+            rows.append(row)
+            ages += [{"pool": row["pool"], "venue": row["venue"], **x} for x in a]
+            removals += rem
+            if i % 100 == 0 or i == len(records):
+                print(f"  {label}: {i}/{len(records)} pools, CoinGecko {cg.calls} calls "
+                      f"({cg.cache_hits} cached), RPC {rpc.calls} calls ({rpc.cache_hits} cached)", flush=True)
+    return rows, ages, removals
 #--------------------------------------------------------------#
 
 def main():
-
-    # Command-line options
-    parser = argparse.ArgumentParser(description="Build the Launch Lab dataset from CoinGecko data.")
-    parser.add_argument("--days", type=int, default=COHORT_DAYS, help="launch days to cover")
-    parser.add_argument("--per-day", type=int, default=POOLS_PER_DAY, help="pools per venue per day")
-    parser.add_argument("--no-cache", action="store_true", help="ignore cached API responses")
+    parser = argparse.ArgumentParser(description="Build the Launch Lab dataset.")
+    parser.add_argument("--limit", type=int, help="pools per venue-day, for a quick check")
+    parser.add_argument("--as-of", help="measure as of this UTC time (default: now, capped at the freeze)")
+    parser.add_argument("--no-young", action="store_true", help="skip the non-graduate group")
     args = parser.parse_args()
 
-    cg = CoinGecko(use_cache=not args.no_cache)
-    now = datetime.now(timezone.utc)
-    days = launch_days(args.days, now)
-    print(f"CoinGecko plan: {cg.plan}. {len(days)} launch days x {len(VENUES)} venues "
-          f"x up to {args.per_day} pools.")
+    freeze = parse_ts(FREEZE_UTC)
+    now = parse_ts(args.as_of) if args.as_of else min(datetime.now(timezone.utc), freeze)
 
-    # Discover -> fetch -> inspect -> measure
-    rows = []
-    for venue in VENUES:
-        for i, day in enumerate(days, 1):
-            for record in discover_day(cg, venue, day, now, args.per_day):
-                rows.append(measure_pool(cg, record, now))
-            if i % 5 == 0 or i == len(days):
-                print(f"  {venue}: {i}/{len(days)} days, {len(rows)} pools so far, "
-                      f"{cg.calls} calls, {cg.cache_hits} from cache")
+    cg = CoinGecko()
+    rpc = SolanaRPC()
+    records = load_graduates(args.limit)
+    print(f"CoinGecko plan: {cg.plan}. {len(records)} sampled graduates. As of {now:%Y-%m-%dT%H:%M}Z.")
+    if not records:
+        raise SystemExit("No graduate samples found. Run launchlab/graduates.py first.")
 
-    if not rows:
-        raise SystemExit("No pools found. See the errors above.")
-
+    rows, ages, removals = measure_all(cg, rpc, records, now, "graduates")
     pools = pd.DataFrame(rows).sort_values(["venue", "launch_date", "created_at", "pool"])
 
-    # Aggregate: per cohort (venue x launch day) and per venue
-    cohort_rows = []
-    for (venue, day), group in pools.groupby(["venue", "launch_date"]):
-        cohort_rows.append({"venue": venue, "launch_date": day, **summarise(group)})
+    young = pd.DataFrame()
+    if not args.no_young:
+        yrec = load_young(now, args.limit and args.limit * 24)
+        print(f"{len(yrec)} sampled non-graduate pools.")
+        if yrec:
+            yrows, _, yrem = measure_all(cg, rpc, yrec, now, "non-graduates")
+            young = pd.DataFrame(yrows)
+            # Confirmed SOL-quoted from the candle response, not just the name
+            young = young[young["quote_token"].isna() | (young["quote_token"] == WSOL)]
+            young = young.sort_values(["launch_date", "created_at", "pool"])
+            for r in yrem:
+                r["group"] = "non_graduate"
+            removals += yrem
+
+    # Aggregate
+    cohort_rows = [{"venue": v, "launch_date": d, **summarise(g)}
+                   for (v, d), g in pools.groupby(["venue", "launch_date"])]
     cohorts = pd.DataFrame(cohort_rows)
     cohorts = cohorts[[c for c in cohorts.columns if not c.endswith("_by_threshold")]]
 
+    counts = write_counts()
     summary = {
         "network": NETWORK,
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "launch_days": [days[-1].isoformat(), days[0].isoformat()],
+        "freeze": FREEZE_UTC,
+        "launch_days": [pools["launch_date"].min(), pools["launch_date"].max()],
+        "pull_share": PULL_SHARE,
         "venues": {v: {**VENUES[v], **summarise(pools[pools["venue"] == v])} for v in VENUES},
-        "all_venues": summarise(pools),
-        "top_pull_wallets": top_pull_wallets(pools),
+        "graduations": {v: {"days": sum(1 for c in counts if c["venue"] == v),
+                            "graduations": sum(c["graduations"] for c in counts if c["venue"] == v),
+                            "sol_graduates": sum(c["sol_graduates"] for c in counts if c["venue"] == v),
+                            "excluded_non_sol": sum(c["excluded_non_sol"] for c in counts if c["venue"] == v),
+                            "failed_check": sum(c["failed_check"] for c in counts if c["venue"] == v)}
+                        for v in VENUES},
+        "non_graduates": summarise_young(young),
     }
+
+    # Repeat-pull wallets (spec 04)
+    removals_df = pd.DataFrame(removals)
+    from wallets import label_wallets
+    wallets = label_wallets(rpc, cg, pools, removals_df)
+    summary["repeat_pull_wallets"] = len(wallets)
 
     # Publish
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    files = {
-        "pools.csv": OUTPUT_DIR / "pools.csv",
-        "cohorts.csv": OUTPUT_DIR / "cohorts.csv",
-        "summary.json": OUTPUT_DIR / "summary.json",
-    }
+    files = {name: OUTPUT_DIR / name for name in
+             ["pools.csv", "ages.csv", "young_pools.csv", "cohorts.csv", "removals.csv",
+              "wallets.csv", "graduations_per_day.csv", "summary.json"]}
     pools.round(DECIMALS).to_csv(files["pools.csv"], index=False)
+    pd.DataFrame(ages).round(DECIMALS).to_csv(files["ages.csv"], index=False)
+    young.round(DECIMALS).to_csv(files["young_pools.csv"], index=False)
     cohorts.round(DECIMALS).to_csv(files["cohorts.csv"], index=False)
+    removals_df.round(DECIMALS).to_csv(files["removals.csv"], index=False)
+    wallets.round(DECIMALS).to_csv(files["wallets.csv"], index=False)
     files["summary.json"].write_text(json.dumps(rounded(summary), indent=2) + "\n")
 
     manifest = {
         "generated_at": summary["generated_at"],
-        "settings": {"days": args.days, "per_day": args.per_day, "venues": list(VENUES),
-                     "checkpoints": CHECKPOINTS, "decimals": DECIMALS,
-                     "active_day_volume_usd": ACTIVE_DAY_VOLUME_USD},
-        "api": {"plan": cg.plan, "calls": cg.calls, "cache_hits": cg.cache_hits,
-                "errors": len(cg.errors), "first_errors": cg.errors[:10]},
+        "settings": {"venues": list(VENUES), "checkpoints": CHECKPOINTS, "decimals": DECIMALS,
+                     "active_day_volume_usd": ACTIVE_DAY_VOLUME_USD, "pull_share": PULL_SHARE,
+                     "graduates_per_hour": GRADUATES_PER_HOUR, "freeze": FREEZE_UTC,
+                     "limit": args.limit},
+        "api": {"coingecko_plan": cg.plan, "coingecko_calls": cg.calls,
+                "coingecko_cache_hits": cg.cache_hits, "coingecko_errors": len(cg.errors),
+                "first_errors": cg.errors[:10], "rpc_calls": rpc.calls, "rpc_cache_hits": rpc.cache_hits},
         "sha256": {name: sha256(path) for name, path in files.items()},
     }
     (OUTPUT_DIR / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
 
-    # Short readout
-    print(f"\nDone: {len(pools)} pools, {cg.calls} API calls, {len(cg.errors)} errors.")
+    print(f"\nDone: {len(pools)} graduates, {len(young)} non-graduates, {len(removals)} removals, "
+          f"{len(wallets)} repeat-pull wallets. CoinGecko {cg.calls} calls, {len(cg.errors)} errors; RPC {rpc.calls} calls.")
     for v in VENUES:
         s = summary["venues"][v]
         print(f"  {VENUES[v]['display']}: {s['pools']} pools, {s['excluded']} excluded | "
-              f"active at day 7: {s['share_active_d7']} | pulled within 24h: {s['share_pulled_within_24h']}")
+              f"active at day 1: {s['share_active_d1']} | pull (50%): {s['share_pull_50']} | "
+              f"any removal: {s['share_any_removal']}")
     print(f"Outputs written to {OUTPUT_DIR}")
 
 
