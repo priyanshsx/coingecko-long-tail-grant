@@ -1,0 +1,74 @@
+[
+ {
+  "pool": "WYa8YwAoWtREnbAH5oA32xo41KEgVSdDKJyQseAKcnS",
+  "name": "DONT / SOL",
+  "venue": "pumpswap",
+  "base_token": "CRneZR1so4HVPYm8nhKsTAagbhCLsXfnZztuvT9Ppump",
+  "created_at": "2026-12-01T16:09:04Z",
+  "reserve_usd_at_discovery": "8.0587",
+  "fdv_usd_at_discovery": "5.030663168"
+ },
+ {
+  "pool": "DqvjLUQigSoPGYuNZRtsW6ANkqa7BMfDrhcTaq3MnTFj",
+  "name": "CHINKBEAM / SOL",
+  "venue": "pumpswap",
+  "base_token": "ESp7WZXXWczxfS4Uor9Dqapypgf6EktzBpogxL8Jpump",
+  "created_at": "2026-12-01T16:07:09Z",
+  "reserve_usd_at_discovery": "1264.1923",
+  "fdv_usd_at_discovery": "1398.2755570072"
+ },
+ {
+  "pool": "9qFPgM7BpmQJMCwb45G3M3kvSJJcMNrXmQgudR2ov4jC",
+  "name": "Winston / SOL",
+  "venue": "pumpswap",
+  "base_token": "6Db8TVfdcwTkfryzjHTAaSXYw8kXRVrcMrLfdG47pump",
+  "created_at": "2026-12-01T16:04:41Z",
+  "reserve_usd_at_discovery": "1126.2238",
+  "fdv_usd_at_discovery": "1310.780402"
+ },
+ {
+  "pool": "NZYZ5oihJ5zSvgiZVG9LgRs8FcGqNroCnnspTVEffTN",
+  "name": "LaMisery / SOL",
+  "venue": "pumpswap",
+  "base_token": "8sFD6yG4XyeRKtrirNEShRqLFTzvkLtCWz1t9QFdpump",
+  "created_at": "2026-12-01T16:03:35Z",
+  "reserve_usd_at_discovery": "1.327",
+  "fdv_usd_at_discovery": "0.6939724734"
+ },
+ {
+  "pool": "5HbPrhq22PxPd96d7FYShjvM1LKXBA7TBDPGdWB6DkFR",
+  "name": "HYPE / SOL",
+  "venue": "pumpswap",
+  "base_token": "B7WDTxwZ9BGu6ajWVHrRk3YEH5V6DRtvjfumBzMJPb9H",
+  "created_at": "2026-12-01T16:03:12Z",
+  "reserve_usd_at_discovery": "0.0000000796386897743381",
+  "fdv_usd_at_discovery": "72.61159599"
+ },
+ {
+  "pool": "GbLSuuvXvMtGQwkDu9jAqThR4pcwa44YUvzjQXYCD9XY",
+  "name": "BATTLE / SOL",
+  "venue": "pumpswap",
+  "base_token": "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
+  "created_at": "2026-12-01T16:03:09Z",
+  "reserve_usd_at_discovery": "3650.1113",
+  "fdv_usd_at_discovery": "4774.5564677447"
+ },
+ {
+  "pool": "9FzFAT8M2PRk2Nn2rTNAMmdZSAwzBjbGTF8kH9xdraNk",
+  "name": "MONTRA / SOL",
+  "venue": "pumpswap",
+  "base_token": "BnZ1fWKNER56fwLDuzLHydURCfTtBNkGr54zgbaAjuz",
+  "created_at": "2026-12-01T16:01:34Z",
+  "reserve_usd_at_discovery": "0.36",
+  "fdv_usd_at_discovery": "5917692455.0"
+ },
+ {
+  "pool": "3iecaCKxLdbWmYN6CjmjuF6oJNftnEyYd3tfPi7HfLE3",
+  "name": "GTO / SOL",
+  "venue": "pumpswap",
+  "base_token": "Bo51V9auooZwYA9qsFiF3FipLbMV2JxakmdTvkoApump",
+  "created_at": "2026-12-01T16:00:50Z",
+  "reserve_usd_at_discovery": "1270.1771",
+  "fdv_usd_at_discovery": "1364.887628"
+ }
+]

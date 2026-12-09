@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "5gN4sy5R2zkRHYGpGeUV8jtnQiBehk6wF2RDALxgR3hm",
+  "name": "ALPACA / WBTC",
+  "venue": "meteora-damm-v2",
+  "base_token": "8KjwftywJxP1C6e8dL8aUzYB62xH2fQU3Nxeid4FETCH",
+  "created_at": "2026-11-18T13:20:18Z",
+  "reserve_usd_at_discovery": "7429.015",
+  "fdv_usd_at_discovery": "12021.1183662762"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "78tLvCKXSeWzZWVsGfniRtDDk5ipLL2BYu8F6xB5kWKw",
+  "name": "\u9ec4\u4ec1\u52cb / SOL",
+  "venue": "pumpswap",
+  "base_token": "PEmMasNJbCTFPWATLXk2zM1eC4kzTC6fsjDoDgQtLdv",
+  "created_at": "2026-12-06T12:02:59Z",
+  "reserve_usd_at_discovery": "0.0061",
+  "fdv_usd_at_discovery": "284.318103328"
+ },
+ {
+  "pool": "HGEnCnCnH7tsPntc81SZq4iRPDhvawaFSM2sHxBibhJA",
+  "name": "QRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "FCmgXHfS9DEGviYhjvLkHQPKtBgceYwwN97w9VN4JuqR",
+  "created_at": "2026-12-06T12:02:57Z",
+  "reserve_usd_at_discovery": "0.2128",
+  "fdv_usd_at_discovery": "13405.2623579377"
+ },
+ {
+  "pool": "3YKdWT5Eac5SgBcrqP5AxtVr3VaYCcgU9CDriWFdNehT",
+  "name": "Dpfal / SOL",
+  "venue": "pumpswap",
+  "base_token": "DnjQJBxMSAPEw737WYvEMqg4vhmn6SAS5oF5PikQbonk",
+  "created_at": "2026-12-06T12:02:56Z",
+  "reserve_usd_at_discovery": "0.002536784879",
+  "fdv_usd_at_discovery": "5.988263573"
+ },
+ {
+  "pool": "Bqnv9YGMwSPayZVUXJgzrAkQsnrgfgbvXFXF6TLYqWCD",
+  "name": "Colossus 2 / SOL",
+  "venue": "pumpswap",
+  "base_token": "Fjd1n3bLDcw7MMf6QYK6qFx9tAYjZGS4YSH63kbpUfCs",
+  "created_at": "2026-12-06T12:02:40Z",
+  "reserve_usd_at_discovery": "0.00252438482241279",
+  "fdv_usd_at_discovery": "79476.8687511094"
+ },
+ {
+  "pool": "97QZvDgrTNuuqTTztyEZ5AfeTqGxgEiwtHKxbgKpeBAt",
+  "name": "KAONASHI / SOL",
+  "venue": "pumpswap",
+  "base_token": "3p4caD8e58J22mspjKX564JtMiQgq7RUpY8FKEHF7d5L",
+  "created_at": "2026-12-06T12:02:01Z",
+  "reserve_usd_at_discovery": "0.0000003094362905",
+  "fdv_usd_at_discovery": "15129.3703176947"
+ },
+ {
+  "pool": "ETPzt8ugRW8fTR5K28qPV4TRM97QiavyWUiJoF9aggDq",
+  "name": "SHOE / SOL",
+  "venue": "pumpswap",
+  "base_token": "6yBn8WEJS3Vh8xsSV2HTbquEFXzKEPfvd5Kz1237pump",
+  "created_at": "2026-12-06T12:01:11Z",
+  "reserve_usd_at_discovery": "0.9227",
+  "fdv_usd_at_discovery": "0.815364829"
+ }
+]

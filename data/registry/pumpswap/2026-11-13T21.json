@@ -1,0 +1,83 @@
+[
+ {
+  "pool": "54kiTFyHit4Kqjs8ctVuW2S9vgA3eNCgdWf8fD2fGHV3",
+  "name": "ca / SOL",
+  "venue": "pumpswap",
+  "base_token": "Q1vecEMQEgDyrw1txmBgFwUrkeQurqkEe1bGMzFpump",
+  "created_at": "2026-11-13T21:26:09Z",
+  "reserve_usd_at_discovery": "10475.2464",
+  "fdv_usd_at_discovery": "23605.0167395611"
+ },
+ {
+  "pool": "FiwDNeSiEwaqbrvK8MowpP5hbF5t2z8yhde4LzSKwEqm",
+  "name": "CSI / SOL",
+  "venue": "pumpswap",
+  "base_token": "ANxDNJ7NePYwsp5a1cr5XuTMW4ccbSMhgqJShZ6Apump",
+  "created_at": "2026-11-13T21:24:32Z",
+  "reserve_usd_at_discovery": "1259.736",
+  "fdv_usd_at_discovery": "1144.7845314096"
+ },
+ {
+  "pool": "7dpySu2kp3Jdj387tWNiQ58kPSt4EcDMVr5jdk3rjUsH",
+  "name": "SPEED / SOL",
+  "venue": "pumpswap",
+  "base_token": "7csfMgiRcBy9Y4GbGVMz8qJWFUk718KG58xfCKpXpump",
+  "created_at": "2026-11-13T21:20:58Z",
+  "reserve_usd_at_discovery": "1258.287",
+  "fdv_usd_at_discovery": "1437.7715486149"
+ },
+ {
+  "pool": "B3Y3XeBDHn66jLVij3mUXfKG8Hi9xTQWrDG3RRbT1Upf",
+  "name": "CSI / AVGOx",
+  "venue": "pumpswap",
+  "base_token": "6EHTywfoXpDNhL4JGkeYUhiL6mumpmD7j8ByjQaXpump",
+  "created_at": "2026-11-13T21:20:51Z",
+  "reserve_usd_at_discovery": "14740.5099",
+  "fdv_usd_at_discovery": "17810.2607942978"
+ },
+ {
+  "pool": "As26jiKWupvqNoVsXrhMKeaEiGHbtFLPa2SWCBZxPFvS",
+  "name": "AURA / SOL",
+  "venue": "pumpswap",
+  "base_token": "EvbSSzACWAxqFhXdiPypjv6jMhRfHU257x65oFrjpump",
+  "created_at": "2026-11-13T21:14:20Z",
+  "reserve_usd_at_discovery": "3313.3213",
+  "fdv_usd_at_discovery": "3006.3116966083"
+ },
+ {
+  "pool": "EdXZG9M5rWuXoN5EbuLzjTkHfJhvzdArc1G4TtJJgn5n",
+  "name": "KOSMIK / SOL",
+  "venue": "pumpswap",
+  "base_token": "BApgNbjD25PHFft8WNATeL6gwpFFucEn5VBg2VHDpump",
+  "created_at": "2026-11-13T21:05:09Z",
+  "reserve_usd_at_discovery": "1686.3607",
+  "fdv_usd_at_discovery": "1618.7140002267"
+ },
+ {
+  "pool": "4QAJRRKwZGTo2wKjvn6fw8thvSCyznXp4vdkk5EvkKVa",
+  "name": "NVDA / SOL",
+  "venue": "pumpswap",
+  "base_token": "Tec1zfEna7YMRL1FJRBrK1bCUWHn5j9ryXaC2DMpump",
+  "created_at": "2026-11-13T21:05:01Z",
+  "reserve_usd_at_discovery": "1256.2084",
+  "fdv_usd_at_discovery": "1152.6688935203"
+ },
+ {
+  "pool": "k2yrhVmTTSXXyDj6ywvEW5EvXuiut8f7AtZ9uAjNmwm",
+  "name": "DOOMSDAY / SOL",
+  "venue": "pumpswap",
+  "base_token": "9ELbLEniMY2B8jgZ1KdwLVPgRcr1HS3wXM9HkiRDpump",
+  "created_at": "2026-11-13T21:03:46Z",
+  "reserve_usd_at_discovery": "1549.8154",
+  "fdv_usd_at_discovery": "1520.6506149848"
+ },
+ {
+  "pool": "GLZTH5R4tBZHaszQqjjnAp3tKR26Wv3tBtabxnASDTt6",
+  "name": "PPA / SOL",
+  "venue": "pumpswap",
+  "base_token": "HWfEjmhZKTxwSEr9dULePombTFJZwXtA3dft3jiNpump",
+  "created_at": "2026-11-13T21:01:51Z",
+  "reserve_usd_at_discovery": "1560.0695",
+  "fdv_usd_at_discovery": "1284.7407920661"
+ }
+]

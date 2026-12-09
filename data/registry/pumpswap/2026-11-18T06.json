@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "4L9JYysPTG7jHXi5Vz3JopzpwZuNiNUQMDcbyGFND2SQ",
+  "name": "RENTN / SOL",
+  "venue": "pumpswap",
+  "base_token": "EpJvAttUuPGAkB3BEhtC86Pfo726kjGHwEerycffpump",
+  "created_at": "2026-11-18T06:18:26Z",
+  "reserve_usd_at_discovery": "1284.2499",
+  "fdv_usd_at_discovery": "1272.299358"
+ },
+ {
+  "pool": "8DAa6ke5DakAbkoQW9vyA3yiPLZBdrcnxEnQnrgWQDKc",
+  "name": "SLOPAGANDA / SOL",
+  "venue": "pumpswap",
+  "base_token": "Bygm5ULo9xBRdvzp5TAqtvxd5FLHf6wt8T1tBNo5pump",
+  "created_at": "2026-11-18T06:16:04Z",
+  "reserve_usd_at_discovery": "1578.1983",
+  "fdv_usd_at_discovery": "1465.5903663774"
+ },
+ {
+  "pool": "9BSN1yhzEZGY3fMkPn3SnY1e2AWKdyRJSr51smeAMQXL",
+  "name": "Bosko / SOL",
+  "venue": "pumpswap",
+  "base_token": "7jQ1ecyv6odP2mYStwT6XrCeahAipbiFJpZCdsWvpump",
+  "created_at": "2026-11-18T06:05:45Z",
+  "reserve_usd_at_discovery": "1451.0972",
+  "fdv_usd_at_discovery": "1646.511632"
+ }
+]

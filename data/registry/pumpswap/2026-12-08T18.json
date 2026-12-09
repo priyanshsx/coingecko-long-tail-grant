@@ -1,0 +1,83 @@
+[
+ {
+  "pool": "HeTKVZPoGMnmsBEsK3s9MSpJ7BrCteB5dyVFW2AVPx8g",
+  "name": "OPCAT / ETCHY",
+  "venue": "pumpswap",
+  "base_token": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+  "created_at": "2026-12-08T18:02:43Z",
+  "reserve_usd_at_discovery": "0.00000042268185671241",
+  "fdv_usd_at_discovery": "976565.740334212"
+ },
+ {
+  "pool": "7Es2Cg3iSGjp4c3x5NMNVhen6GeozqHXbzgDCRDgnCu3",
+  "name": "CHILLPHONE / SOL",
+  "venue": "pumpswap",
+  "base_token": "3AXLpo2FnkSzo9uSZmaWQ9rsCLbBKZr5aaa4wr4JmWwr",
+  "created_at": "2026-12-08T18:02:15Z",
+  "reserve_usd_at_discovery": "0.0001437821924",
+  "fdv_usd_at_discovery": "22.0500916922"
+ },
+ {
+  "pool": "89cYXgcAao9B461R7hMNwoxFs8jnMuhq7dUGYVJP2wS9",
+  "name": "5E / SOL",
+  "venue": "pumpswap",
+  "base_token": "53DvNNWfyKBjLDRjCLvwupDkbie9629QZSBkjiUYpump",
+  "created_at": "2026-12-08T18:02:11Z",
+  "reserve_usd_at_discovery": "34.1671",
+  "fdv_usd_at_discovery": "154.13977942"
+ },
+ {
+  "pool": "BEq4Uy9x4h5gPWnQMSzM2wTYHWogkLmYkTqyhK1eqTrB",
+  "name": "CHILLPHONE / SOL",
+  "venue": "pumpswap",
+  "base_token": "5KLnjYe1oyR4gTJBNchFDCFFwTURw9wQYDqtwu1zTC8B",
+  "created_at": "2026-12-08T18:01:49Z",
+  "reserve_usd_at_discovery": "0.001858959406",
+  "fdv_usd_at_discovery": "104.6637294"
+ },
+ {
+  "pool": "B3gwcys16bFqysaN4mR27rJ5TfRH3rJFjUEmu9wAz7Ck",
+  "name": "QRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "4w3e62cvYay82WLHg5ayVwH6BgKfnakKrSQXFvG7CV1k",
+  "created_at": "2026-12-08T18:01:49Z",
+  "reserve_usd_at_discovery": "25.5647",
+  "fdv_usd_at_discovery": "10.9661091127"
+ },
+ {
+  "pool": "GsnGramrXMhnEoPatMGGZobE3opYXX3eqwiv1TPXnRzt",
+  "name": "CHILLPHONE / SOL",
+  "venue": "pumpswap",
+  "base_token": "CcBg8xLYnjreekGH1qY97vmdneXFPeJHkLLeCxgVBVVk",
+  "created_at": "2026-12-08T18:01:22Z",
+  "reserve_usd_at_discovery": "0.001243489658",
+  "fdv_usd_at_discovery": "561.3348168"
+ },
+ {
+  "pool": "6vb3TdvVdZgaArUV346CbkSyYPUrUhkGGfnaPoZYcD2N",
+  "name": "Tamtry / SOL",
+  "venue": "pumpswap",
+  "base_token": "Ad36jABccpsxt8nw6TjJk5MZNNP1qoKLt9nVHCPUhM1m",
+  "created_at": "2026-12-08T18:01:11Z",
+  "reserve_usd_at_discovery": "126434.5802",
+  "fdv_usd_at_discovery": "77799.89543"
+ },
+ {
+  "pool": "FpFyAtrtb3t6ZCkQH1MKSZMGnGNw6HPQEtiRNY5bHJQZ",
+  "name": "CHILLPHONE / SOL",
+  "venue": "pumpswap",
+  "base_token": "G6dhmwVVW6rEXSrJs1C3wDKSMg1grqC6SfbBCdn6AsFX",
+  "created_at": "2026-12-08T18:00:50Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "189123762.005467"
+ },
+ {
+  "pool": "434hkcBeKQRMisJYqKAJaXKekBnsyvXxM67m1wGrVGSW",
+  "name": "Docbot / SOL",
+  "venue": "pumpswap",
+  "base_token": "7zW3pUP3n62ebwuJhuhbXpqY6WUaomkScut5KiB2moon",
+  "created_at": "2026-12-08T18:00:29Z",
+  "reserve_usd_at_discovery": "0.00105492772442032",
+  "fdv_usd_at_discovery": "59413.57485"
+ }
+]

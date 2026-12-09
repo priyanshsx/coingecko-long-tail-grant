@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "7Px7pau8EkLxsesmjWcAbmJ1Y1qSEdSf21bNGnekm9yP",
+  "name": "TRILLELON / BAYLA",
+  "venue": "meteora-damm-v2",
+  "base_token": "2V8Rup1auxfe6JCrFAmKUtxWRvUiRPLkR5sYuUXLpump",
+  "created_at": "2026-11-18T18:37:00Z",
+  "reserve_usd_at_discovery": "38.5103",
+  "fdv_usd_at_discovery": "14127.89456"
+ },
+ {
+  "pool": "DfgcNxSvfhQDH6ZtdVV6GvmLz8VCSLPgj12PRmTiUE9e",
+  "name": "VTC / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "7iGxT8apMp5KdwS7TdNh4bFzqS2K8qkCYauSPGU67dPr",
+  "created_at": "2026-11-18T18:30:52Z",
+  "reserve_usd_at_discovery": "21.3408",
+  "fdv_usd_at_discovery": "15.48690271"
+ },
+ {
+  "pool": "Hp2w9EEnFxfd68LDH1kjXM2ZBhh3ReRCEJMSg5Xsvrgj",
+  "name": "TRILLELON / BAYLA",
+  "venue": "meteora-damm-v2",
+  "base_token": "2V8Rup1auxfe6JCrFAmKUtxWRvUiRPLkR5sYuUXLpump",
+  "created_at": "2026-11-18T18:13:47Z",
+  "reserve_usd_at_discovery": "38.8801",
+  "fdv_usd_at_discovery": "12417.5407111903"
+ },
+ {
+  "pool": "7nWyjamxkiMFJhVtfDaCKzGaydDZb35GVh581bXXisfe",
+  "name": "DILLY / TRILLELON",
+  "venue": "meteora-damm-v2",
+  "base_token": "61VtkXr9mRXtrFYe2T9arWYX52sbJnkAUQgfjGuCzox2",
+  "created_at": "2026-11-18T18:10:03Z",
+  "reserve_usd_at_discovery": "61.6111",
+  "fdv_usd_at_discovery": "4504.8073936214"
+ }
+]

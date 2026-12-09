@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "BiH4kEWf2iUTzZtNXP8YE3WRhP1j1ptpvkidvW6cPR9H",
+  "name": "CLAUDE / ANTHRP",
+  "venue": "pumpswap",
+  "base_token": "FyAT8ti3LqzQW5Kdkjnr2XBp35qhJqwm2m7jiR91pump",
+  "created_at": "2026-11-12T08:01:03Z",
+  "reserve_usd_at_discovery": "2337.1283",
+  "fdv_usd_at_discovery": "2245.439536"
+ }
+]

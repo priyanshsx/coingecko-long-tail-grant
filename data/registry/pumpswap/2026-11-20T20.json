@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "Ht7Z5WM7j72JY7N2X9WU831Yu4ozHHYYgXNnT5AbLEUL",
+  "name": "Bank / SOL",
+  "venue": "pumpswap",
+  "base_token": "4Bvy6z6GUqWsW9L5wfiNdajJHRi5mMFh73uqdB9Ypump",
+  "created_at": "2026-11-20T20:16:43Z",
+  "reserve_usd_at_discovery": "3378.7475",
+  "fdv_usd_at_discovery": "4500.3772775723"
+ },
+ {
+  "pool": "58XqWPXDGp3GfU9DAFxs8C1GJwTLdHdQhJRofAF5yWTV",
+  "name": "Singularity / SOL",
+  "venue": "pumpswap",
+  "base_token": "7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump",
+  "created_at": "2026-11-20T20:06:25Z",
+  "reserve_usd_at_discovery": "12912.229",
+  "fdv_usd_at_discovery": "22754.9942527929"
+ }
+]

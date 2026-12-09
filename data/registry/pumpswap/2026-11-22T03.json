@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "2hTnpEyLHERmquACn5jYQmpwKTnF9JBjZ1gkNLu9vJQs",
+  "name": "MAS / SOL",
+  "venue": "pumpswap",
+  "base_token": "p5Npysmyvz9uc6FC4mW8vta65AnDd8Hx7tMoLYrpump",
+  "created_at": "2026-11-22T03:17:10Z",
+  "reserve_usd_at_discovery": "1252.5241",
+  "fdv_usd_at_discovery": "1493.433238"
+ },
+ {
+  "pool": "BzRqGcrMQ818fkBhciSVyoCMLMwworeNWrV3oEkCfJRE",
+  "name": "\ud835\udd4fMAS / SOL",
+  "venue": "pumpswap",
+  "base_token": "D4mPEMuSXfPwDgMMS2PQNuvQrwMaf7pFyKudC3vrpump",
+  "created_at": "2026-11-22T03:13:12Z",
+  "reserve_usd_at_discovery": "1450.2045",
+  "fdv_usd_at_discovery": "1257.8139990004"
+ },
+ {
+  "pool": "yZUK777gZ8nRiSXrFLignoC9gtjPaaYPxKMT2V3JERL",
+  "name": "Bullmas / SOL",
+  "venue": "pumpswap",
+  "base_token": "47YW4F8fDHhjk51aL7oyAyxcyUrP1VRrKpPDVEmbpump",
+  "created_at": "2026-11-22T03:04:47Z",
+  "reserve_usd_at_discovery": "1470.0094",
+  "fdv_usd_at_discovery": "1598.753628"
+ }
+]

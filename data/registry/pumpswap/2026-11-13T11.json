@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "5Br55RZV451rmtfuWqLyxYp6KCeZnGnqyuH7x5aarEt2",
+  "name": "NIHUANG / SOL",
+  "venue": "pumpswap",
+  "base_token": "3UA4zUQN66yeYvoHLSXrJq7CBHT7R8itp1iLt8papump",
+  "created_at": "2026-11-13T11:22:28Z",
+  "reserve_usd_at_discovery": "1286.2157",
+  "fdv_usd_at_discovery": "1296.6861106358"
+ },
+ {
+  "pool": "91J8WtxYDWAVc6iJNFQu9igg4JBY49wPP8S2XZ3UfPXy",
+  "name": "FASTMOON / SOL",
+  "venue": "pumpswap",
+  "base_token": "2QCcwbZL7YgovUqvXmxoKJR8AZoHeGMtt4vj2YGSpump",
+  "created_at": "2026-11-13T11:20:51Z",
+  "reserve_usd_at_discovery": "3254.3967",
+  "fdv_usd_at_discovery": "4125.997180802"
+ }
+]

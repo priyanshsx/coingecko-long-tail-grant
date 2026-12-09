@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "5PCv65kNTzUcZ6gk1Uxwd1gM5WPmG4fimb18oJYMkqCe",
+  "name": "RINGSPAD / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "C23XvbWouzk2TzjkwKyFEhdJ39tQs6kvfcxsn3wring",
+  "created_at": "2026-11-13T11:56:33Z",
+  "reserve_usd_at_discovery": "80.1937",
+  "fdv_usd_at_discovery": "983.4872569"
+ }
+]

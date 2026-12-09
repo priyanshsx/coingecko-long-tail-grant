@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "EkEXwkZqweA8rbv31KwjbYzSE3SoSgez1VrYkvu6uY2w",
+  "name": "cateball / SOL",
+  "venue": "pumpswap",
+  "base_token": "4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump",
+  "created_at": "2026-11-22T09:06:49Z",
+  "reserve_usd_at_discovery": "1697.3359",
+  "fdv_usd_at_discovery": "1285.7305475347"
+ },
+ {
+  "pool": "eZeDqpiodAYfmG1fj2T9z6dhCEEocpUNYXhDHicSLnz",
+  "name": "MooSom / SOL",
+  "venue": "pumpswap",
+  "base_token": "BKSP127UTT12VbipELqWMpLRw744Q36oyhirxC9Wpump",
+  "created_at": "2026-11-22T09:05:08Z",
+  "reserve_usd_at_discovery": "1441.4762",
+  "fdv_usd_at_discovery": "1275.551065"
+ },
+ {
+  "pool": "8ap52dPB9Hd4aZUePMpNGwLThAbRuMVU9Mz3b5zkC4Ky",
+  "name": "DREAD / SOL",
+  "venue": "pumpswap",
+  "base_token": "QaHANxvNq5Tfkq1EHAQ6cUd15xw7kukBQgkJHjMpump",
+  "created_at": "2026-11-22T09:02:10Z",
+  "reserve_usd_at_discovery": "7021.1072",
+  "fdv_usd_at_discovery": "13424.4469042569"
+ }
+]

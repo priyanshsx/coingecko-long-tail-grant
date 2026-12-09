@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "E1nwZxG6X36ccQi3E3SCMsS3dpWmjFWceqihHaUesCoJ",
+  "name": "TXC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "38RE7ZQZ8Y4DmnHE6iuceWQkQE6T2qZkJyB9YfcSpump",
+  "created_at": "2026-11-30T04:43:33Z",
+  "reserve_usd_at_discovery": "18.8336",
+  "fdv_usd_at_discovery": "10014.847184355"
+ },
+ {
+  "pool": "UkCSrTmPEKty1NvhmS7KhEsuuVkgGwKtBEmSicsqehk",
+  "name": "FLYWHEEL / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "B7kh5Z7gqRXRWkhGiv7LReYStLCXYKpPKcET58243HpG",
+  "created_at": "2026-11-30T04:36:02Z",
+  "reserve_usd_at_discovery": "0.00000767611344501433",
+  "fdv_usd_at_discovery": "6.868885899"
+ },
+ {
+  "pool": "7dmXJ6JUQn1BfJmuKDUmBGzsGn5FtqXUxYboY4XvRWHb",
+  "name": "GAS / Rings",
+  "venue": "meteora-damm-v2",
+  "base_token": "EbzFkGNV1wv2YU9ax3EwBHC3Bz67GmqnA647QcEhDUSD",
+  "created_at": "2026-11-30T04:03:26Z",
+  "reserve_usd_at_discovery": "31.6783",
+  "fdv_usd_at_discovery": "13041.06126"
+ },
+ {
+  "pool": "61ruymBDVE8A37xf9cKQDfF6GRNyUxDiv4K8M5iD5Nmh",
+  "name": "PAX / Rings",
+  "venue": "meteora-damm-v2",
+  "base_token": "JE8zmsKRivXggZsJxXHBdCkako85YawNtU5hqS4upump",
+  "created_at": "2026-11-30T04:02:59Z",
+  "reserve_usd_at_discovery": "49.2249",
+  "fdv_usd_at_discovery": "626777.006248403"
+ },
+ {
+  "pool": "GPebBLoPP8pUgQ55toWShQEcVWG74jod5eVfVYXbqqdt",
+  "name": "OGDOGE / Rings",
+  "venue": "meteora-damm-v2",
+  "base_token": "utLyQQCPvjuCc6zeaXdsFeEC3JNdxKS3vxaZWoGdoge",
+  "created_at": "2026-11-30T04:02:41Z",
+  "reserve_usd_at_discovery": "88.1015",
+  "fdv_usd_at_discovery": "769958.103228187"
+ }
+]

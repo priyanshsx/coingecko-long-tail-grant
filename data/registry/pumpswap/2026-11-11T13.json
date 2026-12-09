@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "5AqryCwFck8etdkhpy3xjU5WGU33jTbGhYiy3YBpsyyW",
+  "name": "ape hao / SOL",
+  "venue": "pumpswap",
+  "base_token": "Fkc9FKhK1K8FSPtKkcjfGkpeb4waa3DspRXHmwvvpump",
+  "created_at": "2026-11-11T13:18:20Z",
+  "reserve_usd_at_discovery": "1232.2729",
+  "fdv_usd_at_discovery": "1407.505066"
+ },
+ {
+  "pool": "CmThV73KgdRfWq8Qe5Yv6sUFykSPgy1HR7oQCqYATSnH",
+  "name": "meme / SOL",
+  "venue": "pumpswap",
+  "base_token": "DFG7SwUG9cFCgRSWKgQVQqHwjdTVg5FYZDLZDejQpump",
+  "created_at": "2026-11-11T13:16:24Z",
+  "reserve_usd_at_discovery": "1312.7937",
+  "fdv_usd_at_discovery": "1210.032532083"
+ },
+ {
+  "pool": "5xgzaEH2xGWasfmm1S8PGzHgctGCAgCdCviKJiE9i1SS",
+  "name": "bro / SOL",
+  "venue": "pumpswap",
+  "base_token": "8wbxHYCKbGimALpDvNkxcvzGm1tAG4GN69Jzfejtpump",
+  "created_at": "2026-11-11T13:10:34Z",
+  "reserve_usd_at_discovery": "12719.9495",
+  "fdv_usd_at_discovery": "31203.911325998"
+ }
+]

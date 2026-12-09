@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "34jnjREAt4PGJ9bCaXEa1f1Bgx8HUTGyqZ3UgX3dhHvv",
+  "name": "INUVEST / SOL",
+  "venue": "pumpswap",
+  "base_token": "AFryXQmKrDEsvqLd8Cf3dSnm5hMW2qPXARU8MKZhpump",
+  "created_at": "2026-11-27T18:15:58Z",
+  "reserve_usd_at_discovery": "1222.564",
+  "fdv_usd_at_discovery": "1114.9597254198"
+ },
+ {
+  "pool": "Hv6weLhW5Yw4Uxcbmqn11n29itWHJpMSpggjhUAfWFtg",
+  "name": "boing / SOL",
+  "venue": "pumpswap",
+  "base_token": "4an4F8Wdi1tXUCFarrhcQvZY4MCVvixcRhT4pANusbha",
+  "created_at": "2026-11-27T18:08:29Z",
+  "reserve_usd_at_discovery": "1318.9193",
+  "fdv_usd_at_discovery": "1242.5675553845"
+ },
+ {
+  "pool": "B7BkVHeivvUD7swV9proA5MJjZTuouxJ4ApiwQAXf58U",
+  "name": "WN / SOL",
+  "venue": "pumpswap",
+  "base_token": "DTM3WcSEfo2Bip7wnbYFqNbyvxZpCY4i1MdomW4Rpump",
+  "created_at": "2026-11-27T18:02:37Z",
+  "reserve_usd_at_discovery": "1312.3913",
+  "fdv_usd_at_discovery": "1122.9941615603"
+ },
+ {
+  "pool": "BhbBTnidFQFyL8G8qVYcU8crDLe6byWJmSFynLGTNAwF",
+  "name": "Knoware / SOL",
+  "venue": "pumpswap",
+  "base_token": "xMi8Hh5i3pDPMsQLEo7Y84APrUqTJ5KHQ9HiXhApump",
+  "created_at": "2026-11-27T18:01:51Z",
+  "reserve_usd_at_discovery": "1431.3568",
+  "fdv_usd_at_discovery": "1455.24016"
+ },
+ {
+  "pool": "7xfNpHGuYZnAicqJkzw97yxWdKcXehXKwzF9JoKUAkM9",
+  "name": "pointless / PUMP",
+  "venue": "pumpswap",
+  "base_token": "4TKxE1CC4W7sp6iLEJJUdUzgFRfxGAq7Kj46Rv2Qpump",
+  "created_at": "2026-11-27T18:01:29Z",
+  "reserve_usd_at_discovery": "2128.0485",
+  "fdv_usd_at_discovery": "2087.88322"
+ }
+]

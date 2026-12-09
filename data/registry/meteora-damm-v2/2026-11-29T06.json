@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "AMFx8qL8EgCqnVyh6oXoEmq6MjqnGM2v63UbHzuK67Nq",
+  "name": "AI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4qXggivutw1uQiBKj4PYPHU1xzjRuYY2xpmXoyMtGzd2",
+  "created_at": "2026-11-29T06:13:08Z",
+  "reserve_usd_at_discovery": "3.1228",
+  "fdv_usd_at_discovery": "1.9533131461"
+ },
+ {
+  "pool": "CCAtkyvDonhF6XRoTV7TT8DvjERVXJmwiRKSDQHpHw5p",
+  "name": "AI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FaqDztxBzA3re8PuuPxuisBPBMBULGKZKD9KXeQx3mKT",
+  "created_at": "2026-11-29T06:02:54Z",
+  "reserve_usd_at_discovery": "3.1553",
+  "fdv_usd_at_discovery": "0.5160384953"
+ }
+]

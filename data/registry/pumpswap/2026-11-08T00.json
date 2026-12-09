@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "48qna6KLa4AQi6PYqP1SnMWswnC9L3fhsssHuJ7H5oPM",
+  "name": "PKL / SOL",
+  "venue": "pumpswap",
+  "base_token": "9LBeAW3McsaiNEjFHi1PLUvg4g3obginXq7WF4YXpump",
+  "created_at": "2026-11-08T00:30:22Z",
+  "reserve_usd_at_discovery": "7282.7133",
+  "fdv_usd_at_discovery": "15540.4551393017"
+ },
+ {
+  "pool": "DsJtvUXmFfbA6QShAee9XHmswwaNtYWMGk68hbVztWcR",
+  "name": "PIRATE / SOL",
+  "venue": "pumpswap",
+  "base_token": "GC2mgugLJxmsECBiWn41EnigcyVx4nW4AvPuutRepump",
+  "created_at": "2026-11-08T00:22:00Z",
+  "reserve_usd_at_discovery": "1096.9627",
+  "fdv_usd_at_discovery": "1057.5728055165"
+ },
+ {
+  "pool": "Hs5n9VP5obCAeyyBcTrV1T6LQrFLUPqaXZtSDkkRu7rw",
+  "name": "MAGGIE / SOL",
+  "venue": "pumpswap",
+  "base_token": "8rHoAfpdE89bi1SRRKaYUWfng3YpntoxZQyEQy9GPmZV",
+  "created_at": "2026-11-08T00:01:24Z",
+  "reserve_usd_at_discovery": "3576.1217",
+  "fdv_usd_at_discovery": "2849.9361389484"
+ },
+ {
+  "pool": "FZFbsxijxV4NTgacFsvrmHmFb7MVn5TkedmaRkorKQkT",
+  "name": "FOMOGIVING / SOL",
+  "venue": "pumpswap",
+  "base_token": "C1kd6g65hLXLF2xzM6Wu3XueXEN88dqCRBCHsEKhpump",
+  "created_at": "2026-11-08T00:00:10Z",
+  "reserve_usd_at_discovery": "1246.689",
+  "fdv_usd_at_discovery": "1221.594658"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "HkSo3gKw7L2uFTLoHobbgnj86gYbX79Rot19MyAfbCWd",
+  "name": "Fartcoin / SOL",
+  "venue": "pumpswap",
+  "base_token": "4gcnAzCrVk42h4Bd1qZEd8NqAMkpHYEZh2ptFFLZpump",
+  "created_at": "2026-11-10T19:24:42Z",
+  "reserve_usd_at_discovery": "1090.6425",
+  "fdv_usd_at_discovery": "1370.5265152476"
+ },
+ {
+  "pool": "8aXH6rxXMZMhHJP5Guv3pftYDvFKctZm73UzbGjyFSwt",
+  "name": "HUNG / JENSEN",
+  "venue": "pumpswap",
+  "base_token": "13tLLeS22DEdfw96bf4xwYrdtJWj2RFF6CedUp3opump",
+  "created_at": "2026-11-10T19:12:46Z",
+  "reserve_usd_at_discovery": "3819.0034",
+  "fdv_usd_at_discovery": "3069.2452084961"
+ },
+ {
+  "pool": "89RSdzZ3WNCeBoJfruvi6oMxBDYtNreLFVQcVq1oPhNQ",
+  "name": "DACITY / SOL",
+  "venue": "pumpswap",
+  "base_token": "5tBXkPVh716zSXHNZSr8i1PX7e6Uuj46JnBLdYchpump",
+  "created_at": "2026-11-10T19:03:10Z",
+  "reserve_usd_at_discovery": "1563.3565",
+  "fdv_usd_at_discovery": "1399.3102696571"
+ },
+ {
+  "pool": "32MHWqDt3bfDiwgEYegzDjyNHJShJ6AHujS4odW9A9dS",
+  "name": "Looby / SOL",
+  "venue": "pumpswap",
+  "base_token": "E2HPtLCsgb5fK3fxWBAJ4djqAejepWK6ZTqFazf5kgR6",
+  "created_at": "2026-11-10T19:01:24Z",
+  "reserve_usd_at_discovery": "8702.7089",
+  "fdv_usd_at_discovery": "20117.2855177725"
+ },
+ {
+  "pool": "GqjjR3kQTuPmxSG17cdkdBV9WmQLjcZf5ZjRekJK35TB",
+  "name": "Listen / SOL",
+  "venue": "pumpswap",
+  "base_token": "DX7KXgcZVthMH21EEMgqBQj1q7tyJhEpFCPFD29xpump",
+  "created_at": "2026-11-10T19:00:50Z",
+  "reserve_usd_at_discovery": "1114.6891",
+  "fdv_usd_at_discovery": "1395.9164239616"
+ },
+ {
+  "pool": "5Jqczh82U1fx7CFgdjdphPf7muYXPKUis6RXWJKNamb9",
+  "name": "\ud558\ucf69 / SOL",
+  "venue": "pumpswap",
+  "base_token": "mVAi21hm1FeBgH3mXNKidKznj8bsMZMhSjNQK7Zpump",
+  "created_at": "2026-11-10T19:00:44Z",
+  "reserve_usd_at_discovery": "1240.7936",
+  "fdv_usd_at_discovery": "1170.8479979988"
+ }
+]

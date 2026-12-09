@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "BuNzyN7LcnmKDrpNJUir8BDoCWmqTEfpG4vM3ybcyzUU",
+  "name": "Gas / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5KaoFZDRNa2Z1jj2Un9WgUcpmJifhhRAZqAPJVzpump",
+  "created_at": "2026-11-25T15:23:04Z",
+  "reserve_usd_at_discovery": "2.0811",
+  "fdv_usd_at_discovery": "3001.5602652152"
+ },
+ {
+  "pool": "8G4SaLSBEenwxNi7UV6N5ihvsQbkvKFvaikwtHjG6oQ8",
+  "name": "Gas / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5KaoFZDRNa2Z1jj2Un9WgUcpmJifhhRAZqAPJVzpump",
+  "created_at": "2026-11-25T15:21:05Z",
+  "reserve_usd_at_discovery": "1.9423",
+  "fdv_usd_at_discovery": "2971.3387222734"
+ },
+ {
+  "pool": "56LHQYV7CYR1TLFpqJuP4eEZrVRzX9Xx7EEhQ6uNwFYE",
+  "name": "Gas / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5KaoFZDRNa2Z1jj2Un9WgUcpmJifhhRAZqAPJVzpump",
+  "created_at": "2026-11-25T15:19:34Z",
+  "reserve_usd_at_discovery": "1.9363",
+  "fdv_usd_at_discovery": "2949.752341315"
+ },
+ {
+  "pool": "E3wXVpobFG1xRd9tFNkEDzWaR8RuioZEryTAzS5kVmXj",
+  "name": "Gas / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5KaoFZDRNa2Z1jj2Un9WgUcpmJifhhRAZqAPJVzpump",
+  "created_at": "2026-11-25T15:16:56Z",
+  "reserve_usd_at_discovery": "2.057",
+  "fdv_usd_at_discovery": "2872.1150154646"
+ },
+ {
+  "pool": "9aRQSp3LuT8uFgGtHGuPE1Y3ZeohvTr8wfb4oJ2uUWaV",
+  "name": "Gas / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5KaoFZDRNa2Z1jj2Un9WgUcpmJifhhRAZqAPJVzpump",
+  "created_at": "2026-11-25T15:15:17Z",
+  "reserve_usd_at_discovery": "2.0087",
+  "fdv_usd_at_discovery": "2877.8886024535"
+ },
+ {
+  "pool": "6KTfyVYXbpwd2VMKysXGoPjEmdvFGiYzTxdMCmDJawRj",
+  "name": "Gas / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5KaoFZDRNa2Z1jj2Un9WgUcpmJifhhRAZqAPJVzpump",
+  "created_at": "2026-11-25T15:13:46Z",
+  "reserve_usd_at_discovery": "2.0658",
+  "fdv_usd_at_discovery": "2962.5355942904"
+ }
+]

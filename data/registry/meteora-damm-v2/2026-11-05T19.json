@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "EzTJXBKAeqWBB4DWkapgiUFvxsHXU1tfhyxDFrtC2Gse",
+  "name": "Empire / LDZ",
+  "venue": "meteora-damm-v2",
+  "base_token": "EmpirdtfUMfBQXEjnNmTngeimjfizfuSBD3TN9zqzydj",
+  "created_at": "2026-11-05T19:58:25Z",
+  "reserve_usd_at_discovery": "1543.6692",
+  "fdv_usd_at_discovery": "47346.3856177706"
+ },
+ {
+  "pool": "2jQ3MHpbPZSLQjUjUJPH287LazFr7mBWz7yq3ckM2PKS",
+  "name": "Empire / LDZ",
+  "venue": "meteora-damm-v2",
+  "base_token": "EmpirdtfUMfBQXEjnNmTngeimjfizfuSBD3TN9zqzydj",
+  "created_at": "2026-11-05T19:57:01Z",
+  "reserve_usd_at_discovery": "1633.7331",
+  "fdv_usd_at_discovery": "47286.4414820208"
+ },
+ {
+  "pool": "HpTen7ZJELWECdRe4NnXDHvuwdpoRe21kf1SirzfXX6E",
+  "name": "ELONCOIN / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "57GBQgUHknYnnEvvmAzF3wqU6MUchzfJop1pXapuC6ea",
+  "created_at": "2026-11-05T19:50:23Z",
+  "reserve_usd_at_discovery": "416.3363",
+  "fdv_usd_at_discovery": "363.2684929"
+ },
+ {
+  "pool": "3wCNbfQsdZpAbZboWQCUu71dxiJYXJdCzajnT4qQSZD8",
+  "name": "TEST / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8GpeEJZ7ubtVjR4cNLFChbtAENtxGHkMeYt39tN1xJiG",
+  "created_at": "2026-11-05T19:44:01Z",
+  "reserve_usd_at_discovery": "2622.5932",
+  "fdv_usd_at_discovery": "2686.3230980417"
+ },
+ {
+  "pool": "7iB6z3ZSqnJ35DRRT4ZAiA5SP6wQ6q4PAz37QMH5iPsf",
+  "name": "ELON / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BNoyDSASULDEuDynue26j88gSvM4DmJjbBacLdtfb6ea",
+  "created_at": "2026-11-05T19:39:19Z",
+  "reserve_usd_at_discovery": "2173.6317",
+  "fdv_usd_at_discovery": "2908.2026293699"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "FjHDCBxPDMsTXyfVxQUNtcRzi3eLmfqYaVyGdzGehsoz",
+  "name": "HIKIKOMORI / STONK",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-10T02:44:29Z",
+  "reserve_usd_at_discovery": "7481.0465",
+  "fdv_usd_at_discovery": "156684.106567916"
+ },
+ {
+  "pool": "MAtwgQj1RX3v9nrEmtHgFrhWMZ7mrjTSVYoqQf44dV8",
+  "name": "CSR / SLINGTOSHI",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-10T02:21:28Z",
+  "reserve_usd_at_discovery": "10.9031",
+  "fdv_usd_at_discovery": "35098.61813"
+ },
+ {
+  "pool": "86TbbVs3AjfQnFWLkcJcxrj7uSee9LUdk7fF7jD7ckTD",
+  "name": "USDA / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "6WFqcUdcdBcuJjNW3RR2vKu5uGJrG5a4JQPt41mFZvpL",
+  "created_at": "2026-11-10T02:17:51Z",
+  "reserve_usd_at_discovery": "590.3409",
+  "fdv_usd_at_discovery": "2292.5010895738"
+ }
+]

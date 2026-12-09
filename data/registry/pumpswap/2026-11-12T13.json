@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "GkCJmWmG9XZncCBCgrLYHeNZmNJCcMwHda9oFDuhuxJr",
+  "name": "USVK / SOL",
+  "venue": "pumpswap",
+  "base_token": "Fcrtn1hSxfNnAD87yahjJJhdcc2XwKFvZA5Shc4Ppump",
+  "created_at": "2026-11-12T13:26:52Z",
+  "reserve_usd_at_discovery": "2.4222",
+  "fdv_usd_at_discovery": "1.1914149731"
+ },
+ {
+  "pool": "3i2YbDJvcHortSE5Nn7nkXJifoX8jjAo5xo42hqfcWN5",
+  "name": "USDEM / SOL",
+  "venue": "pumpswap",
+  "base_token": "9L9XBcrRaMWLb18T837fB1JP73MCD7ANdRrdkdSqpump",
+  "created_at": "2026-11-12T13:16:57Z",
+  "reserve_usd_at_discovery": "37.955",
+  "fdv_usd_at_discovery": "31.38517702"
+ },
+ {
+  "pool": "C11ucSZ7YTgYJiQH6Z72vQFa4eYuFWHU1ZSTuPU7F44e",
+  "name": "ChatGPT / SOL",
+  "venue": "pumpswap",
+  "base_token": "Gw479MQ33aYK6nRJvKq2JFTR7CQibJ4QYK4yHstnVATs",
+  "created_at": "2026-11-12T13:15:30Z",
+  "reserve_usd_at_discovery": "1093.2883",
+  "fdv_usd_at_discovery": "1293.0324077463"
+ }
+]

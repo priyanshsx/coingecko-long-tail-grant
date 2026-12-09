@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "DraFxdXkJkZCMRU98xNiTFAEjvArJYJYeeTodrEzJyrG",
+  "name": "HULKED / SOL",
+  "venue": "pumpswap",
+  "base_token": "Be44oCNDSDBsR3u15Btx28nPcQLwk6WCe88eEZPpump",
+  "created_at": "2026-11-30T15:11:36Z",
+  "reserve_usd_at_discovery": "1380.3965",
+  "fdv_usd_at_discovery": "1342.74723"
+ },
+ {
+  "pool": "6gWWU1Bhiak4yKkRKC7zpexPu4QUcMtZz31KCmWSt69o",
+  "name": "AORA / SOL",
+  "venue": "pumpswap",
+  "base_token": "7bqhXptzL1K3EitH7kxXsGzJJzkA7LfbJ39BwhaQpump",
+  "created_at": "2026-11-30T15:11:32Z",
+  "reserve_usd_at_discovery": "2097.5549",
+  "fdv_usd_at_discovery": "2902.241709"
+ },
+ {
+  "pool": "AvkSQkwmBST5YPf9VpiH7a25a88Eqt4VMEfy4QDfvTyt",
+  "name": "MOAT / USDC",
+  "venue": "pumpswap",
+  "base_token": "3ZLBQyUYfnaxdqcbs5JPb4A3QoLkZQoct6V1pXarpump",
+  "created_at": "2026-11-30T15:10:15Z",
+  "reserve_usd_at_discovery": "3.0456",
+  "fdv_usd_at_discovery": "1.6401759252"
+ },
+ {
+  "pool": "2fquYnvfFaeZJyu4t1ULgB373R2Ge2pWn73j6L9GE8jS",
+  "name": "NYHROX / SOL",
+  "venue": "pumpswap",
+  "base_token": "FsENdxC9bz3WPESmsnecjDVcRwpreNEafSt8hbRwpump",
+  "created_at": "2026-11-30T15:02:38Z",
+  "reserve_usd_at_discovery": "1252.22",
+  "fdv_usd_at_discovery": "1427.695973"
+ },
+ {
+  "pool": "A2NDpsspzAZyDFHCeyhzsHM5gZxFae8hJ9PAZRQvS7Th",
+  "name": "ABR / SOL",
+  "venue": "pumpswap",
+  "base_token": "nFtkVcdio7xuWXGTQLQzTHYAFYjiUoqR1ECmqLupump",
+  "created_at": "2026-11-30T15:02:05Z",
+  "reserve_usd_at_discovery": "1291.7058",
+  "fdv_usd_at_discovery": "1314.6920727655"
+ }
+]

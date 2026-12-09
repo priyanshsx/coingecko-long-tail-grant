@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "4BbCEk4K8w6Ye34HnjXok82rieUDdRtzURPrxviFAGxr",
+  "name": "HIKIKOMORI / HIKI",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-20T01:42:48Z",
+  "reserve_usd_at_discovery": "280.1298",
+  "fdv_usd_at_discovery": "158801.013834413"
+ },
+ {
+  "pool": "9T2fztTA4uiWdz5RhUAaKHsz579osV2kbiswsju6HaiE",
+  "name": "BTC2 / Rings",
+  "venue": "meteora-damm-v2",
+  "base_token": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
+  "created_at": "2026-11-20T01:00:37Z",
+  "reserve_usd_at_discovery": "144.7445",
+  "fdv_usd_at_discovery": "37050.263712"
+ }
+]

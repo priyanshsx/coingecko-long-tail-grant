@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "FJSMvMR5bysnMZUkQgjadYFk4fpR3VRPCXbFbEaFXZQ1",
+  "name": "debtdog / SOL",
+  "venue": "pumpswap",
+  "base_token": "4gyubJ7sqYDySUDmVFEfSdvvC43F1eWLUXgEHDDWpump",
+  "created_at": "2026-11-07T13:18:46Z",
+  "reserve_usd_at_discovery": "1840.2851",
+  "fdv_usd_at_discovery": "1691.840107637"
+ },
+ {
+  "pool": "CrrYbad77F4KNUBhpnUTUufYHt8gcbGZQhfc2uZaamt7",
+  "name": "BTC / SOL",
+  "venue": "pumpswap",
+  "base_token": "CZRtwCDJy4cKNvtVwtgGqeEGzLnCDJdTkexgpEsMpump",
+  "created_at": "2026-11-07T13:16:55Z",
+  "reserve_usd_at_discovery": "1724.3013",
+  "fdv_usd_at_discovery": "1577.9654820565"
+ }
+]

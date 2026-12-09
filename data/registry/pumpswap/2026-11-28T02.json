@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "486AP8y3yHXuLUnKanFWuwYX9pjhuML9yYBQya5Agnbe",
+  "name": "KAI / SOL",
+  "venue": "pumpswap",
+  "base_token": "FDBJAzaJkbsvtVspCfqrDGvwtHjmPcLnGwgsMFrUpump",
+  "created_at": "2026-11-28T02:13:45Z",
+  "reserve_usd_at_discovery": "2969.6064",
+  "fdv_usd_at_discovery": "3877.1137058099"
+ },
+ {
+  "pool": "ChQLeEvjAj14L7vkesqjXvELdPYiLFK3tYnFoTBHdye7",
+  "name": "DAW / SOL",
+  "venue": "pumpswap",
+  "base_token": "6NZANPwagg8qLrfi2mk9HyCXWWAVnhsv4CiqWuHPpump",
+  "created_at": "2026-11-28T02:10:11Z",
+  "reserve_usd_at_discovery": "2593.2014",
+  "fdv_usd_at_discovery": "2847.0456781408"
+ },
+ {
+  "pool": "HizzDqFx66uuigPH6psu1G2hEMNbuPRzFKU8nzYBTbhb",
+  "name": "BASKET / SOL",
+  "venue": "pumpswap",
+  "base_token": "GpQaMqaTZFfGp1W6QtfGpeD3Ru61KMFd6pgWb6Wupump",
+  "created_at": "2026-11-28T02:09:04Z",
+  "reserve_usd_at_discovery": "1171.0935",
+  "fdv_usd_at_discovery": "1108.8109438327"
+ },
+ {
+  "pool": "4iPp8MyeYJKwzp57YistYCMZfVh83RMxxoFSfQrrbTsa",
+  "name": "EI / SOL",
+  "venue": "pumpswap",
+  "base_token": "5vGRfzbX2rUYdTKfJnbgbAdv9wTv4YuTgfU7iLFapump",
+  "created_at": "2026-11-28T02:05:16Z",
+  "reserve_usd_at_discovery": "1299.3972",
+  "fdv_usd_at_discovery": "1245.8168503915"
+ },
+ {
+  "pool": "AN1Ck4BcKFWc8L1RzqzDvyTe5CFFzmofPNN9ju4TGtNz",
+  "name": "DAWKOIN / SOL",
+  "venue": "pumpswap",
+  "base_token": "4y6MCVxaBY1mXoufWN7urs9xHYim4Mj3gDzMfNVkpump",
+  "created_at": "2026-11-28T02:04:56Z",
+  "reserve_usd_at_discovery": "1240.8637",
+  "fdv_usd_at_discovery": "1102.3817160934"
+ }
+]

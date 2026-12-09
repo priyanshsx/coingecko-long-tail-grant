@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6ucauCRVGCuganhzMzZGLVdYNMD48gZDxGuxWWrzX6ph",
+  "name": "ETHEREM / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8CbCH51PziZKvD1k9M9qy24CqfkmNSiprRjT14xNQTZT",
+  "created_at": "2026-11-28T00:46:25Z",
+  "reserve_usd_at_discovery": "12.4973",
+  "fdv_usd_at_discovery": "1755.3815772059"
+ },
+ {
+  "pool": "FYZi1G7KJ9Zj7WckCoBD17zKykLCzTLcRU4PVGSVG2FW",
+  "name": "MoonBoy / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "3jF3Ut6aEA2aGWH2QTpedSxGHc2DV8XF3pRdMKofCGGw",
+  "created_at": "2026-11-28T00:46:03Z",
+  "reserve_usd_at_discovery": "7.2549",
+  "fdv_usd_at_discovery": "16.9945315506"
+ },
+ {
+  "pool": "6NnxN4GURXLF1pb8d2uWTa4uXzyURriAz4MamXZkswqP",
+  "name": "ETHEREM / BITGOIN",
+  "venue": "meteora-damm-v2",
+  "base_token": "8CbCH51PziZKvD1k9M9qy24CqfkmNSiprRjT14xNQTZT",
+  "created_at": "2026-11-28T00:45:42Z",
+  "reserve_usd_at_discovery": "5406.8692",
+  "fdv_usd_at_discovery": "18374.5568757386"
+ },
+ {
+  "pool": "6VxucyJRTbi6WzX3wSZe4bpW5eHHC4EeJrCcsJXhynPw",
+  "name": "LEAN / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111",
+  "created_at": "2026-11-28T00:02:10Z",
+  "reserve_usd_at_discovery": "66461.3392",
+  "fdv_usd_at_discovery": "668691.45825464"
+ }
+]

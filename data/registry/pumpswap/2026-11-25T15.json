@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "BnR3kT93PUxNYCCDnNgDtnk56U1V1Lho3MV9C7sUcqpt",
+  "name": "BIAO / SOL",
+  "venue": "pumpswap",
+  "base_token": "As3XtYSstuVdrVyb6sJZZ77Tu8JvjTBg6S6hgPv4pump",
+  "created_at": "2026-11-25T15:08:24Z",
+  "reserve_usd_at_discovery": "2207.0931",
+  "fdv_usd_at_discovery": "2181.7638392061"
+ },
+ {
+  "pool": "9QqAjKo8PLMMwats54hq14kMSkjjfGvNghWGRc22RwSA",
+  "name": "Blub / SOL",
+  "venue": "pumpswap",
+  "base_token": "Fz5WCtMLJ7QQPKPZ7rgP6Hzac1EbRmRYgjkyTpdSpump",
+  "created_at": "2026-11-25T15:02:09Z",
+  "reserve_usd_at_discovery": "1439.9233",
+  "fdv_usd_at_discovery": "1249.2469314849"
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "4zEBehVWLr3bHNTWvCJBwipigQV92mg6Jwdc57f3vnHY",
+  "name": "TENEX / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "GpCiqGaWm9Lk98r8iFr5W32dkFMVq8suBRDdkfqbpump",
+  "created_at": "2026-11-30T01:34:49Z",
+  "reserve_usd_at_discovery": "34.9732",
+  "fdv_usd_at_discovery": "15274.5670050865"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "DvGuk8anKso7mKxfUun6oGKZP8VW84hLPUTn56mhinUX",
+  "name": "ANSEM / SOL",
+  "venue": "pumpswap",
+  "base_token": "DD23R2DJFKxUCB2CUvogviVhHA7D9RTsjbrFKWBzpump",
+  "created_at": "2026-11-24T09:14:16Z",
+  "reserve_usd_at_discovery": "7937.9813",
+  "fdv_usd_at_discovery": "16849.2910038243"
+ },
+ {
+  "pool": "CVDvBDaahCNGS4i9btz9Pfgqv1dZinCP9h67dHqSJqwW",
+  "name": "PREDICTOOR / SOL",
+  "venue": "pumpswap",
+  "base_token": "3EW4ZuPa6tPpDnatY7oqGzFdMiPYfr7USormC8C6pump",
+  "created_at": "2026-11-24T09:01:41Z",
+  "reserve_usd_at_discovery": "87.5007",
+  "fdv_usd_at_discovery": "328.5580816193"
+ },
+ {
+  "pool": "4DaiZ4KtRhkcFWQUGeFCRkrs9xFt7w8jHozhEMG4jdvT",
+  "name": "scamsem / SOL",
+  "venue": "pumpswap",
+  "base_token": "4pf9HEnkdN3ihjVbfZg2NwbZkCJyUk4na44oysuWpump",
+  "created_at": "2026-11-24T09:00:08Z",
+  "reserve_usd_at_discovery": "2363.2727",
+  "fdv_usd_at_discovery": "2295.8035863361"
+ }
+]

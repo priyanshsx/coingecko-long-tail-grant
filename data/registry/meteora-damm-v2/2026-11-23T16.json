@@ -1,0 +1,65 @@
+[
+ {
+  "pool": "8AcchVKEa866kWjnYzvXzRHqxVmqiTufuWDw3dQEcsWa",
+  "name": "JENSEN / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5nwWCBQgvotMHwE5BArpvhtVv6FJM9yaqoCEMS8DkADf",
+  "created_at": "2026-11-23T16:34:07Z",
+  "reserve_usd_at_discovery": "2.3571",
+  "fdv_usd_at_discovery": "1.241848416"
+ },
+ {
+  "pool": "58HWt951jWBqCGURFQFT8tXBSb5QhHoBsM3DvXNC1PRy",
+  "name": "CSR / CYBERLEEK",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-23T16:25:42Z",
+  "reserve_usd_at_discovery": "5.925",
+  "fdv_usd_at_discovery": "35210.00491"
+ },
+ {
+  "pool": "F9eUCYXe5f1Upgr3ybEg6AYVpDM18seFgTfVNDCJQFPs",
+  "name": "\u202eKCIWDOG / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "CFsDL9dF2Y7t8eJC4i8CoxykYn3Q1taf1poBb3VwJvP9",
+  "created_at": "2026-11-23T16:23:27Z",
+  "reserve_usd_at_discovery": "0.1615",
+  "fdv_usd_at_discovery": "0.1316961421"
+ },
+ {
+  "pool": "69wLLh8sNeswQzmRBJdMUK4g63EfeDtGYmTyjz5V5jVh",
+  "name": "DOGE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HRirYP3sawu2ghS6K9tt6oNCFr3U5zE73QFopuEHSfGP",
+  "created_at": "2026-11-23T16:20:16Z",
+  "reserve_usd_at_discovery": "6.1166",
+  "fdv_usd_at_discovery": "205162.001156351"
+ },
+ {
+  "pool": "E48nNnJCziLzj1qZGhKSKT7LtFpqz9axw6nref6A7ZiK",
+  "name": "HIKIKOMORI / STJUDE",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-23T16:17:18Z",
+  "reserve_usd_at_discovery": "234.5336",
+  "fdv_usd_at_discovery": "158469.913998631"
+ },
+ {
+  "pool": "5ChL8bLfXhnJzX3pQqzCvrJLX2p64wBUb62WepMTkJGA",
+  "name": "HIKIKOMORI / Fartcoin",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-23T16:13:36Z",
+  "reserve_usd_at_discovery": "107.2361",
+  "fdv_usd_at_discovery": "155033.328295526"
+ },
+ {
+  "pool": "9bbb2qH6qo94QAG6vrLcrrrrdrs5onuZWmwrMfmmqgTP",
+  "name": "HIKIKOMORI / PsyopAnime",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-23T16:07:52Z",
+  "reserve_usd_at_discovery": "121.4088",
+  "fdv_usd_at_discovery": "157454.106188269"
+ }
+]

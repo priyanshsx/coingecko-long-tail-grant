@@ -1,0 +1,182 @@
+[
+ {
+  "pool": "2MZjUTRL1EAupUgdGXY4x84r4TkhX2834ecPmUdcMujg",
+  "name": "Pois / SOL",
+  "venue": "pumpswap",
+  "base_token": "5rKE7b8Bk6YeNfAAZM4LHbuEPt33oon3PLiAeqzEpump",
+  "created_at": "2026-12-04T14:08:31Z",
+  "reserve_usd_at_discovery": "1227.601",
+  "fdv_usd_at_discovery": "1165.2609951892"
+ },
+ {
+  "pool": "9HN3mw8b2Mh3zFoEqQGWJCddTbd4rCGxes6gZpKHYVgA",
+  "name": "Frankie / SOL",
+  "venue": "pumpswap",
+  "base_token": "AR9bxEHPNWKufVAJExxCwEzCWVaxMEDh4EuE41E8m28T",
+  "created_at": "2026-12-04T14:08:10Z",
+  "reserve_usd_at_discovery": "0.00306753918511552",
+  "fdv_usd_at_discovery": "299605.4023"
+ },
+ {
+  "pool": "Bgie3qbEnbhgHmgHZN9Q3oKTaFxmNVrVnXgwdFwvzkNF",
+  "name": "Frankie / SOL",
+  "venue": "pumpswap",
+  "base_token": "4Qtm2aoXGCzNdo8TsSVsKsieZPscT5MB86N3GKeGYsKQ",
+  "created_at": "2026-12-04T14:06:57Z",
+  "reserve_usd_at_discovery": "0.0007617000617",
+  "fdv_usd_at_discovery": "538.7134279505"
+ },
+ {
+  "pool": "6adVGiXnKwdqSH8gccXwHJ7eaPqD8ofvzqpCSQ8aR5g2",
+  "name": "FRANKIE / SOL",
+  "venue": "pumpswap",
+  "base_token": "FqGf4XaDHKdz66BVWxM7XpzipiNhKsf4SMuj215kVaSG",
+  "created_at": "2026-12-04T14:06:33Z",
+  "reserve_usd_at_discovery": "0.0000246128279982469",
+  "fdv_usd_at_discovery": "104589.092"
+ },
+ {
+  "pool": "vLjUhmUDrt3sqZ9GyjJ7qcTZ1dEoAhdw2guW491j2t4",
+  "name": "SON / SOL",
+  "venue": "pumpswap",
+  "base_token": "GJXVHTsJe2xV7YrZixRVyCaJ2cJSzbyLzF7QCvbnBETe",
+  "created_at": "2026-12-04T14:06:31Z",
+  "reserve_usd_at_discovery": "0.0061",
+  "fdv_usd_at_discovery": "43.47512844"
+ },
+ {
+  "pool": "Fuz7AbX4D69WXBWyKeNiyf3Fa3LKm7NVA6oT1ErNEhCV",
+  "name": "Wsclock / SOL",
+  "venue": "pumpswap",
+  "base_token": "FzfN3xNftFg4cfrGsiaqdhUeEch5Cu5Kvkq7475rbonk",
+  "created_at": "2026-12-04T14:06:29Z",
+  "reserve_usd_at_discovery": "0.002403602108",
+  "fdv_usd_at_discovery": "19359.536046"
+ },
+ {
+  "pool": "5FZ9A5ciJ215NPgD61J84qEMPWLiRscZe8PHbmCKEvxt",
+  "name": "Frankie / SOL",
+  "venue": "pumpswap",
+  "base_token": "7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ",
+  "created_at": "2026-12-04T14:05:59Z",
+  "reserve_usd_at_discovery": "1409.9926",
+  "fdv_usd_at_discovery": "1343.005146572"
+ },
+ {
+  "pool": "AEa2nZBsB4oco5o53JEeYLEwkqvEk4s2N7dU2jgMxaTj",
+  "name": "QRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "8Wm2bZKzE5e7HCf8PepmwRrkhPQFPh2wYoETw5v2eFRg",
+  "created_at": "2026-12-04T14:05:54Z",
+  "reserve_usd_at_discovery": "0.001233659916",
+  "fdv_usd_at_discovery": "33231.48603"
+ },
+ {
+  "pool": "E7fB2ijTQbciu81RV4nGbcwevzHftE4mAHKyLHcGZuF1",
+  "name": "Datacat / SOL",
+  "venue": "pumpswap",
+  "base_token": "2WpF4Q1EejNq6Qpyde2i91sEHerincoA8jwkqtF32BRV",
+  "created_at": "2026-12-04T14:05:18Z",
+  "reserve_usd_at_discovery": "0.0063",
+  "fdv_usd_at_discovery": "1.3294184053"
+ },
+ {
+  "pool": "FehseCzMvcNc8KXJaV923nfV8YdzhZCNwrhGiXdc7Bpc",
+  "name": "WLFI / SOL",
+  "venue": "pumpswap",
+  "base_token": "Ava1Pi7r6fAdqfw1dcSFGph74Q384ufhMibGjX1upTky",
+  "created_at": "2026-12-04T14:05:16Z",
+  "reserve_usd_at_discovery": "3.0518",
+  "fdv_usd_at_discovery": "5.165067901"
+ },
+ {
+  "pool": "69Fjoi7tJvH8f7kYLEDGFopu16rjMfg1w1PXt4CEoox5",
+  "name": "WLFI / SOL",
+  "venue": "pumpswap",
+  "base_token": "Ckx2CKadMFdALdqysdwEQzTUD5jCQn2T2jrEQauZoCp6",
+  "created_at": "2026-12-04T14:03:40Z",
+  "reserve_usd_at_discovery": "5.6063",
+  "fdv_usd_at_discovery": "5.022855964"
+ },
+ {
+  "pool": "8pc86J5Yw9M5o8pWPQmsYBZa1UAcyguf9zbhaDG9sLc3",
+  "name": "QI / SOL",
+  "venue": "pumpswap",
+  "base_token": "FRHWTVujYgjEA2NrtGQd9jbZdH6FXR9pSkNTeXWR2rW1",
+  "created_at": "2026-12-04T14:03:40Z",
+  "reserve_usd_at_discovery": "0.00123339835440862",
+  "fdv_usd_at_discovery": "21099.88487"
+ },
+ {
+  "pool": "GSptHrmt2UXZA8UxxwfVWDjBNo7VKkCTueSyU2n2yNaW",
+  "name": "DOF / SOL",
+  "venue": "pumpswap",
+  "base_token": "7EZBxiYVnrgokdgsLPHbiKyuAXAG8GuTbYQT63hpump",
+  "created_at": "2026-12-04T14:03:30Z",
+  "reserve_usd_at_discovery": "1112.0036",
+  "fdv_usd_at_discovery": "1069.7115368163"
+ },
+ {
+  "pool": "6JY6rL89F5Dn4oHATbgbGP8XbnzR6EELRAgWksYndNRr",
+  "name": "Anthropic / SOL",
+  "venue": "pumpswap",
+  "base_token": "AEwLZL85ti4Hg2Yhpd5fKHAwcxZneXJx4RPFBbH1pump",
+  "created_at": "2026-12-04T14:03:09Z",
+  "reserve_usd_at_discovery": "1226.0897",
+  "fdv_usd_at_discovery": "1131.623855721"
+ },
+ {
+  "pool": "8gwcku1s1C4b1Jjc4HLQPi4qUQ6Bg65Vtsdc5LGxGyXd",
+  "name": "Datacat / SOL",
+  "venue": "pumpswap",
+  "base_token": "4uuXZij5ZHgLzkhvXEWoZYnPCche4vJ25D9pMKvvWPFn",
+  "created_at": "2026-12-04T14:01:46Z",
+  "reserve_usd_at_discovery": "0.0061",
+  "fdv_usd_at_discovery": "6906.5315150942"
+ },
+ {
+  "pool": "7PGGr6yBwrrzfzabwNV3RWbph6DiNzE2RAEXjqQ4JrXk",
+  "name": "Suzy / SOL",
+  "venue": "pumpswap",
+  "base_token": "3uyRc4fEDy22pGTtDMHYi41D3c3YpdACoBKivRfuWwtK",
+  "created_at": "2026-12-04T14:01:43Z",
+  "reserve_usd_at_discovery": "0.0061",
+  "fdv_usd_at_discovery": "130802.2676"
+ },
+ {
+  "pool": "AmRyDxQTjQz1BeLKF6BiRuxd3byUHqaMPMHwvac9jX9v",
+  "name": "QRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "EzWsdEom7kaCvviTcLv6DNQtgNGz9fiARozGBzdstZ1d",
+  "created_at": "2026-12-04T14:01:37Z",
+  "reserve_usd_at_discovery": "0.0305",
+  "fdv_usd_at_discovery": "33371.14311"
+ },
+ {
+  "pool": "DQxMgejBnTy7mey5Zxrfg5x2RrMieJW2Wu5aHKSNsa4S",
+  "name": "QI / SOL",
+  "venue": "pumpswap",
+  "base_token": "CjkUMHj7vZ2pERJvCzp4jEinJb6hHGZKWvVxQK9a7CP5",
+  "created_at": "2026-12-04T14:01:31Z",
+  "reserve_usd_at_discovery": "0.0433",
+  "fdv_usd_at_discovery": "13.22962317"
+ },
+ {
+  "pool": "HC8kqrAjtt6AkFyRAE4wKLVauCzLV2xfZfUUE8qsccKk",
+  "name": "dog / SOL",
+  "venue": "pumpswap",
+  "base_token": "45fw7oD6pnQULf4hcm3JLKurQ8QGu4R7oyvRQusEBdjV",
+  "created_at": "2026-12-04T14:01:29Z",
+  "reserve_usd_at_discovery": "0.00131745055441088",
+  "fdv_usd_at_discovery": "5.148726"
+ },
+ {
+  "pool": "Hi4ah8HYG5PpnzekyMxm4jpAcXVPJTRUjzVeeftHQpvv",
+  "name": "WLFI / SOL",
+  "venue": "pumpswap",
+  "base_token": "CJNU4St3DecJWQpYS1RXhp4TShRQ5j5Lab5iZCnWh45v",
+  "created_at": "2026-12-04T14:01:24Z",
+  "reserve_usd_at_discovery": "5.6554",
+  "fdv_usd_at_discovery": "4.958325212"
+ }
+]

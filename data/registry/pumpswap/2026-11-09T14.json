@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "7PPbSosQBjrNLeCtMYNcBWN5cA2pT6AWVRJHnQtenkLS",
+  "name": "MIMOSO / PUMP",
+  "venue": "pumpswap",
+  "base_token": "a1deAS4gQ4AiQs8mFrugcNChKoREsNSmYnDbsoopump",
+  "created_at": "2026-11-09T14:11:24Z",
+  "reserve_usd_at_discovery": "795.7702",
+  "fdv_usd_at_discovery": "3857.5243969219"
+ }
+]

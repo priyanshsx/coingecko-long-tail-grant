@@ -1,0 +1,65 @@
+[
+ {
+  "pool": "2fa7bGqjoxspRoTBqMRME4wBBMc4iDHQvTfmLGrZhXv2",
+  "name": "avalanche / SOL",
+  "venue": "pumpswap",
+  "base_token": "CpsGS1uqg5sgDG16Peio5wXCJekgZwAt5zVhV89mpump",
+  "created_at": "2026-11-27T02:15:54Z",
+  "reserve_usd_at_discovery": "1287.8647",
+  "fdv_usd_at_discovery": "1124.1871043071"
+ },
+ {
+  "pool": "9EUAm7KA1epe7mfUnuWgPCLxn2qGKUsv1LA6GfnAtDSV",
+  "name": "Thanksgiving / SOL",
+  "venue": "pumpswap",
+  "base_token": "6CivJJZhRfkL9Efumy4mJWqcqMpmHpT9uY66TfE5pump",
+  "created_at": "2026-11-27T02:15:20Z",
+  "reserve_usd_at_discovery": "1332.2032",
+  "fdv_usd_at_discovery": "1458.6727947336"
+ },
+ {
+  "pool": "4THKsUEeUF9gJp6UhsCvhXBPuyyftCyrgS83xwtFvxV3",
+  "name": "CORNSUGAR / SOL",
+  "venue": "pumpswap",
+  "base_token": "3wBf3h6uxqAsb2RizqQudNGK1VAUKew2H9GpQtHDpump",
+  "created_at": "2026-11-27T02:14:18Z",
+  "reserve_usd_at_discovery": "1268.994",
+  "fdv_usd_at_discovery": "1409.9767649802"
+ },
+ {
+  "pool": "9s1uPZZuzpPu1qNLPr7VDn8azXxxbXRAyEtanZv8PsAr",
+  "name": "DragonRiders / SPCX",
+  "venue": "pumpswap",
+  "base_token": "5xrT8y2KU2YwzipwCMNxxTc8KAGQd4wjtGTc2WyJJCMh",
+  "created_at": "2026-11-27T02:09:49Z",
+  "reserve_usd_at_discovery": "3619.7416",
+  "fdv_usd_at_discovery": "3187.2816143876"
+ },
+ {
+  "pool": "C7yTg6kJdVgF3oDRnCCupm3QS9i4uGSHf3j5VaKV2KRr",
+  "name": "Unicorn / SOL",
+  "venue": "pumpswap",
+  "base_token": "8KoMe1tH3hqMVsdDjiASwfCZzkvVt2e1L2Y7NEeypump",
+  "created_at": "2026-11-27T02:09:06Z",
+  "reserve_usd_at_discovery": "1142.3853",
+  "fdv_usd_at_discovery": "1290.5293035618"
+ },
+ {
+  "pool": "6NCGHPJaUvbuZ5um6QiECz99raF6FqaxhQHKeZzJ39YX",
+  "name": "CI / SOL",
+  "venue": "pumpswap",
+  "base_token": "BWEu8LQjShhCQFuYKEfKtnDXxahAsk4Ffw5qY3yrpump",
+  "created_at": "2026-11-27T02:06:33Z",
+  "reserve_usd_at_discovery": "1334.7783",
+  "fdv_usd_at_discovery": "1357.7125252866"
+ },
+ {
+  "pool": "Hsd6xNtBhTyT6GS3uJg4C4Qpa9qaEuwVAW8McEht9xBq",
+  "name": "EVELYN / SOL",
+  "venue": "pumpswap",
+  "base_token": "9eaQQrcwL6xMbYLeo8EQ3ysX8iR7HVzho9u5eqMLpump",
+  "created_at": "2026-11-27T02:04:49Z",
+  "reserve_usd_at_discovery": "1339.896",
+  "fdv_usd_at_discovery": "1347.576507076"
+ }
+]

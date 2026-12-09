@@ -5,7 +5,8 @@
 #
 # Definitions (also published in the README):
 #   launch price      close of the first hour with a trade
-#   trading at day N  at least one trade on or after day N
+#   volume on day N   USD traded in the 24 hours starting at day N
+#   active at day N   volume on day N of at least ACTIVE_DAY_VOLUME_USD
 #   return at day N   last traded price at day N vs launch price
 #   max loss          lowest price in the first 30 days vs launch price
 #   days underwater   days in the first 30 that closed below launch price
@@ -15,7 +16,8 @@
 # Imports libraries
 import pandas as pd
 
-from config import CHECKPOINTS, HORIZON_DAYS, PULL_WINDOWS_MIN
+from config import (CHECKPOINTS, HORIZON_DAYS, PULL_WINDOWS_MIN,
+                    ACTIVE_DAY_VOLUME_USD, MIN_CANDLE_VOLUME_USD)
 from discover import parse_ts
 #--------------------------------------------------------------#
 
@@ -51,19 +53,30 @@ def price_metrics(df, created, now):
     out["days_observed"] = len(daily)
     out["days_underwater"] = int((daily < launch_price).sum())
 
-    # Checkpoints are only filled once the pool is old enough to have reached them
+    # Checkpoints are only filled once the pool is old enough to have reached them.
+    # Activity needs the whole of day N observed, so it waits one day longer.
     for n in CHECKPOINTS:
+        t = created + pd.Timedelta(days=n)
+
         if age_days >= n:
-            t = created + pd.Timedelta(days=n)
-            out[f"trading_d{n}"] = bool((df["ts"] >= t).any())
             before = path[path.index <= t]
             out[f"return_d{n}"] = (before.iloc[-1] / launch_price - 1) if len(before) else None
         else:
-            out[f"trading_d{n}"] = None
             out[f"return_d{n}"] = None
 
+        if age_days >= n + 1:
+            day_n = df[(df["ts"] >= t) & (df["ts"] < t + pd.Timedelta(days=1))]
+            volume = day_n["volume"].sum()
+            out[f"volume_d{n}"] = volume
+            out[f"active_d{n}"] = bool(volume >= ACTIVE_DAY_VOLUME_USD)
+        else:
+            out[f"volume_d{n}"] = None
+            out[f"active_d{n}"] = None
+
+    # Last trade ignores dust candles
+    real = df[df["volume"] >= MIN_CANDLE_VOLUME_USD]
     first_week = df[df["ts"] < created + pd.Timedelta(days=7)]
-    out["hours_to_last_trade"] = (df["ts"].iloc[-1] - created) / pd.Timedelta(hours=1)
+    out["hours_to_last_trade"] = ((real["ts"].iloc[-1] - created) / pd.Timedelta(hours=1)) if len(real) else None
     out["trading_hours_first_7d"] = len(first_week)
     out["volume_usd_first_7d"] = first_week["volume"].sum()
 

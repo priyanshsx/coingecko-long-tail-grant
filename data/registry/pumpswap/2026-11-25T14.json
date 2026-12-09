@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "68dWzorvjdtqaYsnxKqDSkoNyH3nfRH6ShcVdVKKBD4D",
+  "name": "nSAI / SOL",
+  "venue": "pumpswap",
+  "base_token": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+  "created_at": "2026-11-25T14:09:53Z",
+  "reserve_usd_at_discovery": "49815.4469",
+  "fdv_usd_at_discovery": "574804.469705619"
+ },
+ {
+  "pool": "G9ioMUA5QG2wg6DYdi8cgwkcpN8jPE5ZG9QBnuAXZDov",
+  "name": "pepe / SOL",
+  "venue": "pumpswap",
+  "base_token": "26P9wkcmvvkDQT9zkQ5v9KxNpornnZcF2muwjuf3pump",
+  "created_at": "2026-11-25T14:09:49Z",
+  "reserve_usd_at_discovery": "301.7133",
+  "fdv_usd_at_discovery": "8359.9680281519"
+ },
+ {
+  "pool": "4CUzDgWqsfbzUz33mpGv9T4MLDAsiXQPtmp4jofnNyoS",
+  "name": "ANSEM / Slingoor",
+  "venue": "pumpswap",
+  "base_token": "35i6ZR8NEtRDLZwsBJ3UvfzwvZaJpoPRDxqufB5Rpump",
+  "created_at": "2026-11-25T14:09:19Z",
+  "reserve_usd_at_discovery": "3049.2869",
+  "fdv_usd_at_discovery": "2717.0661816664"
+ },
+ {
+  "pool": "FaQsX8LQ1p2XLv257QuhJ3viQChVP4vWtS2GBZdmGH2N",
+  "name": "3sat / SOL",
+  "venue": "pumpswap",
+  "base_token": "FaWEANo8Kz9B415xv3cocE8q5JgghN7CY8FYG4C5pump",
+  "created_at": "2026-11-25T14:07:00Z",
+  "reserve_usd_at_discovery": "4172.2358",
+  "fdv_usd_at_discovery": "5462.0951524577"
+ },
+ {
+  "pool": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+  "name": "hacked / SOL",
+  "venue": "pumpswap",
+  "base_token": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+  "created_at": "2026-11-25T14:04:01Z",
+  "reserve_usd_at_discovery": "21327.7939",
+  "fdv_usd_at_discovery": "91886.5690083589"
+ }
+]

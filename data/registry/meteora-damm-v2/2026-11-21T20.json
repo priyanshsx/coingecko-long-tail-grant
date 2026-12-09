@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "5DvmjiyZjqmvXn9vcNTnsQCL9afiyRkDVcx5Ki3Y5p4n",
+  "name": "CSR / BTC2",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-21T20:47:27Z",
+  "reserve_usd_at_discovery": "0.00000000288268827974802",
+  "fdv_usd_at_discovery": "35195.83731"
+ },
+ {
+  "pool": "3peugE6Fm4fpaVvrV2KBFN3nvLbCGEhGoUXDDxAHuscR",
+  "name": "SIDOOR / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+  "created_at": "2026-11-21T20:46:30Z",
+  "reserve_usd_at_discovery": "16807.0466",
+  "fdv_usd_at_discovery": "52455.0548102562"
+ },
+ {
+  "pool": "AtGtLFd3C4QR83uB7H2mdm4R2NjTier5eFEHhYDXo4rJ",
+  "name": "RARI / DUSD",
+  "venue": "meteora-damm-v2",
+  "base_token": "EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR",
+  "created_at": "2026-11-21T20:18:08Z",
+  "reserve_usd_at_discovery": "296.1368",
+  "fdv_usd_at_discovery": "60119.8057354816"
+ },
+ {
+  "pool": "8cFZKBESCy3osUWThks2PJ3B3BNnHA6zHaQG5werWa3D",
+  "name": "BTC2 / neet",
+  "venue": "meteora-damm-v2",
+  "base_token": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
+  "created_at": "2026-11-21T20:11:48Z",
+  "reserve_usd_at_discovery": "184.6604",
+  "fdv_usd_at_discovery": "37129.56828"
+ }
+]

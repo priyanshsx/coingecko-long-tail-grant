@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "GSvAnUWXokmpWg74btKQSkLEneEMDjy2qd9AWKTD7F8W",
+  "name": "SUMI / SOL",
+  "venue": "pumpswap",
+  "base_token": "A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump",
+  "created_at": "2026-11-30T13:11:38Z",
+  "reserve_usd_at_discovery": "1653.1997",
+  "fdv_usd_at_discovery": "1527.3032440679"
+ },
+ {
+  "pool": "HuiPwDtGaYhWGBmcGRw34EzuE4fLKEDBWav3aZBYnz3Y",
+  "name": "RED / SOL",
+  "venue": "pumpswap",
+  "base_token": "AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump",
+  "created_at": "2026-11-30T13:05:45Z",
+  "reserve_usd_at_discovery": "1379.611",
+  "fdv_usd_at_discovery": "1307.9078216473"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "BRcbiRS9vEnHXkEJfJwVnGWVPLa2Xz9sugSkH33LsRFW",
+  "name": "GT6 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "J5ZWuQQ9fYy9ebof9yrLpg16qVDZ69RsXMJu3URTENME",
+  "created_at": "2026-11-17T13:48:03Z",
+  "reserve_usd_at_discovery": "5.8561",
+  "fdv_usd_at_discovery": "37179.4178322308"
+ },
+ {
+  "pool": "kav9Beb6wqj5DTwgYpMaWHqFztMKBnkadT9GHTuZykR",
+  "name": "GTA / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "36DABtScy1DyP8Gv93RvhDT16DeSDfLykwZhYF2Pv4SR",
+  "created_at": "2026-11-17T13:00:27Z",
+  "reserve_usd_at_discovery": "11.8581",
+  "fdv_usd_at_discovery": "159.582164523"
+ }
+]

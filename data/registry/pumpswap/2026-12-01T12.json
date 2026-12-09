@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "BXrJ6dRo5YyAv4yCknftaDhVMvDR9mtqKLAtQgo8QBH7",
+  "name": "MEGACHUD / SOL",
+  "venue": "pumpswap",
+  "base_token": "vzg24y29oHqfxJAGZWzhEThqC8z923TPK9rQJcJpump",
+  "created_at": "2026-12-01T12:11:28Z",
+  "reserve_usd_at_discovery": "1586.0135",
+  "fdv_usd_at_discovery": "1657.632305"
+ },
+ {
+  "pool": "FkkksC8cr5wqJpGQT1CRLr1zqu2fUuHwC3PRFWE4BQhq",
+  "name": "NVIDA / SOL",
+  "venue": "pumpswap",
+  "base_token": "DkcRt4WQgrohhE9wSxqkgAeiDZi1aMB4DytupgfZpump",
+  "created_at": "2026-12-01T12:10:22Z",
+  "reserve_usd_at_discovery": "1.8539",
+  "fdv_usd_at_discovery": "2.236146918"
+ },
+ {
+  "pool": "5h1PBzLvQxvPrnTP3wR3ifQjK8WyExLMGJz5jSTR4H8K",
+  "name": "ULTRA / SOL",
+  "venue": "pumpswap",
+  "base_token": "84opjRRpiv55NKRyybVQoKrSHHvpsWahK4HDTPV2pump",
+  "created_at": "2026-12-01T12:10:01Z",
+  "reserve_usd_at_discovery": "2.2095",
+  "fdv_usd_at_discovery": "1.2876179426"
+ },
+ {
+  "pool": "22S2kLya8jeAhPwEGdEsW4hPU8M4sStr4WWaa8zCbsxD",
+  "name": "TTerminal / SOL",
+  "venue": "pumpswap",
+  "base_token": "9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump",
+  "created_at": "2026-12-01T12:06:46Z",
+  "reserve_usd_at_discovery": "1425.88",
+  "fdv_usd_at_discovery": "1428.9979776327"
+ },
+ {
+  "pool": "8bM1c6WUf4LG3LZJxwjZBtLHToeN9Fc7q8WSQasLZN4r",
+  "name": "BIBI / SOL",
+  "venue": "pumpswap",
+  "base_token": "4ZHqbB26tGdgna7Wni1KfhMWgRKv73gSavb17tE9pump",
+  "created_at": "2026-12-01T12:04:53Z",
+  "reserve_usd_at_discovery": "0.8878",
+  "fdv_usd_at_discovery": "0.4829401702"
+ },
+ {
+  "pool": "BkwYeFuQodHuG8dudzJGY71m3wzXAm35r6nFBdn96TzH",
+  "name": "FERSPE / SOL",
+  "venue": "pumpswap",
+  "base_token": "AKQ2BiP4mem7rZcyLJLLLxUfukJXHnoywj1JYVxtpump",
+  "created_at": "2026-12-01T12:04:49Z",
+  "reserve_usd_at_discovery": "1.7732",
+  "fdv_usd_at_discovery": "4.669956036"
+ }
+]

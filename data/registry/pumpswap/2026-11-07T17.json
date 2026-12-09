@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "BgNMP8Le92FzxK2hCSZBMAmq1BErHGRSf6HST8a7F8F9",
+  "name": "START / SOL",
+  "venue": "pumpswap",
+  "base_token": "CJk9kG36JBwwDEmKtQKW1uMhBWfFQsPCwQY9vJGUpump",
+  "created_at": "2026-11-07T17:33:14Z",
+  "reserve_usd_at_discovery": "1297.8458",
+  "fdv_usd_at_discovery": "1187.6279486058"
+ },
+ {
+  "pool": "33Sc3NbTjqq8f4Qu1bxzkZfdJJRx6gMXstHCa4D8ZJMk",
+  "name": "puter / SOL",
+  "venue": "pumpswap",
+  "base_token": "FUrCEzJzJ7HLZdJbWBgLc1E4yFHsTfSpn7tvM2Fipump",
+  "created_at": "2026-11-07T17:25:07Z",
+  "reserve_usd_at_discovery": "1439.0276",
+  "fdv_usd_at_discovery": "1550.6283024537"
+ },
+ {
+  "pool": "EP6NqC6HbMSz56NKWq2a4ZBUnmTf7cqzhuWH8LsYmF1c",
+  "name": "LUCIA / Leonida",
+  "venue": "pumpswap",
+  "base_token": "9pqtMh3DnydKbAvTp97N9ht1mkUB8wvvsTefg4KzM8se",
+  "created_at": "2026-11-07T17:12:00Z",
+  "reserve_usd_at_discovery": "143.7421",
+  "fdv_usd_at_discovery": "169.1690243"
+ },
+ {
+  "pool": "GoM6pz6Nc2NATJvtR29Xa98GSQmJzt72rJNkEKypRZs8",
+  "name": "CHILL / SOL",
+  "venue": "pumpswap",
+  "base_token": "9RZeokzHNXoRyJkWDFdvcQTAzUhKpXm7RrqkUM3Fpump",
+  "created_at": "2026-11-07T17:10:38Z",
+  "reserve_usd_at_discovery": "2284.0763",
+  "fdv_usd_at_discovery": "2296.7068698068"
+ }
+]

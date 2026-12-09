@@ -1,0 +1,65 @@
+[
+ {
+  "pool": "BnZMdQiNk31G6gV8a95bh9TkXaDG8cMZaR6zMVtSz6uQ",
+  "name": "TrumpBucks / PENGU",
+  "venue": "meteora-damm-v2",
+  "base_token": "BgCeigJo2iY3dJhqS2z9w4pjjufFd4F9oKS3FrkMbmbJ",
+  "created_at": "2026-11-26T15:48:18Z",
+  "reserve_usd_at_discovery": "112.9834",
+  "fdv_usd_at_discovery": "99751.3717979833"
+ },
+ {
+  "pool": "B5RJC94Kj6zuLMK5kBWNqZUGknBjgMWHYh1iGbSypoh6",
+  "name": "MBG / CLAUDIA",
+  "venue": "meteora-damm-v2",
+  "base_token": "HzQQyPcBZgqiarw9R8jYDqb89xLUsyHAwezk8CvEpump",
+  "created_at": "2026-11-26T15:34:16Z",
+  "reserve_usd_at_discovery": "65.9433",
+  "fdv_usd_at_discovery": "371454.142231881"
+ },
+ {
+  "pool": "B55PWUFbZLX99BL6CqgbP9zcRH8snjK9qLuuLdiU9i1x",
+  "name": "ARBX / PsyopAnime",
+  "venue": "meteora-damm-v2",
+  "base_token": "ARBXtxRCZeSQwbYM51Nvdg2SE3PEnFTcWEuyEygPWm8F",
+  "created_at": "2026-11-26T15:25:58Z",
+  "reserve_usd_at_discovery": "170.625",
+  "fdv_usd_at_discovery": "85736.91549"
+ },
+ {
+  "pool": "Crcrc67A7Gs9E1aRmtqxWVHuxPkZyqhKVdUqSuXjE1e2",
+  "name": "ARBX / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "ARBXtxRCZeSQwbYM51Nvdg2SE3PEnFTcWEuyEygPWm8F",
+  "created_at": "2026-11-26T15:25:11Z",
+  "reserve_usd_at_discovery": "418.7629",
+  "fdv_usd_at_discovery": "85476.04524"
+ },
+ {
+  "pool": "FUsJhtBMb3otL59n4dvDG4nnGrx1oMvJBtwbbcWyes6L",
+  "name": "ARBX / Buttcoin",
+  "venue": "meteora-damm-v2",
+  "base_token": "ARBXtxRCZeSQwbYM51Nvdg2SE3PEnFTcWEuyEygPWm8F",
+  "created_at": "2026-11-26T15:24:03Z",
+  "reserve_usd_at_discovery": "671.7996",
+  "fdv_usd_at_discovery": "85572.70602"
+ },
+ {
+  "pool": "9kZYHRBbLmDZB3S5yygfJbcuem22YSWezovQHAGDDVLT",
+  "name": "ARBX / TROLL",
+  "venue": "meteora-damm-v2",
+  "base_token": "ARBXtxRCZeSQwbYM51Nvdg2SE3PEnFTcWEuyEygPWm8F",
+  "created_at": "2026-11-26T15:23:20Z",
+  "reserve_usd_at_discovery": "747.0675",
+  "fdv_usd_at_discovery": "85519.18288"
+ },
+ {
+  "pool": "8UL2Qg8Z62imer3PJ9NDNUatviotRYiuCdsFpfUwbr5f",
+  "name": "ARBX / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "ARBXtxRCZeSQwbYM51Nvdg2SE3PEnFTcWEuyEygPWm8F",
+  "created_at": "2026-11-26T15:22:25Z",
+  "reserve_usd_at_discovery": "1009.683",
+  "fdv_usd_at_discovery": "85245.19502"
+ }
+]

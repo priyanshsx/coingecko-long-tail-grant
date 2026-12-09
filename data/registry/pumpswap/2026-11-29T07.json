@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "FX52kJ2oKM8sGjQDNjrTGgD6pNygWVEYiB4YkmJAd3dy",
+  "name": "CHUD / SOL",
+  "venue": "pumpswap",
+  "base_token": "CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump",
+  "created_at": "2026-11-29T07:11:39Z",
+  "reserve_usd_at_discovery": "1234.3505",
+  "fdv_usd_at_discovery": "1131.4447055445"
+ },
+ {
+  "pool": "Hs2G4Qknr6nFLF9saq3k8Lop42CxBZfgh9F7APFBDTap",
+  "name": "Christmas / SOL",
+  "venue": "pumpswap",
+  "base_token": "D9AMoBYcCzm3eLHBPosGSgLtzANN4tHq8aqYd8HZpump",
+  "created_at": "2026-11-29T07:08:27Z",
+  "reserve_usd_at_discovery": "1344.5607",
+  "fdv_usd_at_discovery": "1236.7601162185"
+ },
+ {
+  "pool": "9RjqHps4baEjLD571ZAG2m6ADdkHL3dgfvRM2hjchhDr",
+  "name": "POU / STEADY",
+  "venue": "pumpswap",
+  "base_token": "F9Jt81i9smJWJf7kvwGZizW452boKAgw9RUJ3G9aXGCG",
+  "created_at": "2026-11-29T07:06:43Z",
+  "reserve_usd_at_discovery": "0.00000000626741827043551",
+  "fdv_usd_at_discovery": "1656.0428984213"
+ },
+ {
+  "pool": "BocxKQRCriArc9DSUdKJ2F7tTY3PH9Jsb9xrX2yYFdZu",
+  "name": "Samsung / SOL",
+  "venue": "pumpswap",
+  "base_token": "xGLm6LR8hgK6A5YBtcrcHr98KNuNYVWj5okwBDQpump",
+  "created_at": "2026-11-29T07:05:37Z",
+  "reserve_usd_at_discovery": "1266.4422",
+  "fdv_usd_at_discovery": "1376.6046110611"
+ }
+]

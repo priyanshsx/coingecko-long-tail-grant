@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "Ct6po8oEu5em9XxnB8XzAWwYAH1dVj68agitjT6rKXWs",
+  "name": "MCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "HnamsdprW1RDfokv56LN9A287dEVdKb2H4ESbCKupump",
+  "created_at": "2026-11-23T12:16:30Z",
+  "reserve_usd_at_discovery": "1163.8073",
+  "fdv_usd_at_discovery": "1022.8899378045"
+ },
+ {
+  "pool": "Co6ZWun8oaT2HNR2YaMiEotPdrA3FikjHfQDzJQpeY48",
+  "name": "wonel / SOL",
+  "venue": "pumpswap",
+  "base_token": "BfA4AEoJxXkqPHFgoJr7ZAr3RjmRQVrbxzSWn8b6pump",
+  "created_at": "2026-11-23T12:09:28Z",
+  "reserve_usd_at_discovery": "2044.146",
+  "fdv_usd_at_discovery": "2181.0779079786"
+ }
+]

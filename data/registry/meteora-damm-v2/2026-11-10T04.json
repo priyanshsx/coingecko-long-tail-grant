@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "DKsrXpYQWKsjpL24SDJC8Yi7uAvUt872uA3kYzivRYtL",
+  "name": "EMBER / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
+  "created_at": "2026-11-10T04:26:50Z",
+  "reserve_usd_at_discovery": "70.0857",
+  "fdv_usd_at_discovery": "719214.702847033"
+ },
+ {
+  "pool": "HKg9jyZPjjmissToxBdfgoxBNvq8eUdLeyWZseU7Arzj",
+  "name": "SLINGOOR / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "3UYDS7EV7j7EQjTHvASSqdcwfYh8ZdFgjkQnNg9jyRTM",
+  "created_at": "2026-11-10T04:04:49Z",
+  "reserve_usd_at_discovery": "74.6176",
+  "fdv_usd_at_discovery": "3124.780701"
+ }
+]

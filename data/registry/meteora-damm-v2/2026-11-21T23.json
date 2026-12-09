@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "CgiUxpGFP9NaLC7JV396X2Y6QcmpxZf5eq2ph4YgsEyX",
+  "name": "NEXUSR / JUP",
+  "venue": "meteora-damm-v2",
+  "base_token": "BEx1mEEKfBStPRHpfUZRKys6n7DQoj4KfNQzxYEn87Kj",
+  "created_at": "2026-11-21T23:46:02Z",
+  "reserve_usd_at_discovery": "8.8482",
+  "fdv_usd_at_discovery": "1559.8348907646"
+ },
+ {
+  "pool": "GApuB12UVXJQLQmKcKSG9iz4E8ytG4Kzo2xM2SNwB6N2",
+  "name": "NEXUSR / WBNB",
+  "venue": "meteora-damm-v2",
+  "base_token": "BEx1mEEKfBStPRHpfUZRKys6n7DQoj4KfNQzxYEn87Kj",
+  "created_at": "2026-11-21T23:44:42Z",
+  "reserve_usd_at_discovery": "10.3108",
+  "fdv_usd_at_discovery": "1575.7942840744"
+ },
+ {
+  "pool": "5EB4mgopjcvwMoLqHewbRb49ntRaF8hQpq3ToAepRZ5A",
+  "name": "NEXUSR / cbBTC",
+  "venue": "meteora-damm-v2",
+  "base_token": "BEx1mEEKfBStPRHpfUZRKys6n7DQoj4KfNQzxYEn87Kj",
+  "created_at": "2026-11-21T23:40:05Z",
+  "reserve_usd_at_discovery": "12.1333",
+  "fdv_usd_at_discovery": "1849.394382"
+ },
+ {
+  "pool": "BMVWtFYZ3ZoaHwD9RTCjfDHLLDeuekzcpwpjf2oAjJUf",
+  "name": "NEXUSR / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "BEx1mEEKfBStPRHpfUZRKys6n7DQoj4KfNQzxYEn87Kj",
+  "created_at": "2026-11-21T23:37:22Z",
+  "reserve_usd_at_discovery": "22.4275",
+  "fdv_usd_at_discovery": "1569.9991487291"
+ },
+ {
+  "pool": "7DadK788AqMrLQaHvdfGcCpNkUwbEkR4wWemHoVShNWC",
+  "name": "MOTH / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4aeySA6to2LgKGDivjdATLZKrXSDyMHx7QNsGznR8rRa",
+  "created_at": "2026-11-21T23:21:21Z",
+  "reserve_usd_at_discovery": "2275.9372",
+  "fdv_usd_at_discovery": "1297.1031709868"
+ }
+]

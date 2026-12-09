@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "Gu38VhmRNG17Fd1UVYmqZJYkdKDDEegF595Ct6RZZCPg",
+  "name": "ASHFLARE / SOL",
+  "venue": "pumpswap",
+  "base_token": "JBwdaEKp8u7Preqf7yYxvD5QKSPaEGZ5LNFLf2Q5pump",
+  "created_at": "2026-11-16T09:12:03Z",
+  "reserve_usd_at_discovery": "1171.0844",
+  "fdv_usd_at_discovery": "1133.8719431177"
+ },
+ {
+  "pool": "p2P97vjehat2HwZrKcSrdoAvw1mW5HGxKuXrMHU619i",
+  "name": "GI / SOL",
+  "venue": "pumpswap",
+  "base_token": "7MNX4BgREp8RBPruWsascbaBsjsevpyAJnkUdNWspump",
+  "created_at": "2026-11-16T09:07:01Z",
+  "reserve_usd_at_discovery": "1361.1523",
+  "fdv_usd_at_discovery": "1255.0570968573"
+ }
+]

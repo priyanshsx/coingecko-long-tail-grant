@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "GvaFT8ni51k3VuDqoLXhbbvJUw96pc5kC1QYa2WyW2Z5",
+  "name": "57651 / WASTED",
+  "venue": "pumpswap",
+  "base_token": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+  "created_at": "2026-11-06T07:22:19Z",
+  "reserve_usd_at_discovery": "0.5919",
+  "fdv_usd_at_discovery": "4616370.70780967"
+ },
+ {
+  "pool": "639HxYRwtpmBKv6qJeYFd7WGckGQ3KsRKZixB9hjcRbv",
+  "name": "RM / SOL",
+  "venue": "pumpswap",
+  "base_token": "EW1b9rcLAJe634mgxb5r4bVYxDoGU37o7YazBzjTpump",
+  "created_at": "2026-11-06T07:00:34Z",
+  "reserve_usd_at_discovery": "4281.1065",
+  "fdv_usd_at_discovery": "4966.918013378"
+ }
+]

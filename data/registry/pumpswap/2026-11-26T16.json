@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "71XjN6iGfpoJ7bceABtH5jsDQCVwSVg7Zuc7GNL8U1wb",
+  "name": "Aries / SOL",
+  "venue": "pumpswap",
+  "base_token": "a9tpCY1WLMybZAdWJ5u91TAdAiBrWRvBbDDEg1ypump",
+  "created_at": "2026-11-26T16:13:34Z",
+  "reserve_usd_at_discovery": "1384.0895",
+  "fdv_usd_at_discovery": "1565.867313"
+ },
+ {
+  "pool": "452rUxW7DwX1i1m87NwBpX46qGWzABciBrHmwW634NmG",
+  "name": "Yes / SOL",
+  "venue": "pumpswap",
+  "base_token": "GaHKmW73oqGt7dTc2x4VxfBH5KcAZkeet9UJYweXpump",
+  "created_at": "2026-11-26T16:05:11Z",
+  "reserve_usd_at_discovery": "1191.7553",
+  "fdv_usd_at_discovery": "1055.4571869876"
+ },
+ {
+  "pool": "7gbgLa4bzAFLqF3Mkfjo7CRtMxzXzD9JDhDdK6wgbJ9F",
+  "name": "DREAM / SOL",
+  "venue": "pumpswap",
+  "base_token": "G7jLWWz9WuEVJbPm16MC3WubSoc7MfdVxCefYiKvpump",
+  "created_at": "2026-11-26T16:02:15Z",
+  "reserve_usd_at_discovery": "2.9446",
+  "fdv_usd_at_discovery": "15.083776582"
+ },
+ {
+  "pool": "8zU6sFcRiRsrBXqyZjfWRvPamxC9oCSBLWPQXTCmPUD7",
+  "name": "CATE / SOL",
+  "venue": "pumpswap",
+  "base_token": "6tzJHbbQ4P4xBBH7MwBDtxmXHx9p98AzNrQTVN1HN4Xo",
+  "created_at": "2026-11-26T16:01:23Z",
+  "reserve_usd_at_discovery": "3.6716",
+  "fdv_usd_at_discovery": "37.7543834261"
+ },
+ {
+  "pool": "CwWyfbMFkCLTJTvYczyYfADDzesmSjeUdjixrr56dV4e",
+  "name": "GOON / SOL",
+  "venue": "pumpswap",
+  "base_token": "BJH3cNBqRd2hzdH8Kz9j1YfRhtHZYg8LZXR9Rwg8pump",
+  "created_at": "2026-11-26T16:01:01Z",
+  "reserve_usd_at_discovery": "1251.4048",
+  "fdv_usd_at_discovery": "1236.1261759999"
+ }
+]

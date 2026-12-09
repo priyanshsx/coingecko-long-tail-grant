@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "DLxUmNSQArWSegkberb1Hu531tseqWfNE5ixuESJCREN",
+  "name": "FIONA / SOL",
+  "venue": "pumpswap",
+  "base_token": "3hcJWcNvWJu3QBq6PiC8xavYQJJwBnr6adhdpHXppump",
+  "created_at": "2026-11-19T21:22:04Z",
+  "reserve_usd_at_discovery": "2211.7833",
+  "fdv_usd_at_discovery": "1978.3164838952"
+ },
+ {
+  "pool": "3xm61gcwiv3m71XUKNKzmkzr4Y4pTDwFdL3QXKwyUWtd",
+  "name": "BLT / SOL",
+  "venue": "pumpswap",
+  "base_token": "8hcJxoHowQjmvfbdHNN1Abj1cuJw2YX3i9bSzb4Mpump",
+  "created_at": "2026-11-19T21:21:34Z",
+  "reserve_usd_at_discovery": "1.4925",
+  "fdv_usd_at_discovery": "1.5388473263"
+ },
+ {
+  "pool": "EXqVFbVLQYpbJeyisn3rophn273QWsBAvnz74Bs31NUr",
+  "name": "ANIME / ABTC",
+  "venue": "pumpswap",
+  "base_token": "82MmG1uH2BWLyoU7VCFYMohP9CT63q5paiKHAAAn3zWx",
+  "created_at": "2026-11-19T21:14:45Z",
+  "reserve_usd_at_discovery": "17.6067",
+  "fdv_usd_at_discovery": "39280.487238683"
+ },
+ {
+  "pool": "F9Q7e3Ha4fZvwKMRUWoaWgokzZe8dpBk9k7P259q3K5i",
+  "name": "FIONA / SOL",
+  "venue": "pumpswap",
+  "base_token": "97Fz7Ki7GzBDLCz4LV69CTCyw4VqZV7GwL6dS9zsBtcJ",
+  "created_at": "2026-11-19T21:11:51Z",
+  "reserve_usd_at_discovery": "1299.4286",
+  "fdv_usd_at_discovery": "1492.1719436535"
+ },
+ {
+  "pool": "7jrT61YgZk25KVD613kfJLztSNSzxbR9pUwLVC6CEJ3f",
+  "name": "FIONA / SOL",
+  "venue": "pumpswap",
+  "base_token": "3LMBeVSGCNkS2XHUNQJA5hk6sAELF2abQhWhCYdCpump",
+  "created_at": "2026-11-19T21:04:28Z",
+  "reserve_usd_at_discovery": "1876.2302",
+  "fdv_usd_at_discovery": "2132.3217943849"
+ },
+ {
+  "pool": "Cv28PME6bFt5UZkKctB6gBeX1ZqavK3mzLyTYe7TSW6b",
+  "name": "FIONA / SOL",
+  "venue": "pumpswap",
+  "base_token": "4V6DGWrMeKpQcpPmEGnuHqdAccno5q3JzJFTTh4opump",
+  "created_at": "2026-11-19T21:01:09Z",
+  "reserve_usd_at_discovery": "1346.5037",
+  "fdv_usd_at_discovery": "1327.731268"
+ }
+]

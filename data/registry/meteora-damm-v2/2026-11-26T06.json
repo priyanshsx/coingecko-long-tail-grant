@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "HXgQnwPd9EEjjv9ukXsgQepC9UsGcjxg45JXtNYaWRnM",
+  "name": "CLAUDIA / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4E9i8yKjVMumRv76zeZxvhurbqr3AzFFGsGwkthBxooT",
+  "created_at": "2026-11-26T06:36:26Z",
+  "reserve_usd_at_discovery": "5.8486",
+  "fdv_usd_at_discovery": "9.626944319"
+ },
+ {
+  "pool": "9TR4EEerw5St9GVQTqK7aCZYxDxqt1aBBKrUW2wA1EQ2",
+  "name": "BLOCK0 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2WnUKGjbNQt3AoQ3FXciZwxtAKedQy2Bi3XtEgUeMGcG",
+  "created_at": "2026-11-26T06:33:51Z",
+  "reserve_usd_at_discovery": "5.406",
+  "fdv_usd_at_discovery": "14.6335031396"
+ },
+ {
+  "pool": "icvJj6w8iYWD1rRW7rgbDfCkWV9mThykuo9bPoyaMrS",
+  "name": "\u202eSPAC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4wrNtTCk58RFoZFH1MmDtdpbjvTatz1vmDnjU3bBu18g",
+  "created_at": "2026-11-26T06:32:36Z",
+  "reserve_usd_at_discovery": "2.694",
+  "fdv_usd_at_discovery": "44.5645971941"
+ }
+]

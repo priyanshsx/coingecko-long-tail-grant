@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "Ghmy3cL7pCa3hWEwDpbSwG33pJuzMZE2CTbiqZHVT6rN",
+  "name": "SBB / SOL",
+  "venue": "pumpswap",
+  "base_token": "eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB",
+  "created_at": "2026-11-29T23:12:51Z",
+  "reserve_usd_at_discovery": "7233.5668",
+  "fdv_usd_at_discovery": "15755.9561945612"
+ },
+ {
+  "pool": "5jWi3adZ4ZVZ9cyh64BTxqyvytCg2boLuyLX7kMDKwkq",
+  "name": "Sigma / SOL",
+  "venue": "pumpswap",
+  "base_token": "5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE",
+  "created_at": "2026-11-29T23:07:44Z",
+  "reserve_usd_at_discovery": "1445.7353",
+  "fdv_usd_at_discovery": "1375.207911"
+ }
+]

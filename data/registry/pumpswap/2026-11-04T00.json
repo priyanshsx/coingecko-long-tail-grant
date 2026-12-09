@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "DtMxVpisZpxLHdiDWxGT4RZUPtD5EzAa5z9EChjNo93K",
+  "name": "VI / SOL",
+  "venue": "pumpswap",
+  "base_token": "FpWWSqLNrjTTMDM41EXkvBmHBDkNdWrf9RwHL57xpump",
+  "created_at": "2026-11-04T00:30:29Z",
+  "reserve_usd_at_discovery": "1547.4223",
+  "fdv_usd_at_discovery": "1402.9871872497"
+ },
+ {
+  "pool": "5xnNEo9rHcdS4MRBtXkqDfjqhnD7oeMhTgWA2Jx7zBJB",
+  "name": "AMD / BTC",
+  "venue": "pumpswap",
+  "base_token": "HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump",
+  "created_at": "2026-11-04T00:25:40Z",
+  "reserve_usd_at_discovery": "41959.0644",
+  "fdv_usd_at_discovery": "307832.984806653"
+ },
+ {
+  "pool": "8D4MHD2AEseKMCqJJcknsuACVuQLe1oCJ1ftR8NWhSdG",
+  "name": "TWUMP / SOL",
+  "venue": "pumpswap",
+  "base_token": "3DYBAnkeAXQWv68nEjwxZXJGobkXZchEGi4mwW6Tu7ci",
+  "created_at": "2026-11-04T00:22:46Z",
+  "reserve_usd_at_discovery": "1228.161",
+  "fdv_usd_at_discovery": "1509.231516"
+ },
+ {
+  "pool": "8ECDHoYjGUHKFPmqwYHHoNuhJp2VFk8dRdcrj2VYwbWq",
+  "name": "WWAR / SOL",
+  "venue": "pumpswap",
+  "base_token": "HpJPH3zhdmy7jhzGJ8pNZ49gSasVcE1RxM4rYLWTpump",
+  "created_at": "2026-11-04T00:09:52Z",
+  "reserve_usd_at_discovery": "1010.008",
+  "fdv_usd_at_discovery": "1262.1339417228"
+ },
+ {
+  "pool": "2yFBzMsQFvMD2bi8R67gBg1uG6599m9eiVWPDefaTBRM",
+  "name": "PREDICTOOR / PUMP",
+  "venue": "pumpswap",
+  "base_token": "DX51xEuEckZ3Jc6x333fTFUVz2pYQriNQ2cUb1Cupump",
+  "created_at": "2026-11-04T00:04:15Z",
+  "reserve_usd_at_discovery": "1851.1425",
+  "fdv_usd_at_discovery": "1671.6247674599"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "CxVmJZmbzPs6xK5ZJTCYfoGAQx8srEcXAag7WBhAv8ta",
+  "name": "$hulk / SOL",
+  "venue": "pumpswap",
+  "base_token": "D3uV5u5Zq6VNwxLVoYfWtdQ2fGyN3dHDyDR3PYjapump",
+  "created_at": "2026-11-30T23:09:24Z",
+  "reserve_usd_at_discovery": "29.0179",
+  "fdv_usd_at_discovery": "16.6983981"
+ },
+ {
+  "pool": "HXfsC1oqhBsz9acGBQUXM31hH3svAJgMYhULRm3xLZwV",
+  "name": "NOTHING / SOL",
+  "venue": "pumpswap",
+  "base_token": "5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump",
+  "created_at": "2026-11-30T23:07:48Z",
+  "reserve_usd_at_discovery": "2692.99",
+  "fdv_usd_at_discovery": "2769.9704681328"
+ },
+ {
+  "pool": "Ekkq8476ra2iDFMNNxTyimonnmWS6mpcrcBLcuWvL3ga",
+  "name": "Doomerism / SOL",
+  "venue": "pumpswap",
+  "base_token": "8mhSLBoatFv7ukD4VA1vZ7CJU7vBKjSWPjVgjM9ppump",
+  "created_at": "2026-11-30T23:05:09Z",
+  "reserve_usd_at_discovery": "1136.2038",
+  "fdv_usd_at_discovery": "1333.56097757"
+ },
+ {
+  "pool": "ARourvhapcBVPBwkjexSNGUGBVrf2wETfqbinEUd3b6K",
+  "name": "Larpinu / SOL",
+  "venue": "pumpswap",
+  "base_token": "27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump",
+  "created_at": "2026-11-30T23:03:28Z",
+  "reserve_usd_at_discovery": "1456.5773",
+  "fdv_usd_at_discovery": "1471.7300520772"
+ },
+ {
+  "pool": "FxEGdwm3q1zxgaVcYjASnC88ZDV53u9hfsWMF815mM9g",
+  "name": "GI / SOL",
+  "venue": "pumpswap",
+  "base_token": "HW2gsgBK3vQdKTw7YpDgAnTPEi5FPZByeYswdT6hpump",
+  "created_at": "2026-11-30T23:00:55Z",
+  "reserve_usd_at_discovery": "1134.3282",
+  "fdv_usd_at_discovery": "1256.3573183761"
+ }
+]

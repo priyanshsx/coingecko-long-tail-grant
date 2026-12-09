@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "9mYUeDH8hF6Z3c2iv2K8QASCgQbPhGH1bJnat4paRqxe",
+  "name": "SACK / SOL",
+  "venue": "pumpswap",
+  "base_token": "7bY3viK42FcTvojjVcdNcM3PV79P3VWwBwJQ2baVpump",
+  "created_at": "2026-11-17T07:24:46Z",
+  "reserve_usd_at_discovery": "1524.5285",
+  "fdv_usd_at_discovery": "1383.4255942247"
+ },
+ {
+  "pool": "B8XPX5oQjnuoP67zuCnf6WmFdgFyUh6hk9ToFULVWpGk",
+  "name": "LONG / SPCX",
+  "venue": "pumpswap",
+  "base_token": "7xGa9SRoVJvRKAayNou62E5mRvzk1AtbE7y8Tuu6KRTF",
+  "created_at": "2026-11-17T07:22:29Z",
+  "reserve_usd_at_discovery": "2486.6055",
+  "fdv_usd_at_discovery": "2519.4976201235"
+ },
+ {
+  "pool": "8n4pMSzCW5Y9LTJfs2DLZhpYaDhv7AgYhSeQcWQCQ7ZY",
+  "name": "SUPERPLUMB / SOL",
+  "venue": "pumpswap",
+  "base_token": "3ghMZsrHkWKzigd2pxvuLMGMcVYJt1JjDcatsfMhpump",
+  "created_at": "2026-11-17T07:06:06Z",
+  "reserve_usd_at_discovery": "1522.4781",
+  "fdv_usd_at_discovery": "1436.7570698307"
+ }
+]

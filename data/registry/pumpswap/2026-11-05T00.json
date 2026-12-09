@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "F44hdHe8UMAXdbLySczmBs1rZLSi28bkhnfVMYs4nXik",
+  "name": "Maui / SOL",
+  "venue": "pumpswap",
+  "base_token": "7mJ6ZGuB4hwpQTQRUoNLhTSnYsfPYXFmcNZKdfFLpump",
+  "created_at": "2026-11-05T00:19:32Z",
+  "reserve_usd_at_discovery": "1712.5458",
+  "fdv_usd_at_discovery": "2098.073091"
+ },
+ {
+  "pool": "77hsvm1D3fu4MpoDCvL4cwXG7KgMrVyJrnxFNoE9cyBx",
+  "name": "CALL / SOL",
+  "venue": "pumpswap",
+  "base_token": "7UooapEDmXmP5hRJPoYvXqYDWMVh15Gi59gYu7hopump",
+  "created_at": "2026-11-05T00:01:04Z",
+  "reserve_usd_at_discovery": "1784.6058",
+  "fdv_usd_at_discovery": "1500.7789624456"
+ }
+]

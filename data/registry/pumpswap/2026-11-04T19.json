@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "HnwKBtTHEDQMC6hwekeGf4CUawVRdjTBSMtbRY3bJna",
+  "name": "BOT+BAL / SOL",
+  "venue": "pumpswap",
+  "base_token": "EqbNnEgPCjZKAetdFmX5iaCfutWdCSfkY3XnkJb4pump",
+  "created_at": "2026-11-04T19:34:00Z",
+  "reserve_usd_at_discovery": "1383.4262",
+  "fdv_usd_at_discovery": "1661.7842079509"
+ },
+ {
+  "pool": "GVoqWF5edbo22hnrXXCp7N3tC41BDSu3bsBkowr5ZhCo",
+  "name": "HEART / SOL",
+  "venue": "pumpswap",
+  "base_token": "ELj1RsRTb2EYNtkPeXpvZ6fGLVMQ5w1ehaZQXrA9pump",
+  "created_at": "2026-11-04T19:15:51Z",
+  "reserve_usd_at_discovery": "1186.4381",
+  "fdv_usd_at_discovery": "1177.042262"
+ },
+ {
+  "pool": "HAc2f4zE9jTWGAzJAg7juZHCaqNE6dU4XzZb6HiLeMKq",
+  "name": "QORB / SOL",
+  "venue": "pumpswap",
+  "base_token": "EiN69j8KVE5uYKheVkeVwptEVwRP5JtDhJDMGm1ppump",
+  "created_at": "2026-11-04T19:15:21Z",
+  "reserve_usd_at_discovery": "1368.394",
+  "fdv_usd_at_discovery": "1286.3024301058"
+ }
+]

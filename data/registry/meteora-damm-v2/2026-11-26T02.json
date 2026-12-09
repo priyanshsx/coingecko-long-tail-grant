@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "8pRmqsQs6iU2jMyg6qMTv1jUnTSJfmzPQmJsvVzEhFbz",
+  "name": "HIMSTER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Q3Z9hDtM7oUsadecmUz2FLJf1MiBP9qzTA4n72juZ3X",
+  "created_at": "2026-11-26T02:10:48Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "260.6436171636"
+ },
+ {
+  "pool": "GPmrkUepzeB1MsSeDN4M5WA6JDYebsjuazgQzd7PrBPG",
+  "name": "WiggeR / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4bMyzDHzmFWPvrYydpPhgmxuvUXnWPAo5S68NRTtpump",
+  "created_at": "2026-11-26T02:07:50Z",
+  "reserve_usd_at_discovery": "20.6013",
+  "fdv_usd_at_discovery": "349.0706107288"
+ },
+ {
+  "pool": "HxQay8txPo55LBpAZGVucJ9P4bCFyku3UzkhL2xNWLBc",
+  "name": "CRATES / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "AFFN2SA3JLFLX59aE2oWT1cFHeB2i9UyRAgsocMNq84m",
+  "created_at": "2026-11-26T02:07:35Z",
+  "reserve_usd_at_discovery": "0.0003852095696",
+  "fdv_usd_at_discovery": "3.3810741218"
+ }
+]

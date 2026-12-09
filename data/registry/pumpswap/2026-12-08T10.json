@@ -1,0 +1,137 @@
+[
+ {
+  "pool": "4dqDNHWfhQd2HGTkJsxW729QWhc19rAuCtD2SMGnjf2y",
+  "name": "AQA / SOL",
+  "venue": "pumpswap",
+  "base_token": "BVmnJkr7bBBG593ZDgvQKVFuWvYfT5sRC5o8R8fUpump",
+  "created_at": "2026-12-08T10:04:32Z",
+  "reserve_usd_at_discovery": "30.9626",
+  "fdv_usd_at_discovery": "160.90198826"
+ },
+ {
+  "pool": "8srVXxkrHUAznpjKbvw2cKDmjaETLnvXFKgbjsFvuo1d",
+  "name": "ASSETS / SOL",
+  "venue": "pumpswap",
+  "base_token": "Cp4CsZQNnuNcCGhwWe49ESTQxAYjHrFNgDuUbCb2cVfG",
+  "created_at": "2026-12-08T10:03:45Z",
+  "reserve_usd_at_discovery": "0.000455895711696278",
+  "fdv_usd_at_discovery": "2543.596604646"
+ },
+ {
+  "pool": "3WqYko1qixMgnVq8T5MNgK6K9DhXSGzukyNA6ZTdpWag",
+  "name": "Santa hat / SOL",
+  "venue": "pumpswap",
+  "base_token": "GG5YL9f5NGyGHHcDDzsCSB5e9APYfT2MXXReqwFxoCMG",
+  "created_at": "2026-12-08T10:03:39Z",
+  "reserve_usd_at_discovery": "0.0059",
+  "fdv_usd_at_discovery": "60517.9351310359"
+ },
+ {
+  "pool": "A97MBeXkxGdpJNy2z2WbXDLv8RnTkQMMkTGRQygq6aub",
+  "name": "Santa hat / SOL",
+  "venue": "pumpswap",
+  "base_token": "3HoU9Av1E3b9p7tYbFAHYyfJ4kN2jsLm1BU7h18WKsU8",
+  "created_at": "2026-12-08T10:03:21Z",
+  "reserve_usd_at_discovery": "0.0059",
+  "fdv_usd_at_discovery": "102.1029553132"
+ },
+ {
+  "pool": "GjBzP2b4QJLdd39yuNmQzuy86eM8AuB5pZiL4W3FVUr1",
+  "name": "BUSHOU / SOL",
+  "venue": "pumpswap",
+  "base_token": "4zzfoNMz4kWtXhsTaUHo6HmLiEC5VWjiLVKXjPmtYyRc",
+  "created_at": "2026-12-08T10:03:01Z",
+  "reserve_usd_at_discovery": "1230.316",
+  "fdv_usd_at_discovery": "1169.2968444729"
+ },
+ {
+  "pool": "6rYVM8MHLSDSJ2r3RJqczA7MgGXMwS8CWGCFqZbjj8T2",
+  "name": "MONY / SOL",
+  "venue": "pumpswap",
+  "base_token": "HoYe3DpUgZHnDWZWjXwvckkYTc9ncFDoBPpjFphRpump",
+  "created_at": "2026-12-08T10:02:50Z",
+  "reserve_usd_at_discovery": "50.1208",
+  "fdv_usd_at_discovery": "109.58989374"
+ },
+ {
+  "pool": "8NNHamsLfnhfQWfsewyP7DG3aY4sxz1BqGgVGLwLddGz",
+  "name": "FOMOCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "7ii8DK43SWCxWSVH1QRPbUPF5L1wfnCy5aYG1vbGpump",
+  "created_at": "2026-12-08T10:02:32Z",
+  "reserve_usd_at_discovery": "1.3982",
+  "fdv_usd_at_discovery": "1.2037735888"
+ },
+ {
+  "pool": "GG1vA8JE6MYe6zzfjGeNdpetDggPdc9XKiR2ML29rB6R",
+  "name": "$100% / SOL",
+  "venue": "pumpswap",
+  "base_token": "25ZejSsePFBy8iNeJAbcqGsLVSaWCjJzK16X7KVGpump",
+  "created_at": "2026-12-08T10:02:10Z",
+  "reserve_usd_at_discovery": "4.5516",
+  "fdv_usd_at_discovery": "2.292864692"
+ },
+ {
+  "pool": "DT1jxTMm6p5JFtJyqTDvR1gA1ibwa8ePwkBj5U7iyYmf",
+  "name": "ASSETS / SOL",
+  "venue": "pumpswap",
+  "base_token": "2DxTmM2b36uwxtcztuF8Raxgqw65hk6gdrqoWAiSWmUp",
+  "created_at": "2026-12-08T10:01:53Z",
+  "reserve_usd_at_discovery": "0.001668862706",
+  "fdv_usd_at_discovery": "138274.014836299"
+ },
+ {
+  "pool": "3H79y8f15Ha53Tn8i5RPhmBN9jftvhJFQRuLUGvvoomo",
+  "name": "\u6881\u6770\u8d22 / SOL",
+  "venue": "pumpswap",
+  "base_token": "4b633i4tx9dkb74zTubX6KxbwhFG69F7qr9PLcZEubtS",
+  "created_at": "2026-12-08T10:01:47Z",
+  "reserve_usd_at_discovery": "0.0005033130939",
+  "fdv_usd_at_discovery": "451.4578545515"
+ },
+ {
+  "pool": "DGmcziJwfFeqr7vYSSxJAsjA6R9LSb7JQJCbVUhiWv6C",
+  "name": "ASSETS / SOL",
+  "venue": "pumpswap",
+  "base_token": "8DRubyFb6oHwTSx3vuxGwGdZjtAzgukiw8ghqzSbiYVY",
+  "created_at": "2026-12-08T10:01:19Z",
+  "reserve_usd_at_discovery": "0.000887484755059164",
+  "fdv_usd_at_discovery": "139329.397"
+ },
+ {
+  "pool": "5G7ZkgVRMAfqwdSfwJP9qjYT1q1eqHkA9qQRnHH5HqnA",
+  "name": "QRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "374WpWvUAR7a4FNvQQg1VsjtK8rAacekPubvzixSjwQW",
+  "created_at": "2026-12-08T10:01:04Z",
+  "reserve_usd_at_discovery": "0.001179078698",
+  "fdv_usd_at_discovery": "23562.5655668865"
+ },
+ {
+  "pool": "H1iZ3r42m2ZbAHyydSUmkk4pqH27r6Teoq8mayhFrJx7",
+  "name": "CHAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "HJgUFsUBbVFaDxAA5bfbziPNbRwjER6JuGXfy2MJyN67",
+  "created_at": "2026-12-08T10:00:35Z",
+  "reserve_usd_at_discovery": "102.4133",
+  "fdv_usd_at_discovery": "5970.048277"
+ },
+ {
+  "pool": "F9MfhSVhTHN27ozqKQcq36N7xfee2Uz2jWyX5jDr9trC",
+  "name": "ASSETS / SOL",
+  "venue": "pumpswap",
+  "base_token": "u3tw7HZvF7p898C6fD2zvXmeSXra3yZHGdKxhyy84XG",
+  "created_at": "2026-12-08T10:00:20Z",
+  "reserve_usd_at_discovery": "0.0059",
+  "fdv_usd_at_discovery": "138870.4157"
+ },
+ {
+  "pool": "4n2uUvdVPmzhBWm5Ji1SPdL5g5wLeMf1p6H7XM6qw7st",
+  "name": "ORE / SOL",
+  "venue": "pumpswap",
+  "base_token": "DEvATEs9eum7PFH62M8NuToc3AQyUY4St1cc41VrDbWK",
+  "created_at": "2026-12-08T10:00:15Z",
+  "reserve_usd_at_discovery": "0.0059",
+  "fdv_usd_at_discovery": "1409491.667"
+ }
+]

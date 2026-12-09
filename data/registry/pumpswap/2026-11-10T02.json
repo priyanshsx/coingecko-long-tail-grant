@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "CmKXFUCW8CSnmqTVHBrK3E6sZk4fLeeB24yia7GyXeWt",
+  "name": "AICoin / ANTHRP",
+  "venue": "pumpswap",
+  "base_token": "B9FgqHbtccsgcL6YPfUhNd81qveNtrTbsfLvcjxtpump",
+  "created_at": "2026-11-10T02:26:08Z",
+  "reserve_usd_at_discovery": "3258.0467",
+  "fdv_usd_at_discovery": "2756.4337057244"
+ },
+ {
+  "pool": "GmQoJcAwUXg99WVvW6uyrH1zmwL8MivKZPdr9WeGBGMu",
+  "name": "CASHCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "HWXR3P6f81KNZNTK82GpBonJ5tqqP7HUPgvDgHtXpump",
+  "created_at": "2026-11-10T02:16:36Z",
+  "reserve_usd_at_discovery": "5850.4218",
+  "fdv_usd_at_discovery": "9572.723320198"
+ },
+ {
+  "pool": "DgdRZVQir7WARv6JRwerrApGfeSjpcwihUU7brZioDyT",
+  "name": "Xcoin / SOL",
+  "venue": "pumpswap",
+  "base_token": "KhMyQbLBpeAGo9HurAY82QYYGBeFvBW8YJGJEnJpump",
+  "created_at": "2026-11-10T02:00:57Z",
+  "reserve_usd_at_discovery": "1632.9767",
+  "fdv_usd_at_discovery": "1456.3318606784"
+ }
+]

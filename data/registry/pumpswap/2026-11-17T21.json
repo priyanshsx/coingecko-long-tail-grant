@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "84BHmg4k6YExJtJVyUiuzyD3vGAu4xKBVXh1UFDM5mnL",
+  "name": "NI / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "Hi5QUTZsKHAH5zq7ss95XxuujyCELup71BtXw3Q7pump",
+  "created_at": "2026-11-17T21:23:30Z",
+  "reserve_usd_at_discovery": "3021.8997",
+  "fdv_usd_at_discovery": "2878.074721306"
+ },
+ {
+  "pool": "9o7bqS4DTPLgC2cQdNExSwqaHS9JDh1CT5avfb1q6isW",
+  "name": "AI / SOL",
+  "venue": "pumpswap",
+  "base_token": "5WwBwLrVTSEECbssedLX2n5SBFw8Vi74AvEo3Vhhpump",
+  "created_at": "2026-11-17T21:03:10Z",
+  "reserve_usd_at_discovery": "1440.5035",
+  "fdv_usd_at_discovery": "1298.4297168306"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "6kEyQ1SBa77B8v8izmuTvZCA8XzzMakLEEyxQ5oqehAv",
+  "name": "$Panda / SOL",
+  "venue": "pumpswap",
+  "base_token": "3Py5BNcBqxy7XJnKWgSyYk66qE26a1u2ni6Zv9ptpump",
+  "created_at": "2026-11-24T22:12:42Z",
+  "reserve_usd_at_discovery": "1.37",
+  "fdv_usd_at_discovery": "0.6271099869"
+ },
+ {
+  "pool": "F8KSviPPTaJY37DyRxSpA179LkHaVfTyHeGxT68FJKgU",
+  "name": "SUBRLY / SOL",
+  "venue": "pumpswap",
+  "base_token": "GLmSTWkHZoKT9HJNvKfjHz7J7htvuN1BLqMZZ5Khpump",
+  "created_at": "2026-11-24T22:12:30Z",
+  "reserve_usd_at_discovery": "1206.4134",
+  "fdv_usd_at_discovery": "1145.2876085158"
+ },
+ {
+  "pool": "BmWNTWDSDRhF9gyiee9a5AW6KsF9eqxwhfv4NuUxa6iT",
+  "name": "NAIWA / SOL",
+  "venue": "pumpswap",
+  "base_token": "Fsy1sgmhSGxy9E3ox3MvTgyZ7YpsCy23gfkKgEnZpump",
+  "created_at": "2026-11-24T22:12:14Z",
+  "reserve_usd_at_discovery": "1439.7535",
+  "fdv_usd_at_discovery": "1331.7965035502"
+ },
+ {
+  "pool": "HUs3FEEZXgg28HtWD4R3iQQhQmR2JwsE438VoqE2BmfZ",
+  "name": "Orange / SOL",
+  "venue": "pumpswap",
+  "base_token": "2kqWTa9GzfMUMsFMYNLJkbdYVLdKMWKa8cBYi6Lvpump",
+  "created_at": "2026-11-24T22:05:30Z",
+  "reserve_usd_at_discovery": "1551.788",
+  "fdv_usd_at_discovery": "1694.084408"
+ },
+ {
+  "pool": "Ak4wr2ueEAJMqZSEcGPMX9EhCrwWRngP8CskvdEh1e6H",
+  "name": "4CHAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "DVdWuNK8ncn79B6z8nCiwcNAiwyFcmBPfChgxJGTpump",
+  "created_at": "2026-11-24T22:00:52Z",
+  "reserve_usd_at_discovery": "19595.4987",
+  "fdv_usd_at_discovery": "58236.7587254267"
+ }
+]

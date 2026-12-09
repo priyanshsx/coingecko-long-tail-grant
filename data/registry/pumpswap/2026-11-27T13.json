@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "ASo1PdFe7jQWLT2vDt4Ry1qwubiTduQHwrwTSD2vV2PS",
+  "name": "WINSTON / SOL",
+  "venue": "pumpswap",
+  "base_token": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
+  "created_at": "2026-11-27T13:14:56Z",
+  "reserve_usd_at_discovery": "8407.1692",
+  "fdv_usd_at_discovery": "12133.3107107911"
+ },
+ {
+  "pool": "4xrbgvE4jx1M2fZYR9qoe183opJ2CEkE8vZb1mm27Pdu",
+  "name": "FULLPORT / SOL",
+  "venue": "pumpswap",
+  "base_token": "FjfhXHU7f4ZY1u8G2MUvYJZCoNBEXarAK8mJhHx5pump",
+  "created_at": "2026-11-27T13:12:49Z",
+  "reserve_usd_at_discovery": "1442.0629",
+  "fdv_usd_at_discovery": "1482.7576354148"
+ },
+ {
+  "pool": "8KURxegeDQdmzc1QQKZnzg7AkFs1oh5pPcvq1AknexX7",
+  "name": "ChokeCat / SOL",
+  "venue": "pumpswap",
+  "base_token": "26qFFJBo4F7EjtzCuCbJEdW4v233mY1aMRaw8Y2kpump",
+  "created_at": "2026-11-27T13:09:48Z",
+  "reserve_usd_at_discovery": "1301.0509",
+  "fdv_usd_at_discovery": "1244.7486371248"
+ },
+ {
+  "pool": "7RDJaeCPkHBx3QyhPBhQEHGauNYZ6c7wtm5qHEzqDqaV",
+  "name": "GOTF / SOL",
+  "venue": "pumpswap",
+  "base_token": "aiHC7WubbvE5hG6XCQxCbVWT7zntrTaYinDmq8tpump",
+  "created_at": "2026-11-27T13:07:34Z",
+  "reserve_usd_at_discovery": "1280.7168",
+  "fdv_usd_at_discovery": "1098.4076904333"
+ }
+]

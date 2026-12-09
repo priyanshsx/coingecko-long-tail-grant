@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "5csfhF9J5Cmr2pq7vP72RZveiomwYVx1beSz1C3BJJ3g",
+  "name": "ASI / SOL",
+  "venue": "pumpswap",
+  "base_token": "CiUDzvaP3BpLLmwi9osJghv3bWPj1nHgj8RGcrG9pump",
+  "created_at": "2026-11-29T00:04:28Z",
+  "reserve_usd_at_discovery": "1213.335",
+  "fdv_usd_at_discovery": "1051.4035641446"
+ },
+ {
+  "pool": "8Uc1czBpziUm69To2Jua8tqiz2mzNUWaW9o62pLRJMnJ",
+  "name": "T&amp;J / SOL",
+  "venue": "pumpswap",
+  "base_token": "9PRhpZQTg9h7GRywpDPuSxrb2b2N9UY882D7vySppump",
+  "created_at": "2026-11-29T00:04:09Z",
+  "reserve_usd_at_discovery": "17.4106",
+  "fdv_usd_at_discovery": "58.18817912"
+ },
+ {
+  "pool": "FZShTKbKTBRt7nEgoHWbwKMisW6TC3BzkAQn6Z6nwxhJ",
+  "name": "Van Cleef / SOL",
+  "venue": "pumpswap",
+  "base_token": "9A35X4RAer1yTS6QLGvLfLR1iiNfokmZrxnrtg7pump",
+  "created_at": "2026-11-29T00:00:33Z",
+  "reserve_usd_at_discovery": "1097.8299",
+  "fdv_usd_at_discovery": "1217.3692211333"
+ }
+]

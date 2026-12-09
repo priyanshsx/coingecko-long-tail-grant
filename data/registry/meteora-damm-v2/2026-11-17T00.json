@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "J5vmvuhbebP1qQ3rWMNjhY66GG4n14z4RJ6xeNvYCny9",
+  "name": "PEFI / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "45R1WUDn6rpw78a58JdJpZmDPmYKGjDSkdzrkRSsByzh",
+  "created_at": "2026-11-17T00:07:12Z",
+  "reserve_usd_at_discovery": "4228.0085",
+  "fdv_usd_at_discovery": "5011.637859"
+ },
+ {
+  "pool": "2HzuHBUhZb2Rj5LWezL5jdn4FWy16n1bkDjQakPRD3ZL",
+  "name": "UODF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "266w2zspCnbW3Ty8kQJJF6xnejM8aYcDcVidT795KbVE",
+  "created_at": "2026-11-17T00:02:36Z",
+  "reserve_usd_at_discovery": "164.0362",
+  "fdv_usd_at_discovery": "970.5750466"
+ }
+]

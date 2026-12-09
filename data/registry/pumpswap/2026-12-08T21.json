@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "6nG877XdrmN5FMQGhcDf3AYbEwJo6Biq88c1nsFwRTZQ",
+  "name": "Quantmaxxing / SOL",
+  "venue": "pumpswap",
+  "base_token": "6Q5pEbZePEtWiNw5LNuSs1ve25PbZPV5iyKFZBkvVVsK",
+  "created_at": "2026-12-08T21:02:58Z",
+  "reserve_usd_at_discovery": "0.000323038070911435",
+  "fdv_usd_at_discovery": "79582.89023"
+ },
+ {
+  "pool": "dcbhwEx7qYfkcCc45fGfPc3aoc5EGD3svWee1s2SctE",
+  "name": "LIANG / SOL",
+  "venue": "pumpswap",
+  "base_token": "7vvLzES8A3nn2RRdVGTqPH62xctq5UWA1Dm6nB57th4k",
+  "created_at": "2026-12-08T21:02:38Z",
+  "reserve_usd_at_discovery": "0.0179",
+  "fdv_usd_at_discovery": "0.004699573472"
+ },
+ {
+  "pool": "AvuqwjM6tM2FCakeg8WsnNbwUoPN5VodYECwpKqWZJBe",
+  "name": "KAPPA / SOL",
+  "venue": "pumpswap",
+  "base_token": "C7tstBJjHhe3kqCB2LNHmGdRRADoJqhzwAEbVpNrpump",
+  "created_at": "2026-12-08T21:02:07Z",
+  "reserve_usd_at_discovery": "7.1098",
+  "fdv_usd_at_discovery": "3.641012366"
+ },
+ {
+  "pool": "FCF4Ve7qLbtrywXdbbtPEtdzJe3wUrhPVSvLRfhpLjQc",
+  "name": "QUANTMAX / SOL",
+  "venue": "pumpswap",
+  "base_token": "zPQj2a94cFkH12y7LW8FUAobXEKi4pRUzRZwwCy3mi2",
+  "created_at": "2026-12-08T21:01:40Z",
+  "reserve_usd_at_discovery": "15288.4591",
+  "fdv_usd_at_discovery": "9355.700954"
+ },
+ {
+  "pool": "ChVuy2nTpZwojecvHSkR55XpkGX6ZcAdeyvfFqHD1iBU",
+  "name": "Quantmaxxing / SOL",
+  "venue": "pumpswap",
+  "base_token": "8VUd9ze5jgprPDy4bgwRrBqp1J6TXzV3qyaaPLCwytJJ",
+  "created_at": "2026-12-08T21:01:14Z",
+  "reserve_usd_at_discovery": "0.002173298615",
+  "fdv_usd_at_discovery": "94883.9216542986"
+ },
+ {
+  "pool": "4xaFAQfAbmjrnJogQE3FZurzefXdrJRT3tnr3NS9rHbN",
+  "name": "STENKS / SOL",
+  "venue": "pumpswap",
+  "base_token": "5j1gvTV268CnYqe4CZbeKYHsumUjc1nqDkNzvfu7pump",
+  "created_at": "2026-12-08T21:00:01Z",
+  "reserve_usd_at_discovery": "1.4112",
+  "fdv_usd_at_discovery": "2.073630308"
+ }
+]

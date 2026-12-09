@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "A1k8M6iWE7qbVQJctQqofrFoF4cjDPxQyTs4diap2oUs",
+  "name": "RAM / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DVu2yGYhsSAgnmeX566mEScE7zcGaZdVTkJx513c2Nsx",
+  "created_at": "2026-11-04T10:42:49Z",
+  "reserve_usd_at_discovery": "0.4214",
+  "fdv_usd_at_discovery": "0.2125744389"
+ },
+ {
+  "pool": "9NfKqquN4meWfJE2V38yAZ8mcUFZSSFsG2Y9TK67MwtB",
+  "name": "ANSEM / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8uJn4aSejUe3hmgTNQVDVWTtUuBQ1p3JnWzTSxwQ4xJR",
+  "created_at": "2026-11-04T10:35:04Z",
+  "reserve_usd_at_discovery": "0.8035",
+  "fdv_usd_at_discovery": "0.4181393074"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "BtzetjTYFHEEjKe3yYAJxCtWHmXtuGXzhh6qWQ9R57wH",
+  "name": "SI / ANTHRP",
+  "venue": "pumpswap",
+  "base_token": "3bBAb871XgcuNZxs9R3VH5AZQuDUbMaJHKCXzbYMpump",
+  "created_at": "2026-11-19T14:08:19Z",
+  "reserve_usd_at_discovery": "1713.1968",
+  "fdv_usd_at_discovery": "1994.6705442018"
+ },
+ {
+  "pool": "Equ1kmaiayiKzdqc1vCamjiMScaZRuv1oQYWm7MBhhK",
+  "name": "dhwhej / SOL",
+  "venue": "pumpswap",
+  "base_token": "ELQSdQt4zRj4Nt38Lodc9f9jAM6ptY4TxCSq8Vqcpump",
+  "created_at": "2026-11-19T14:07:28Z",
+  "reserve_usd_at_discovery": "2.7402",
+  "fdv_usd_at_discovery": "3.8993739347"
+ },
+ {
+  "pool": "qPbQFez4CHkJ2vFBiDffQvrQYtQ5QhqEGsHMAJMCz4b",
+  "name": "ASAMI / SOL",
+  "venue": "pumpswap",
+  "base_token": "ExcouhcQ1kbfrCvj2cnw7H9dgaXWYVfjKm6wSyqppump",
+  "created_at": "2026-11-19T14:05:34Z",
+  "reserve_usd_at_discovery": "1374.038",
+  "fdv_usd_at_discovery": "1174.6104828413"
+ }
+]

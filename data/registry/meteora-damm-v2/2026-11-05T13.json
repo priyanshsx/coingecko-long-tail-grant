@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "3CSywMnQzePVYjhcWXf5EgEv4b1xBVA8Wpw9EMm4cG6r",
+  "name": "APAD / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5Nv8gYzJc5CfBFu9aSNNhtACLEd36XWfcELu6nuw2b6d",
+  "created_at": "2026-11-05T13:21:40Z",
+  "reserve_usd_at_discovery": "12.2688",
+  "fdv_usd_at_discovery": "0.4765294802"
+ }
+]

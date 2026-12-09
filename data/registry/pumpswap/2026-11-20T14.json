@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "8jRHK3PstniRcsyKk2vzJAeKmWJ9K3To6X8YRfaBBssE",
+  "name": "HACKCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "DH5oeCYhxLDtzFNVmqJ8aAFf8gYQMCsY9zNkmg8cpump",
+  "created_at": "2026-11-20T14:14:26Z",
+  "reserve_usd_at_discovery": "1270.0116",
+  "fdv_usd_at_discovery": "1216.9488451449"
+ },
+ {
+  "pool": "7SDGaZ2XP5pHkhkZLT3jdaJToSC7L27P5gQovzZqcdja",
+  "name": "TWEET / SOL",
+  "venue": "pumpswap",
+  "base_token": "9h26c1hb6VhZqnUnCKC7N8eysNXKAwNw8TF3GdN5pump",
+  "created_at": "2026-11-20T14:01:28Z",
+  "reserve_usd_at_discovery": "1346.8389",
+  "fdv_usd_at_discovery": "1285.6014411776"
+ }
+]

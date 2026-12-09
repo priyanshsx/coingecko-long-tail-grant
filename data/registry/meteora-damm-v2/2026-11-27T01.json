@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "BTG31dyJvjshCbGubJyofGrkQH1VvEQhezUu4frWuEXr",
+  "name": "GOLDSOL / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7pY2hMGCqWQ5ovZ9FWw9F7ggCgcyNbNMyKuauhLF9Pj8",
+  "created_at": "2026-11-27T01:43:39Z",
+  "reserve_usd_at_discovery": "5.8105",
+  "fdv_usd_at_discovery": "10462748.04"
+ },
+ {
+  "pool": "CCr7TifTE7e1Yn15V6ZCkNzNcMqh5sH3xbgTU5aX1ecR",
+  "name": "USOF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "E2n49Qn9wmgFQn2FAUvvtrWQexthHPdb9RkDFWD7fhhL",
+  "created_at": "2026-11-27T01:05:29Z",
+  "reserve_usd_at_discovery": "12.5747",
+  "fdv_usd_at_discovery": "6.327573134"
+ }
+]

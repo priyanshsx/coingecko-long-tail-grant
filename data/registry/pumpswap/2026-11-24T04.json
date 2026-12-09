@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "FruGCyaqeEpUhf1s2Xhetcb2MKPodzjiJgi5nv5wFPVi",
+  "name": "Metadaoverse / SOL",
+  "venue": "pumpswap",
+  "base_token": "61cRDMhnTnWphFnQHPUqjxZUd6Rau4Cu52zg9Mafpump",
+  "created_at": "2026-11-24T04:17:16Z",
+  "reserve_usd_at_discovery": "1399.0317",
+  "fdv_usd_at_discovery": "1364.0765141449"
+ },
+ {
+  "pool": "2yXPQ56CqNsyy3csMXQFs1Ly6ycgVEBeSUyLZJhLNPKv",
+  "name": "ANT / SOL",
+  "venue": "pumpswap",
+  "base_token": "Hd6ePnM6ty4H2UCftVFLSMExpCSwjbwSrJdN8RYzpump",
+  "created_at": "2026-11-24T04:07:02Z",
+  "reserve_usd_at_discovery": "1097.6304",
+  "fdv_usd_at_discovery": "1235.5856633973"
+ },
+ {
+  "pool": "nKuFEKAG53Hooa74xj8i3AwVk62XDQiTxZHpL42ZmYf",
+  "name": "ATX / SOL",
+  "venue": "pumpswap",
+  "base_token": "5je1uVJwQxMmZmXtfhHhiangv8mwQayTYhHqwNVnpump",
+  "created_at": "2026-11-24T04:06:07Z",
+  "reserve_usd_at_discovery": "1211.7825",
+  "fdv_usd_at_discovery": "1315.8567623929"
+ }
+]

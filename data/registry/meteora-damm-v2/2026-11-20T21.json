@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "EqBVRN1d5UU58vqVxHnWPVR2xXWQWqDRwWikPorJTfca",
+  "name": "Z28 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "mnt24xsBDBH7VUe25sq3KaaqK97aASAjotntF7SotVh",
+  "created_at": "2026-11-20T21:52:19Z",
+  "reserve_usd_at_discovery": "8.9157",
+  "fdv_usd_at_discovery": "3531146.6344"
+ },
+ {
+  "pool": "B3rAsB2XooJB2vQTp2tvcGukd7zeygCEcKb7NDUbo2iV",
+  "name": "TSR / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EivnYcpADH4HN6MFHjaGPhFZXthYvC7GEUR7BEE1XREV",
+  "created_at": "2026-11-20T21:09:37Z",
+  "reserve_usd_at_discovery": "240.2674",
+  "fdv_usd_at_discovery": "10316.70471"
+ }
+]

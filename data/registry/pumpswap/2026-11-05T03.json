@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "zd8E6E7gm3jNPPziMLS4qS1pvpGweJY4MfCh9wD3Gpp",
+  "name": "Look / SOL",
+  "venue": "pumpswap",
+  "base_token": "F49ncWoGVf2EYpg4iqbkhuMvyLRgJYSrTMT3jCUSpump",
+  "created_at": "2026-11-05T03:33:45Z",
+  "reserve_usd_at_discovery": "2349.0334",
+  "fdv_usd_at_discovery": "2170.5164256373"
+ },
+ {
+  "pool": "DzuDPmhorEgEKdLRVfXAQmVZCeEEEYhHyi2RaES6G5xG",
+  "name": "MOSQUE / SOL",
+  "venue": "pumpswap",
+  "base_token": "9FCjRfsuH4ziTqE39dH2wjcpRF5necYUKYpoNtCFdwKE",
+  "created_at": "2026-11-05T03:06:47Z",
+  "reserve_usd_at_discovery": "2764.532",
+  "fdv_usd_at_discovery": "2714.4310161981"
+ }
+]

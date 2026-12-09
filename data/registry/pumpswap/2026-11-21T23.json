@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "DH3spK94SUTxCPGgJ4iXFaCGFAgFgrCByUT6z9JLS7ZA",
+  "name": "TEPE / SOL",
+  "venue": "pumpswap",
+  "base_token": "2XCgMtw3Va2ujA8h7Ei6JoQqoUHYfJAY7XMfcSsdpump",
+  "created_at": "2026-11-21T23:20:31Z",
+  "reserve_usd_at_discovery": "1326.4309",
+  "fdv_usd_at_discovery": "1414.9767020146"
+ },
+ {
+  "pool": "Gt1WwtifPHXqr9nv3CE67sYtyvS3unHvwU7VfJCBNrjW",
+  "name": "MANEKI / SOL",
+  "venue": "pumpswap",
+  "base_token": "5KDGLvBvzodhyEDSEuubegkSxXhsyaLXGeSLDTkV9DYF",
+  "created_at": "2026-11-21T23:09:52Z",
+  "reserve_usd_at_discovery": "1479.3552",
+  "fdv_usd_at_discovery": "1498.0142359108"
+ },
+ {
+  "pool": "JC2V4hrJLdaeExc8FbjWyqJKnhsD8EcdegqEPJTWSJ72",
+  "name": "AI / SOL",
+  "venue": "pumpswap",
+  "base_token": "3fiYNxeFTg4XfpQNtTjstZo1EBbDRCezgfvzQJc8pump",
+  "created_at": "2026-11-21T23:00:39Z",
+  "reserve_usd_at_discovery": "1209.6321",
+  "fdv_usd_at_discovery": "1364.6697618176"
+ }
+]

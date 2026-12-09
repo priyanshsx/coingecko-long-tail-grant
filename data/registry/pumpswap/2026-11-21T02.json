@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "2NJ9phoVZTKzrUyLb4twXmQHFciuNqxD3RTstoQwJdBT",
+  "name": "FBI / SOL",
+  "venue": "pumpswap",
+  "base_token": "5qXuUk2BVCzzUCr9AM2YVqjs7vhmgKUB3nQMoJF8pump",
+  "created_at": "2026-11-21T02:20:44Z",
+  "reserve_usd_at_discovery": "1391.5546",
+  "fdv_usd_at_discovery": "1435.8162915334"
+ },
+ {
+  "pool": "qyVhF4wNRPvGQTWJPxg7fK5aoAE1t4SGtFXUEqpbE4R",
+  "name": "SPONGEBOB / SOL",
+  "venue": "pumpswap",
+  "base_token": "7WCR1tjR5XHYn5xX7d6rXPh1B8RrBkLnJnPwN7bxpump",
+  "created_at": "2026-11-21T02:17:37Z",
+  "reserve_usd_at_discovery": "1336.7673",
+  "fdv_usd_at_discovery": "1209.8857663742"
+ }
+]

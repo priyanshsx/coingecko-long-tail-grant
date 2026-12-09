@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "8VrjFNTyGfdBBJ3sEbxvLMY6rZGKmK3pfaQL1CiB8mPg",
+  "name": "TRUMPER / SOL",
+  "venue": "pumpswap",
+  "base_token": "HTZZdcLpTT38QyTBRAwSrGTPBYu8Q2SXAEsbMP3npump",
+  "created_at": "2026-11-24T00:15:46Z",
+  "reserve_usd_at_discovery": "1216.2964",
+  "fdv_usd_at_discovery": "1330.0224581908"
+ },
+ {
+  "pool": "EGBkjQvVd86nmygXWpkEtNyL3cnCkHV6vMGmv6fVZL35",
+  "name": "CLAUDIO / SOL",
+  "venue": "pumpswap",
+  "base_token": "5St93zSNQvWxK22Cj5mJBXcjUNNB452h5uNmrttSpump",
+  "created_at": "2026-11-24T00:14:17Z",
+  "reserve_usd_at_discovery": "2777.2236",
+  "fdv_usd_at_discovery": "2657.3072579264"
+ },
+ {
+  "pool": "BuhDyJLj2ATf3yk4CWLubpAF2nhTYX5vbH9CjtpqSL9o",
+  "name": "Christmas / SOL",
+  "venue": "pumpswap",
+  "base_token": "FmfZ7x2KmfFe8n2nErk2ajJBbMF6HmfTTwE3Hyzpump",
+  "created_at": "2026-11-24T00:07:36Z",
+  "reserve_usd_at_discovery": "1283.7039",
+  "fdv_usd_at_discovery": "1287.6981880636"
+ }
+]

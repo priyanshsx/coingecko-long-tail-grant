@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "JCvKtGyRXrYVdXdpdvnCNEwJPrVUwvBeucNyztMmZAR8",
+  "name": "PercPools / SOL",
+  "venue": "pumpswap",
+  "base_token": "EwLANuSwR7z9QNTXGwdsW7mFzXPiaucUBZjiXfw6pump",
+  "created_at": "2026-11-16T00:16:32Z",
+  "reserve_usd_at_discovery": "1200.1255",
+  "fdv_usd_at_discovery": "1467.6388223264"
+ },
+ {
+  "pool": "FnRkPhgxzMzHAkkjHLFpfLxCVdLoafJn4HsY1NuFHfjR",
+  "name": "SAME / SOL",
+  "venue": "pumpswap",
+  "base_token": "5qRxJ9W45zUrUtGGDneysiRBKZaceNriEqVUei1Rpump",
+  "created_at": "2026-11-16T00:11:36Z",
+  "reserve_usd_at_discovery": "1568.4394",
+  "fdv_usd_at_discovery": "1449.4612761664"
+ },
+ {
+  "pool": "2uipVNNQFbHkRU9XefvEmXjHvMh2m5PDmAijLBTbF5E4",
+  "name": "Petra / SOL",
+  "venue": "pumpswap",
+  "base_token": "H8DX2KJNV3c9Dg4L7sZ85qS5Mr9ZZ4y36tgsEFMopump",
+  "created_at": "2026-11-16T00:02:22Z",
+  "reserve_usd_at_discovery": "3.3491",
+  "fdv_usd_at_discovery": "3.5169671051"
+ }
+]

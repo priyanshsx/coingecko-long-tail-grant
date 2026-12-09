@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "3ZtqYKwk8Cc98eewkzkd1M8pPpTrrX4GNddc6ephRUAy",
+  "name": "BTC2 / konnichiwa",
+  "venue": "meteora-damm-v2",
+  "base_token": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
+  "created_at": "2026-11-26T12:48:36Z",
+  "reserve_usd_at_discovery": "1.26",
+  "fdv_usd_at_discovery": "54804.232224"
+ },
+ {
+  "pool": "HZP13ZdyifwYbgrnYCHmjThuqVK8VBUwK1kbYMxFWfjz",
+  "name": "Mikyan / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6F2sfwRhGfUgbrPq4KcXPvsvHDrkRGX2JQHMunBPu3Ng",
+  "created_at": "2026-11-26T12:32:26Z",
+  "reserve_usd_at_discovery": "1.1958",
+  "fdv_usd_at_discovery": "7.4512691824"
+ },
+ {
+  "pool": "4KvnsNYDgB31MrpDyF5PBKpK2DpYA99vb4NEUeHM3pr9",
+  "name": "BTC2 / konnichiwa",
+  "venue": "meteora-damm-v2",
+  "base_token": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
+  "created_at": "2026-11-26T12:20:20Z",
+  "reserve_usd_at_discovery": "1.5132",
+  "fdv_usd_at_discovery": "55946.705724"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "GfrdbuR3fN1LxxTprcG19Fc3rjHCEr8vtb36V1zKzyjv",
+  "name": "NIHILISM / SOL",
+  "venue": "pumpswap",
+  "base_token": "5nBw9ZJgncvgVewj4zxsBJLi4hXMuBZBR93wGfsSisLq",
+  "created_at": "2026-12-07T11:06:00Z",
+  "reserve_usd_at_discovery": "0.00255377117796254",
+  "fdv_usd_at_discovery": "45004.6141846562"
+ },
+ {
+  "pool": "YNdWTH4WiUwoVtwqey4KTX3gHth1teS2U34xzDTjFh2",
+  "name": "Jesus / SOL",
+  "venue": "pumpswap",
+  "base_token": "9mH4SKVKKk8XvUrKMdNk17KjJAi1JUUL8sgANpDey3Xe",
+  "created_at": "2026-12-07T11:01:58Z",
+  "reserve_usd_at_discovery": "0.001777374185",
+  "fdv_usd_at_discovery": "0.7172870877"
+ },
+ {
+  "pool": "KebhGaRRS7H2G19QBPyVnK1WQjbVt1aiGA7uwr2cXuK",
+  "name": "Christmas / SOL",
+  "venue": "pumpswap",
+  "base_token": "3LBhSm5XhipAoVisMZSTebTNEMeED4trcjxkxsg4tPqR",
+  "created_at": "2026-12-07T11:01:19Z",
+  "reserve_usd_at_discovery": "0.000123389795429209",
+  "fdv_usd_at_discovery": "84.8979384427"
+ },
+ {
+  "pool": "7jt4CEFpkW1pzJbg12EaXXZKgTZaMYGcG7VNsF7tsEjr",
+  "name": "Democat / SOL",
+  "venue": "pumpswap",
+  "base_token": "6BrxvQS3pGLDBWLqheMwafWiYUGT8oqiwLhkiqUxZ37d",
+  "created_at": "2026-12-07T11:00:40Z",
+  "reserve_usd_at_discovery": "0.0002152716965",
+  "fdv_usd_at_discovery": "229.1104570683"
+ },
+ {
+  "pool": "HjsGftyMnZffjqzD3R3UwtFzi4YtGDFpGk77WvHJLiyP",
+  "name": "Portcrab / SOL",
+  "venue": "pumpswap",
+  "base_token": "BEpwT3JWJswyir6ARoAZ5kqcwc2ufk7vMiSZ2Em2moon",
+  "created_at": "2026-12-07T11:00:32Z",
+  "reserve_usd_at_discovery": "0.000701243690900697",
+  "fdv_usd_at_discovery": "8.9220390069"
+ },
+ {
+  "pool": "B4mQCL9xyS8mNjXiF3NXUwfLgKiYNFizZdpdD7Z2nNk6",
+  "name": "WIKIPEDIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "CyjYJT2qP2DehSZGRVq3a2TRYTwjqkJCwQVeZFSe3XEr",
+  "created_at": "2026-12-07T11:00:15Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "58537.3422783836"
+ }
+]

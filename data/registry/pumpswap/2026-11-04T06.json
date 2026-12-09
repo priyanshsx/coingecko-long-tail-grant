@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "3kiit5jh9bJwULh6KmPpEofVmdn8nbpqrFHkcE4MiQkh",
+  "name": "COIN / PUMP",
+  "venue": "pumpswap",
+  "base_token": "AJJjNsEfEKRtTfoGBVzwZh7j2PBYwtNpRWFFDjCwpump",
+  "created_at": "2026-11-04T06:09:35Z",
+  "reserve_usd_at_discovery": "5898.0529",
+  "fdv_usd_at_discovery": "10494.2829999392"
+ }
+]

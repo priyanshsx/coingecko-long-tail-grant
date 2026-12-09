@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "DiTS7ZdqbrEG5cW4uVbHEf9mnSUpsKJXSs9niBuzjkQh",
+  "name": "DUCK / SOL",
+  "venue": "pumpswap",
+  "base_token": "J2jAd1XYQp9v3SiyC1EvfR2NiC6CH46FViGoJeUtpump",
+  "created_at": "2026-11-17T05:12:56Z",
+  "reserve_usd_at_discovery": "1456.3739",
+  "fdv_usd_at_discovery": "1685.9388206598"
+ },
+ {
+  "pool": "3kuSR3D7VXsBbBJrY8Yd6nS3XdLX9v3jHwwjJy5DX4pu",
+  "name": "ADIN / SOL",
+  "venue": "pumpswap",
+  "base_token": "A5TerPj5USrkGymndPYWtQFMcn9D28G4QFHFh8gzpump",
+  "created_at": "2026-11-17T05:00:34Z",
+  "reserve_usd_at_discovery": "6003.1552",
+  "fdv_usd_at_discovery": "12245.9528640205"
+ }
+]

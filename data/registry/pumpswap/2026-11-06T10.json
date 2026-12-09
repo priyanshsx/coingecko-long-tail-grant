@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "BQEGbgPbo9Z2Wyv5tW8a1B3urhLh6knpCFv2r6k8UdNL",
+  "name": "HALO / HYPE",
+  "venue": "pumpswap",
+  "base_token": "G2apw4XQdSfTv9836JHWhRZGyqG43m93eMEF4zjnpump",
+  "created_at": "2026-11-06T10:24:17Z",
+  "reserve_usd_at_discovery": "2305.5857",
+  "fdv_usd_at_discovery": "2043.8173516638"
+ },
+ {
+  "pool": "43UbGXUr3DVt5BydLEkB6UHabioQp2MdMZKaEpDmSGGg",
+  "name": "UK / SOL",
+  "venue": "pumpswap",
+  "base_token": "FNp2Hit1bpYfskkW2CaWbW9tTVis4wb3qMjEZ8E4pump",
+  "created_at": "2026-11-06T10:02:08Z",
+  "reserve_usd_at_discovery": "1319.8293",
+  "fdv_usd_at_discovery": "1421.255941"
+ }
+]

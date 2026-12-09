@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "F8GMhTXTNi2W8AoYBRo1artvkSRmM1WzuSnNjtb6v6Ra",
+  "name": "BITGOIN / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+  "created_at": "2026-11-27T23:18:54Z",
+  "reserve_usd_at_discovery": "0.8638",
+  "fdv_usd_at_discovery": "26816.2130192547"
+ },
+ {
+  "pool": "3MuGYovNyBVDUu9j5Whh3ais2KFab8EWNiwRv2yWvLwa",
+  "name": "BITGOIN / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+  "created_at": "2026-11-27T23:18:05Z",
+  "reserve_usd_at_discovery": "0.8638",
+  "fdv_usd_at_discovery": "26745.6879475831"
+ },
+ {
+  "pool": "HFVPB5T7LZnSxocPrijaJwxPaws7c7VJUorWNLorGreb",
+  "name": "BITGOIN / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+  "created_at": "2026-11-27T23:17:13Z",
+  "reserve_usd_at_discovery": "10317.311",
+  "fdv_usd_at_discovery": "24829.9544283226"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "7etazppGNsrhKZVQ45tV3sJKeyo24ZonDT5qddF7PjWX",
+  "name": "Liquidating / SOL",
+  "venue": "pumpswap",
+  "base_token": "ECPe8mBixZ2XS8wNyqvimTmoAPnJzpRpWtZaRiz2pump",
+  "created_at": "2026-11-08T18:30:01Z",
+  "reserve_usd_at_discovery": "1274.957",
+  "fdv_usd_at_discovery": "1085.9056924434"
+ },
+ {
+  "pool": "2UMPfNg9BZWbhDvUoA4nxHhk6XXgLVQp1LDaAVWYzRYD",
+  "name": "testicle / SOL",
+  "venue": "pumpswap",
+  "base_token": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
+  "created_at": "2026-11-08T18:14:34Z",
+  "reserve_usd_at_discovery": "4.2886",
+  "fdv_usd_at_discovery": "76348.7283269074"
+ },
+ {
+  "pool": "BSoZkobEzVw7KSERK6epFywmoZutRSVMJhVJ1GoMXbS4",
+  "name": "Callcat / SOL",
+  "venue": "pumpswap",
+  "base_token": "39cf2cTArkzFBj1UQTwHsX5bp8sA2efu3Jp6cSc9pump",
+  "created_at": "2026-11-08T18:14:29Z",
+  "reserve_usd_at_discovery": "1338.471",
+  "fdv_usd_at_discovery": "1192.7282056664"
+ }
+]

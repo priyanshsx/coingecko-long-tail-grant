@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "6D1LshPZcn3N9xYZV4AGi8MHP2NbDsAs4g98yzsTuZXm",
+  "name": "motion / SOL",
+  "venue": "pumpswap",
+  "base_token": "2sAKJvmN8E8twDoGEtSYBCdj8MCySXkgs5hynvetpump",
+  "created_at": "2026-11-28T12:13:39Z",
+  "reserve_usd_at_discovery": "1200.7597",
+  "fdv_usd_at_discovery": "1146.9488309034"
+ },
+ {
+  "pool": "g1ccjEpT6Vty8p9xdTTPSc7BYUJvmi9vQygrzHvWtG4",
+  "name": "EDITOR / SOL",
+  "venue": "pumpswap",
+  "base_token": "57uooyjwYX2kpSGN3QnBLWAwk4KMZYbkp5e8f7i7pump",
+  "created_at": "2026-11-28T12:09:41Z",
+  "reserve_usd_at_discovery": "1459.8189",
+  "fdv_usd_at_discovery": "1404.3146293973"
+ },
+ {
+  "pool": "7fHzt7Fr2x44qbkCpLA756SJo9BZoepbtWEev1hjF9TP",
+  "name": "USOI / SOL",
+  "venue": "pumpswap",
+  "base_token": "T6si9pfq43oqLQjkoyJ7VM4Xvjt3faHMdkvqRSWpump",
+  "created_at": "2026-11-28T12:01:45Z",
+  "reserve_usd_at_discovery": "1043.1894",
+  "fdv_usd_at_discovery": "1176.4248112818"
+ }
+]

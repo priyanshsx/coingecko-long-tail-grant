@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "H9NqcYXnjuRfe2MiqGRDBoSV82LwUeweT3K6WSsaYXcg",
+  "name": "Maru / SOL",
+  "venue": "pumpswap",
+  "base_token": "FokVFH6mDsazoKbtnUaA2FRMsRbDSwZhNfn17Fdvpump",
+  "created_at": "2026-11-26T11:14:30Z",
+  "reserve_usd_at_discovery": "1375.7902",
+  "fdv_usd_at_discovery": "1255.2584450573"
+ },
+ {
+  "pool": "9hvqQ9fNDzTr3AhBotSkATshxxr2YVZHJ12RksQM97Gc",
+  "name": "BASKET / SOL",
+  "venue": "pumpswap",
+  "base_token": "7zEx7Ew11FEPPxVc71P1GtmoGCfrJBStQvyFCWbZpump",
+  "created_at": "2026-11-26T11:12:09Z",
+  "reserve_usd_at_discovery": "1305.1082",
+  "fdv_usd_at_discovery": "1343.686189853"
+ },
+ {
+  "pool": "GbG2Pq4T5vwg4qdSnM1BY9guDzJrnrfGLLpsHzDjAZbZ",
+  "name": "TOUCHDOWN / SOL",
+  "venue": "pumpswap",
+  "base_token": "A65LoPLDZz2q8iYs3kfCUX5CUcmPkQ1tyu4SCDHypump",
+  "created_at": "2026-11-26T11:02:04Z",
+  "reserve_usd_at_discovery": "10.8956",
+  "fdv_usd_at_discovery": "5.49052843"
+ }
+]

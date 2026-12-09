@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "28Dra91LvJ3Ybs8QAy34C3BYuMpB8F4t6kB3EUjsKfvm",
+  "name": "G20USA / SOL",
+  "venue": "pumpswap",
+  "base_token": "7TfjS5myqdHTPUWcQxJYGS91HXjaP58kfJsc11MdnVcd",
+  "created_at": "2026-12-06T09:02:24Z",
+  "reserve_usd_at_discovery": "0.000009400397628",
+  "fdv_usd_at_discovery": "0.1128907723"
+ }
+]

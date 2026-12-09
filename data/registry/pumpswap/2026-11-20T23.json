@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "37Kvdt6rkoxVXKbfrd4wU4rbikTPsSekLxhsXd8kggyR",
+  "name": "LRS / SOL",
+  "venue": "pumpswap",
+  "base_token": "7i8AXjBdKGjGpRo4Ex5aDKUaX55xed5Hrgoww1G9pump",
+  "created_at": "2026-11-20T23:13:28Z",
+  "reserve_usd_at_discovery": "18748.5237",
+  "fdv_usd_at_discovery": "90802.3590038541"
+ },
+ {
+  "pool": "3dyELdSYXdZ1KTJZVoDnXRFEuMZPwLUcaP9nrxFXc621",
+  "name": "MENTALIST / SOL",
+  "venue": "pumpswap",
+  "base_token": "EHhpwU1Xu2yMegS9g8NkCCLfXKNXSMFiWs3APvZepump",
+  "created_at": "2026-11-20T23:12:42Z",
+  "reserve_usd_at_discovery": "1293.8549",
+  "fdv_usd_at_discovery": "1138.7335102662"
+ }
+]

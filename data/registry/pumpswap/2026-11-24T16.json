@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "rDxFmGsvvkuorYBmFgRwMCVHUq8jcruVo5eGvmzQZvX",
+  "name": "ATX / SOL",
+  "venue": "pumpswap",
+  "base_token": "xc9F6cbuPhZPEQSrJRQSkcNYFTTNLifxcHp7vwXpump",
+  "created_at": "2026-11-24T16:18:31Z",
+  "reserve_usd_at_discovery": "1577.1601",
+  "fdv_usd_at_discovery": "1592.3428765303"
+ },
+ {
+  "pool": "8hTj27UiPHk7fvhfGpYyZMN65HGXhBWtPDVyE8AsSbXP",
+  "name": "SHRIMP / SOL",
+  "venue": "pumpswap",
+  "base_token": "HotWn4D2ahG4oQ9QFDmpNbeyYUBK6Sz2kT3m8KoxrDQn",
+  "created_at": "2026-11-24T16:10:28Z",
+  "reserve_usd_at_discovery": "1579.7772",
+  "fdv_usd_at_discovery": "1567.1171970458"
+ },
+ {
+  "pool": "BX1Lc6qZBx64XD19rBBrsi1sCgFUqW7e2VRXwTq9ivB4",
+  "name": "LFG / SOL",
+  "venue": "pumpswap",
+  "base_token": "FFXtjuyoeMhKT8yCpXdDwee9yftW9u71zggWxQgBpump",
+  "created_at": "2026-11-24T16:08:16Z",
+  "reserve_usd_at_discovery": "1615.3259",
+  "fdv_usd_at_discovery": "1585.7794546609"
+ }
+]

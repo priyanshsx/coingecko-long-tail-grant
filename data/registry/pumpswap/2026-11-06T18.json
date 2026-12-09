@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "ByE5kZ55cuZAvoKnEt8BiSnwRjGm8zLZFiFkXRjYXore",
+  "name": "BORDERLESS / SOL",
+  "venue": "pumpswap",
+  "base_token": "3rxXFMNgXgefmncUJnbmt9CWNyknbD6q7uZfZza3pump",
+  "created_at": "2026-11-06T18:18:07Z",
+  "reserve_usd_at_discovery": "1887.3279",
+  "fdv_usd_at_discovery": "1957.854287"
+ },
+ {
+  "pool": "DL6MGbnLzqZivui4iQ3rAMvxeQFxHEVxg3c7NoonZ913",
+  "name": "HISTORICO / SOL",
+  "venue": "pumpswap",
+  "base_token": "5SNcqMsSspcbxFWvc8MCEEcNZTY874AWXKFwdbQApump",
+  "created_at": "2026-11-06T18:11:24Z",
+  "reserve_usd_at_discovery": "1214.0975",
+  "fdv_usd_at_discovery": "1292.9839045373"
+ },
+ {
+  "pool": "DM3PMrysqcjmcns4ENe2m4uoUbS9VMz9UYh9dA9N4hLg",
+  "name": "PGTB / USDC",
+  "venue": "pumpswap",
+  "base_token": "6shU5T8RKLHbZjBAG9CqM9dnEKCCqoeAMxvHzGhwki8q",
+  "created_at": "2026-11-06T18:04:59Z",
+  "reserve_usd_at_discovery": "0.3277",
+  "fdv_usd_at_discovery": "416.1805902"
+ }
+]

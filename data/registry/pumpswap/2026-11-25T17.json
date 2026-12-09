@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "FHaDnMEqP1HXTUBmnccF16yxjSZ2BuFUZVwXvqaRatwu",
+  "name": "BI / SOL",
+  "venue": "pumpswap",
+  "base_token": "7ySJbt6vJG1hnKcmLphmfxwMc626S2tRGNCUdUM1pump",
+  "created_at": "2026-11-25T17:13:56Z",
+  "reserve_usd_at_discovery": "1270.1874",
+  "fdv_usd_at_discovery": "1607.389422"
+ },
+ {
+  "pool": "5QGbqKKoenJgptLwPKswDZYLACuafgwQHt3ea71XEKCC",
+  "name": "CI / SOL",
+  "venue": "pumpswap",
+  "base_token": "FrkmQGuoeZecEv5QxQV1zAHJwVJbGChPsC5GeLiqpump",
+  "created_at": "2026-11-25T17:13:29Z",
+  "reserve_usd_at_discovery": "1205.8483",
+  "fdv_usd_at_discovery": "1112.2936398104"
+ },
+ {
+  "pool": "3KQfZrF97pZrhbKQZuuSNKNDSrFZqbbVfKT9sNHuP65P",
+  "name": "CI / SOL",
+  "venue": "pumpswap",
+  "base_token": "EC1K3jCNYhv2RN5496KU2h3L2h58qYopYQeg9uNBpump",
+  "created_at": "2026-11-25T17:10:00Z",
+  "reserve_usd_at_discovery": "1214.0601",
+  "fdv_usd_at_discovery": "1395.7908405289"
+ },
+ {
+  "pool": "Gawmf3RHvtgzmEzYLoPdFi19MBGxw8VR4ajXtWJpXX5A",
+  "name": "Investor / SOL",
+  "venue": "pumpswap",
+  "base_token": "HTQroiUxYqs4s4EWamG2YZPhfcuXjjooyGv6yDXVpump",
+  "created_at": "2026-11-25T17:08:45Z",
+  "reserve_usd_at_discovery": "1308.6951",
+  "fdv_usd_at_discovery": "1369.2332097914"
+ },
+ {
+  "pool": "BeDR8m6W1KZ9ihxWxWfzaZDc3kYodrzFz4QQ9uzymNni",
+  "name": "Investor / SOL",
+  "venue": "pumpswap",
+  "base_token": "J9eBkCb4UtquAMQqB6duwBmR99fFSMoTnDcaMB9Wpump",
+  "created_at": "2026-11-25T17:05:26Z",
+  "reserve_usd_at_discovery": "5306.5017",
+  "fdv_usd_at_discovery": "6856.7640991045"
+ }
+]

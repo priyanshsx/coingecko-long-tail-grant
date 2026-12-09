@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6p6Kh9FV9Xo1WRm3RjZwbFmSoP9gtCkFo9s8SnSho4eb",
+  "name": "401k / SOL",
+  "venue": "pumpswap",
+  "base_token": "A5HkJyFXtJLEyWTVddsMSXukxxdTyRQgNDqvchk2pump",
+  "created_at": "2026-11-06T14:35:57Z",
+  "reserve_usd_at_discovery": "1419.4348",
+  "fdv_usd_at_discovery": "1161.4824718916"
+ },
+ {
+  "pool": "6qLMg6Pz7ESJVz3i7MP4ARQknLkDy4NCAnZsu8NnnofA",
+  "name": "0DAY / SOL",
+  "venue": "pumpswap",
+  "base_token": "85mEALGuRCMmmMo7YD51pMfEjWisbHHRwZX8t7Bpump",
+  "created_at": "2026-11-06T14:16:42Z",
+  "reserve_usd_at_discovery": "1379.2489",
+  "fdv_usd_at_discovery": "1195.3916271741"
+ },
+ {
+  "pool": "DtWptSz86FMheiSTgmgEsW8uQxcnKRYs9AB9vNikzsRE",
+  "name": "Pumpgiving / SOL",
+  "venue": "pumpswap",
+  "base_token": "F1gaAkrGnVD8V9yF67kDcLUCvFpDisWbJMG32mJmpump",
+  "created_at": "2026-11-06T14:12:04Z",
+  "reserve_usd_at_discovery": "1299.7137",
+  "fdv_usd_at_discovery": "1202.901452"
+ },
+ {
+  "pool": "FPbNq2zqy7EE6J6xZnCPDTrpnDvxgbxnBviZTm4TZWnS",
+  "name": "St\u0435ve / SOL",
+  "venue": "pumpswap",
+  "base_token": "A4oL7WDF3nw9TWtuVP5uVaJ9CVR3u4a9j2htqZKQpump",
+  "created_at": "2026-11-06T14:07:51Z",
+  "reserve_usd_at_discovery": "1247.4742",
+  "fdv_usd_at_discovery": "1209.9290672364"
+ }
+]

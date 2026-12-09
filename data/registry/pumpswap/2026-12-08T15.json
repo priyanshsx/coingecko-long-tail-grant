@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "AHWZYGPZ7pi36JVbk4u5cYcXAf3smXjojJJE76kCeKUu",
+  "name": "LIANG / SOL",
+  "venue": "pumpswap",
+  "base_token": "FykyyedUnN9tHsLAfdegnnMc3feZ2FoBnZZXRnNcFaJU",
+  "created_at": "2026-12-08T15:01:30Z",
+  "reserve_usd_at_discovery": "0.001204005714",
+  "fdv_usd_at_discovery": "4429.777774"
+ },
+ {
+  "pool": "DQfZQMt2vCQpFNBwFz9Kpe3xNSQEVc31FUdakwkaFeTM",
+  "name": "Starknet / SOL",
+  "venue": "pumpswap",
+  "base_token": "Gg7UhBQNHTc31djTFccWgV4R5CDWrbs3qxSUCbBcpump",
+  "created_at": "2026-12-08T15:01:30Z",
+  "reserve_usd_at_discovery": "1171.6946",
+  "fdv_usd_at_discovery": "1122.9959015187"
+ },
+ {
+  "pool": "8TXQt64tdCZD444dFfW2D2AJttcg2KgER9SMy9BEHVLP",
+  "name": "JUKI / SOL",
+  "venue": "pumpswap",
+  "base_token": "6xeJN7kf7CskjjhhiYg4tan3jZVAoHrReaxHDqPBaxvU",
+  "created_at": "2026-12-08T15:01:25Z",
+  "reserve_usd_at_discovery": "0.00006648030483",
+  "fdv_usd_at_discovery": "13495.95881"
+ },
+ {
+  "pool": "3g9Zv6Fe3QnPzmnsaA3wN3rPV6fBzKp9mAcHekri7qcb",
+  "name": "Shitcoin / SOL",
+  "venue": "pumpswap",
+  "base_token": "13vhkSctXarJraVAwYZbsyMGbhEUy3pH3BaRmYQV6W1B",
+  "created_at": "2026-12-08T15:00:11Z",
+  "reserve_usd_at_discovery": "0.000000463482648",
+  "fdv_usd_at_discovery": "66744.03011"
+ },
+ {
+  "pool": "4wa2UEN8BgKzC34u5K8EwBKnfeVAuMAzBnZVQ54bEu5g",
+  "name": "PUMPMAS / SOL",
+  "venue": "pumpswap",
+  "base_token": "CpJWgsQfUbczMh21LL8osBWie2ih5sC9gUGayQJcpump",
+  "created_at": "2026-12-08T15:00:01Z",
+  "reserve_usd_at_discovery": "1183.7183",
+  "fdv_usd_at_discovery": "1143.5241184013"
+ }
+]

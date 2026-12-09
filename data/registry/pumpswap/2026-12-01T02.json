@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "5GvMjk2qWASwSEEfGzZrV6tM1qz6cSKahH4onRqvSiWR",
+  "name": "ABR / SOL",
+  "venue": "pumpswap",
+  "base_token": "5nBjhC5jjniQGJHkdPndpzcgsWKVZDzMF1FFYqC9pump",
+  "created_at": "2026-12-01T02:08:49Z",
+  "reserve_usd_at_discovery": "1083.5374",
+  "fdv_usd_at_discovery": "1076.164559166"
+ },
+ {
+  "pool": "EGbo1Ca4cW1HpVZrvRxsdB4Let9J5mtRQBgnsBngDQH5",
+  "name": "BTC SANTA / SOL",
+  "venue": "pumpswap",
+  "base_token": "6AHLWAeS6UZZ7qVNHDSNimqLLzwBSVvZ4qupecd8pump",
+  "created_at": "2026-12-01T02:07:37Z",
+  "reserve_usd_at_discovery": "53.8359",
+  "fdv_usd_at_discovery": "413.5458526"
+ }
+]

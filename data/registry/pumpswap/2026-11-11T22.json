@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "3e3wVZtLpNB2c5EERSuykp1STWDSShJwfUBWL3fENuui",
+  "name": "MAX / SOL",
+  "venue": "pumpswap",
+  "base_token": "5gP4Eu7G5J8aE53MDZmQFvmXN1xra5WniX7tYXB1pump",
+  "created_at": "2026-11-11T22:30:02Z",
+  "reserve_usd_at_discovery": "1303.0565",
+  "fdv_usd_at_discovery": "1397.817062"
+ },
+ {
+  "pool": "DuR6qcQyfca7WhbgrZgbrfxReNUPn3bXqZZGMvXPvPjZ",
+  "name": "JENSEN / SOL",
+  "venue": "pumpswap",
+  "base_token": "BdxUjGv2WdDvCu5puQ5HYo9gyFvwGi8Qi5hJoURppump",
+  "created_at": "2026-11-11T22:18:57Z",
+  "reserve_usd_at_discovery": "1626.0304",
+  "fdv_usd_at_discovery": "1387.0934031324"
+ },
+ {
+  "pool": "GaGYfvYHpz4x1SKxMi2929EoVxoFFmoQdFUr8fULzGhv",
+  "name": "KIMBERLY / SOL",
+  "venue": "pumpswap",
+  "base_token": "H1jxAcTe8tknKtFNXHSXKJwLTT9cHhcdNYVbLRCNpump",
+  "created_at": "2026-11-11T22:03:27Z",
+  "reserve_usd_at_discovery": "1347.3597",
+  "fdv_usd_at_discovery": "1730.7487760846"
+ },
+ {
+  "pool": "FZY2noTv2J18NbwRgabHM3gt3PjiMQ7tcch7z9uasBar",
+  "name": "MEW / SOL",
+  "venue": "pumpswap",
+  "base_token": "3FEvMfxW3zx9V6cCnQ1UmWHKTozbxAVN2LeeTY4tpump",
+  "created_at": "2026-11-11T22:03:24Z",
+  "reserve_usd_at_discovery": "2018.9021",
+  "fdv_usd_at_discovery": "1815.2099718933"
+ }
+]

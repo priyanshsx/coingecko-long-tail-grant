@@ -1,0 +1,65 @@
+[
+ {
+  "pool": "hPUFaUekbnWqmAaHDefho24jzVJhTVzdw7mTrcM1tbU",
+  "name": "ASTY / Cake",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:20:55Z",
+  "reserve_usd_at_discovery": "379.9153",
+  "fdv_usd_at_discovery": "195268.6511"
+ },
+ {
+  "pool": "zXVT4QyzK4Eg8uofWPkpRBtxPi1p8KTWKXVxrdWumpA",
+  "name": "ASTY / JTO",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:19:13Z",
+  "reserve_usd_at_discovery": "299.297",
+  "fdv_usd_at_discovery": "196868.5819"
+ },
+ {
+  "pool": "7vokBhCtjrCCN9qgKB3WBgEKsHwTdjQ1wxniwjH1nwLd",
+  "name": "ASTY / UNI",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:17:09Z",
+  "reserve_usd_at_discovery": "421.6457",
+  "fdv_usd_at_discovery": "197827.3051"
+ },
+ {
+  "pool": "AysNR39xoqUzpEH8x6S5Atz56VgMeLzBBwJi4DDJTyAr",
+  "name": "ASTY / GEOD(SOL)",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:14:43Z",
+  "reserve_usd_at_discovery": "479.9906",
+  "fdv_usd_at_discovery": "191857.3752"
+ },
+ {
+  "pool": "HRGvwSDrybriojobfncKpDixHLGoTUsnkPHyHS4GDG8k",
+  "name": "ASTY / ARBX",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:08:55Z",
+  "reserve_usd_at_discovery": "474.6087",
+  "fdv_usd_at_discovery": "194080.5358"
+ },
+ {
+  "pool": "HSXUmqyWwvUzfRxA1ukvaBZADJtS9PT5DLcP8aCzMpyi",
+  "name": "ASTY / MET",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:06:08Z",
+  "reserve_usd_at_discovery": "659.1029",
+  "fdv_usd_at_discovery": "196198.8027"
+ },
+ {
+  "pool": "BUwgt8sU1wXVqidrRgFLpPvBbtjPDh5RjXxiLerKu25Y",
+  "name": "ASTY / RENDER",
+  "venue": "meteora-damm-v2",
+  "base_token": "ASTYqeaoK83Zs1pTFEXZUB6BM8cG8YLTsN852NUkt7ZR",
+  "created_at": "2026-11-29T22:03:09Z",
+  "reserve_usd_at_discovery": "505.2284",
+  "fdv_usd_at_discovery": "196747.6271"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "DDesHMHpP4Nhap4NQnh6sLy3siCzjTHqcXwiLoaFugNn",
+  "name": "CAT / POLYMARKET",
+  "venue": "pumpswap",
+  "base_token": "J9DTop9MMZaMArnJm1vGhoyBPN2QRh1Sbs1Z7g6qpump",
+  "created_at": "2026-11-14T17:26:22Z",
+  "reserve_usd_at_discovery": "2364.9989",
+  "fdv_usd_at_discovery": "2159.7919749152"
+ },
+ {
+  "pool": "GHpmTFchyHSmmqv5LgqT9HBkpL9XgjbjACjpJhDiV76M",
+  "name": "SIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "DttHX3P9MA8aXE8qSEvFzGmAsn6r4YmkdVmzAYk3pump",
+  "created_at": "2026-11-14T17:05:39Z",
+  "reserve_usd_at_discovery": "1261.6326",
+  "fdv_usd_at_discovery": "1227.2111701216"
+ },
+ {
+  "pool": "6he9PsA2AYycs4wxSYC3atgGk8GSwFQAAJstSVJG6X5p",
+  "name": "bawsaq / TTWO",
+  "venue": "pumpswap",
+  "base_token": "bawsYvWmV9FepncqVw3nYVyMAYWD8EqKMfjuFz494r6",
+  "created_at": "2026-11-14T17:05:15Z",
+  "reserve_usd_at_discovery": "3796.4166",
+  "fdv_usd_at_discovery": "3255.2922471108"
+ }
+]

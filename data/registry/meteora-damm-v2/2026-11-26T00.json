@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "BTRbu5BzNpAWscnqapjHPUrXfeQ4FnBfZxEMz7pbkKr3",
+  "name": "APE / TRILLELON",
+  "venue": "meteora-damm-v2",
+  "base_token": "2Wkip2U5x93mjaAvoq8zaedweP73GgRtbaQhNcwXpump",
+  "created_at": "2026-11-26T00:35:45Z",
+  "reserve_usd_at_discovery": "37.8242",
+  "fdv_usd_at_discovery": "9224.325969"
+ },
+ {
+  "pool": "5K7uPsSDuuZW9iXZMcXMCB9UShMeh1cevtJWFZn76sCR",
+  "name": "ATX / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BBUHx45EqaGhMsw5PbYfy8rwUHU6bXVh2sVbYnqo6DbH",
+  "created_at": "2026-11-26T00:32:40Z",
+  "reserve_usd_at_discovery": "8.8369",
+  "fdv_usd_at_discovery": "24.6155428949"
+ },
+ {
+  "pool": "EA4fHmfqTY61kgdZvDdWSLC5XtJH9xdWvT6D5pRQpeW2",
+  "name": "RAY / TRILLELON",
+  "venue": "meteora-damm-v2",
+  "base_token": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+  "created_at": "2026-11-26T00:29:32Z",
+  "reserve_usd_at_discovery": "44.2994",
+  "fdv_usd_at_discovery": "670493579.201216"
+ },
+ {
+  "pool": "DGUVMryyULjAJabCo1j51vP4t6Qqc7TqvMFWr7T2Gz6A",
+  "name": "ZEC / TRILLELON",
+  "venue": "meteora-damm-v2",
+  "base_token": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+  "created_at": "2026-11-26T00:26:40Z",
+  "reserve_usd_at_discovery": "53.9771",
+  "fdv_usd_at_discovery": "88164457.1882976"
+ },
+ {
+  "pool": "AGoPsttgsb8dFJaiTGM8Pf6YfdbLxsYiXgVaFP2myNUy",
+  "name": "ZERO / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8fyfqivQqLaVtsegEgApgnqcHkbMt3roAAJAD2Y1VHBe",
+  "created_at": "2026-11-26T00:22:38Z",
+  "reserve_usd_at_discovery": "0.1872",
+  "fdv_usd_at_discovery": "2513089.53698887"
+ },
+ {
+  "pool": "EQg5zo1ehzi2pePwEPzTASgBY2F83ACCgNjrJd4GxHHo",
+  "name": "APE / SLACK",
+  "venue": "meteora-damm-v2",
+  "base_token": "2Wkip2U5x93mjaAvoq8zaedweP73GgRtbaQhNcwXpump",
+  "created_at": "2026-11-26T00:03:31Z",
+  "reserve_usd_at_discovery": "16.7678",
+  "fdv_usd_at_discovery": "9215.059598"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "E6gnikfnaJqfhWfbEtgJpgkXc13Jpks5NZ4nQeJJDXaW",
+  "name": "HELIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "3YSqqkv7By2zrrAinrDPoakbqjzjfwZewoWcUDzFpump",
+  "created_at": "2026-11-24T15:12:40Z",
+  "reserve_usd_at_discovery": "2000.0664",
+  "fdv_usd_at_discovery": "1928.1971727472"
+ },
+ {
+  "pool": "9jJqTF9F1TNjdK4L5pP8EvDkcAMHyUhsrayNhATh29UM",
+  "name": "chuchu / SOL",
+  "venue": "pumpswap",
+  "base_token": "DerEwFpXm6J39QCB3312fQ3b6fE3PDCWpnnEV5dwpump",
+  "created_at": "2026-11-24T15:10:07Z",
+  "reserve_usd_at_discovery": "1595.8699",
+  "fdv_usd_at_discovery": "1345.4265428631"
+ }
+]

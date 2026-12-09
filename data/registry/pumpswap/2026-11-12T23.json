@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "GojvgQ9oZimSCuDV9Ygd18sKGvQXXYkVgVGD2MNRCoPS",
+  "name": "LADIESMAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "EsrKGvMkC2w58rHLWQ32sthXer5RHaecYhLQ2iorpump",
+  "created_at": "2026-11-12T23:17:50Z",
+  "reserve_usd_at_discovery": "1643.8267",
+  "fdv_usd_at_discovery": "1679.55934"
+ },
+ {
+  "pool": "2XhQqp1vDVxtaa21bPsekQF5gjts9euqRPSZ6Urs41qk",
+  "name": "FOOD / SOL",
+  "venue": "pumpswap",
+  "base_token": "FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump",
+  "created_at": "2026-11-12T23:16:38Z",
+  "reserve_usd_at_discovery": "15805.0657",
+  "fdv_usd_at_discovery": "28997.9549124896"
+ },
+ {
+  "pool": "2bcXYAxytviALobGuD21eF6riJkBPqKRJsVK34933ZdK",
+  "name": "YHT / SOL",
+  "venue": "pumpswap",
+  "base_token": "GdPu5KPUeka8RJje6wjZ3o45wNDpHaSivoe6ydYhpump",
+  "created_at": "2026-11-12T23:09:07Z",
+  "reserve_usd_at_discovery": "4502.4706",
+  "fdv_usd_at_discovery": "6297.6994472311"
+ },
+ {
+  "pool": "FJ1Lj2z9TB3zL4BWFMconcbrHaGYNHvDXaruyhzr6N29",
+  "name": "Humpback / QQQx",
+  "venue": "pumpswap",
+  "base_token": "EZyMpc1477jpZfRh8c8HrRzVFhwq7uKXxBT54cpepump",
+  "created_at": "2026-11-12T23:04:49Z",
+  "reserve_usd_at_discovery": "3077.0374",
+  "fdv_usd_at_discovery": "2595.896313"
+ }
+]

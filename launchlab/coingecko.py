@@ -107,10 +107,12 @@ class CoinGecko:
     #----------------------------------------------------------#
 
     # Cached GET: returns (status, body). Body is None on failure.
-    def get(self, path, params=None):
+    # fresh=True skips the cache, for questions whose answer depends on
+    # when they are asked (the megafilter's age filter is one).
+    def get(self, path, params=None, fresh=False):
         file = CACHE_DIR / (cache_key(path, params) + ".json")
 
-        if self.use_cache and file.exists():
+        if self.use_cache and not fresh and file.exists():
             age_h = (time.time() - file.stat().st_mtime) / 3600
             if age_h < CACHE_HOURS:
                 self.cache_hits += 1
@@ -129,9 +131,10 @@ class CoinGecko:
     # Endpoints used by the pipeline
     #----------------------------------------------------------#
 
-    # Megafilter: pools on one venue created within an age window (in hours)
+    # Megafilter: pools on one venue created within an age window (in hours).
+    # Never served from the cache: "24 hours old" means a different hour every hour.
     def pools_by_age(self, venue, hour_min, hour_max, page=1):
-        return self.get("/onchain/pools/megafilter", {
+        return self.get("/onchain/pools/megafilter", fresh=True, params={
             "networks": NETWORK,
             "dexes": venue,
             "pool_created_hour_min": hour_min,

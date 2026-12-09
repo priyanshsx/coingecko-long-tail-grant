@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "GsCmr5fkAR3icFsKSLc9X5x2kMdt9kSk5sb3jhxehjr5",
+  "name": "BCAT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "3cNWaUNeeUXDqAJU1uoG1NaGCEfYMC8UadTeM1TKD6ea",
+  "created_at": "2026-11-19T00:08:39Z",
+  "reserve_usd_at_discovery": "2814.8899",
+  "fdv_usd_at_discovery": "2915.9135155738"
+ },
+ {
+  "pool": "AugJgP5xrYazEA3hAUQDeCTjg8XLbnDzpKBpQHVSW744",
+  "name": "HOUSE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8hxWNi6uzow6YM6vKFvDHQRQBeKjV1iNoNPn5aQppump",
+  "created_at": "2026-11-19T00:01:16Z",
+  "reserve_usd_at_discovery": "0.0915",
+  "fdv_usd_at_discovery": "270.8654305"
+ }
+]

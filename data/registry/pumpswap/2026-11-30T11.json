@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "ChQemY2Uh9MVETwKU2PjtM3n3P547HoY3GcTnDfzeTvh",
+  "name": "If / SOL",
+  "venue": "pumpswap",
+  "base_token": "H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump",
+  "created_at": "2026-11-30T11:04:39Z",
+  "reserve_usd_at_discovery": "1409.4554",
+  "fdv_usd_at_discovery": "1369.6560487401"
+ },
+ {
+  "pool": "CN5PvqaLTaRK9axSNCHhU3mQ5TVaYGhPyJHLL2qJyQnP",
+  "name": "HAOTOAD / SOL",
+  "venue": "pumpswap",
+  "base_token": "3jtcmnFnMX8CA9cxmd8ZcDPpnZqevAyW4hDVx6N1pump",
+  "created_at": "2026-11-30T11:01:37Z",
+  "reserve_usd_at_discovery": "1430.977",
+  "fdv_usd_at_discovery": "1627.602268"
+ }
+]

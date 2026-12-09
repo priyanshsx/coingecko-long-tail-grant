@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "5TecgcpFLdBnJvBrpjvk32UAYABPRA1HgeFPEUjQQkYK",
+  "name": "BIG / TTWO",
+  "venue": "pumpswap",
+  "base_token": "34DXEU2ttEtBSb1TqGJm7izgvYTTkqKcCoiNWdPDpump",
+  "created_at": "2026-11-08T16:11:50Z",
+  "reserve_usd_at_discovery": "5159.0605",
+  "fdv_usd_at_discovery": "5164.8122454187"
+ },
+ {
+  "pool": "5S5w5X8294BQYtVmkRaZM34j1dCW13rnJZ9hN8HMp4Mq",
+  "name": "4CHAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "5bpoWwTbLzTSqRtfgBgMJPGN8j8RTa29VX63KB9dpump",
+  "created_at": "2026-11-08T16:03:01Z",
+  "reserve_usd_at_discovery": "1375.3905",
+  "fdv_usd_at_discovery": "1204.229825"
+ }
+]

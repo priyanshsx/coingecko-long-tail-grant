@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "8VjmvBA9SPov9YucZK1D4Q6e8MpB3pHmecPA6SvJPzRd",
+  "name": "RPS / SOL",
+  "venue": "pumpswap",
+  "base_token": "GiB3hy9ahjeEQ7DrMFGBwqzvKPzYR1Q92Mhnr6wdpump",
+  "created_at": "2026-11-14T23:27:20Z",
+  "reserve_usd_at_discovery": "3592.993",
+  "fdv_usd_at_discovery": "4391.962706"
+ },
+ {
+  "pool": "2bDvsdswD3juMJUYvNwG5No4bejJwHnSPCFiqXDKQSby",
+  "name": "DOGGITTY / SOL",
+  "venue": "pumpswap",
+  "base_token": "tokG3Pz4abDMxzMevFfvH2h4LcYrzZ7zxDrMF47pump",
+  "created_at": "2026-11-14T23:20:53Z",
+  "reserve_usd_at_discovery": "2324.2905",
+  "fdv_usd_at_discovery": "3007.670047"
+ },
+ {
+  "pool": "AXiGzvK8dgeQzJNUcTooc7GKvHNfTPZ8oKD9kw5dDsgo",
+  "name": "JOB / SOL",
+  "venue": "pumpswap",
+  "base_token": "7rBatsxwXiMLcz2PJjh8G45wZfHNHd4dvtBUMwsepump",
+  "created_at": "2026-11-14T23:19:19Z",
+  "reserve_usd_at_discovery": "1227.2862",
+  "fdv_usd_at_discovery": "1165.7471035028"
+ },
+ {
+  "pool": "BPDnqiCtTAYfiYiTB6Pgrwx6XVHPNsTdSgDhDoNds6X7",
+  "name": "Bear / SOL",
+  "venue": "pumpswap",
+  "base_token": "AvRSpY1rPA9iVFxYHc5D5JQW6oU5tjGQZdsW2e5upump",
+  "created_at": "2026-11-14T23:19:07Z",
+  "reserve_usd_at_discovery": "1986.9689",
+  "fdv_usd_at_discovery": "1756.1175070012"
+ },
+ {
+  "pool": "7oq49CVYnt3zZULyQhkWPnhr46wnMuAvoeJTEJzLKy9f",
+  "name": "Stoned Fox / SOL",
+  "venue": "pumpswap",
+  "base_token": "HC9PTG3nf6sVUz14sGxPdgC3sBVYgviUpn4RRwJNpump",
+  "created_at": "2026-11-14T23:02:17Z",
+  "reserve_usd_at_discovery": "4242.0821",
+  "fdv_usd_at_discovery": "7109.614934"
+ }
+]

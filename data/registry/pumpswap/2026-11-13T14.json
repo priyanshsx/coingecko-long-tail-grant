@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "FXZ35LNKX1BeaNbgjHaUbSGXHNpzwkVwyoxS1j4C29R2",
+  "name": "ONE / WBTC",
+  "venue": "pumpswap",
+  "base_token": "FPXcxfcqHC5YsjcYSGgzC2aVixQLDMB1FYY59nmTpump",
+  "created_at": "2026-11-13T14:26:34Z",
+  "reserve_usd_at_discovery": "1422.15",
+  "fdv_usd_at_discovery": "1395.1979037549"
+ },
+ {
+  "pool": "3nPSVTfVxNBeCQHbPJZtjEsK7WNG3a7FCVP3Jcv43doP",
+  "name": "Speed / SOL",
+  "venue": "pumpswap",
+  "base_token": "4cPQ6skqbj4qLGddcaJDxZSHoyB94sA3kfNKCptepump",
+  "created_at": "2026-11-13T14:05:53Z",
+  "reserve_usd_at_discovery": "2698.246",
+  "fdv_usd_at_discovery": "2325.0671965858"
+ },
+ {
+  "pool": "54EpcUQz7k7RzV9kggG3srbWpxN3HPdkGojg74eESGZY",
+  "name": "Speed / SOL",
+  "venue": "pumpswap",
+  "base_token": "2dkjqFNNTJHc67F3u9ZLKieg3qGmQK3Z6RTeg3cPhHDW",
+  "created_at": "2026-11-13T14:02:46Z",
+  "reserve_usd_at_discovery": "1495.9659",
+  "fdv_usd_at_discovery": "1491.1840341062"
+ },
+ {
+  "pool": "41krEf2Z9tRXxANCdQjLJnRd1VUkA5PKg4YdLgWmPVyR",
+  "name": "Ozzy / SOL",
+  "venue": "pumpswap",
+  "base_token": "fkxcv9YxyqNXE8w2qmLHgy8BAH8fPisMD9xGGgupump",
+  "created_at": "2026-11-13T14:02:03Z",
+  "reserve_usd_at_discovery": "1915.0092",
+  "fdv_usd_at_discovery": "1544.3766874038"
+ }
+]

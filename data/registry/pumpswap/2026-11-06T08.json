@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "7JsAV59CnHWZiaRaHzUbHe9s3q4S6xXLKz5XQWxWFaqg",
+  "name": "SOLV / SOL",
+  "venue": "pumpswap",
+  "base_token": "5wQn3vMRohsB5ep6jRnu6MoHFGEsmy9oXP8WRJz4pump",
+  "created_at": "2026-11-06T08:22:33Z",
+  "reserve_usd_at_discovery": "2563.4089",
+  "fdv_usd_at_discovery": "1938.6883510626"
+ },
+ {
+  "pool": "CKjknqfH3NCCSb51GqgG9ZVHQULeNF5w2vcanyb7LARE",
+  "name": "NATF / SOL",
+  "venue": "pumpswap",
+  "base_token": "8nytata1aMp19E6FtCf4Sy2iCV9hY6M5Y49JHPJQpump",
+  "created_at": "2026-11-06T08:18:19Z",
+  "reserve_usd_at_discovery": "1179.7385",
+  "fdv_usd_at_discovery": "1123.4597741665"
+ }
+]

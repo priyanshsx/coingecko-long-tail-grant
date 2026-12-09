@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "EsDbHcC9Z69fjSvVYVarHvXgqyJzzpv3vyrV6yUPuqTE",
+  "name": "HIGH / SOL",
+  "venue": "pumpswap",
+  "base_token": "CBxqBR61cFfnCJz9cF45XkJyxejdphwk8YKRby1gKET",
+  "created_at": "2026-12-05T09:05:59Z",
+  "reserve_usd_at_discovery": "0.00000007732657414",
+  "fdv_usd_at_discovery": "58129.91963"
+ },
+ {
+  "pool": "73kVizFsCRMGD6BrAM8uFa4Kpn1JGqhiqJyZAJjoxF2K",
+  "name": "Medbot / SOL",
+  "venue": "pumpswap",
+  "base_token": "CigqeZRx9QdyPRRAzanf25962xNUScPqHPeXgGAabonk",
+  "created_at": "2026-12-05T09:04:27Z",
+  "reserve_usd_at_discovery": "0.001371108481",
+  "fdv_usd_at_discovery": "11651.94517"
+ },
+ {
+  "pool": "8z8rCvZSRDHiJNFZ7jTKhtaKPwJf85suat9cNDaAuosd",
+  "name": "Datacat / SOL",
+  "venue": "pumpswap",
+  "base_token": "BDUxiN4PCQcNZQXfD9BCvDC1NHchbfgdEhKkak755Bhq",
+  "created_at": "2026-12-05T09:03:25Z",
+  "reserve_usd_at_discovery": "45154.3386",
+  "fdv_usd_at_discovery": "91881.38318"
+ },
+ {
+  "pool": "5YhBjKacnmbzsHEMtL3doNp4i9Y4w6Evw6hSZ6UtSjDD",
+  "name": "NO / SOL",
+  "venue": "pumpswap",
+  "base_token": "J1aGtq1zJPT7hgq3dXsLSfwaGB4qDMw8LttXx7aqrU4r",
+  "created_at": "2026-12-05T09:02:49Z",
+  "reserve_usd_at_discovery": "0.0000004450143354",
+  "fdv_usd_at_discovery": "78142.2442"
+ },
+ {
+  "pool": "CedwRc1efzZTf7avhnFiKQM4A54xBNiVvUqn43Msy7v7",
+  "name": "HALH / SOL",
+  "venue": "pumpswap",
+  "base_token": "5yLhyNryVoFk29bxNE9FWVi8gTCUS4tQWEyk4pPxpump",
+  "created_at": "2026-12-05T09:00:39Z",
+  "reserve_usd_at_discovery": "7.7322",
+  "fdv_usd_at_discovery": "3.8174583129"
+ }
+]

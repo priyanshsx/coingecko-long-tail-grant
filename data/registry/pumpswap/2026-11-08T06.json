@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "DQQCRMAzcrnVGc2U2LzzAGwEmq5dJmis5W1mCZsHWeRb",
+  "name": "MARSCOIN / SOL",
+  "venue": "pumpswap",
+  "base_token": "Eq41VSX9YWVYbhDELqCbChEt4W2yAhJHL97fz9SVpump",
+  "created_at": "2026-11-08T06:24:50Z",
+  "reserve_usd_at_discovery": "1776.0233",
+  "fdv_usd_at_discovery": "1834.416453"
+ }
+]

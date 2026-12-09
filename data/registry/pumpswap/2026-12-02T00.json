@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "3P9TP3WuosU7YC3K48GoxXpgnVqipQQJyNrZLBZufJkd",
+  "name": "GROKIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump",
+  "created_at": "2026-12-02T00:10:29Z",
+  "reserve_usd_at_discovery": "2253.3907",
+  "fdv_usd_at_discovery": "2100.7327099738"
+ },
+ {
+  "pool": "5YTBAvZm1y6LEnnMZLazGRivvWPgs2R1Mo6ipjAaTftq",
+  "name": "BUFFETT / SOL",
+  "venue": "pumpswap",
+  "base_token": "FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+  "created_at": "2026-12-02T00:03:46Z",
+  "reserve_usd_at_discovery": "1274.8408",
+  "fdv_usd_at_discovery": "1181.9357123206"
+ },
+ {
+  "pool": "Cd4FskcsdLaKoYr8pnkDnL7RkQFyX87f22xJ7eAfxe9P",
+  "name": "GLUMLOT / SOL",
+  "venue": "pumpswap",
+  "base_token": "9Mq4jPPodyoWkedVXc37CNSx2sk64pte3E1bhrXepump",
+  "created_at": "2026-12-02T00:02:05Z",
+  "reserve_usd_at_discovery": "5523.3983",
+  "fdv_usd_at_discovery": "9581.1254982101"
+ },
+ {
+  "pool": "ASp6CzeGiDMaPuDSpP6AQ8Zx7GT5NNApFWQhZ8UqLeP5",
+  "name": "BUFFET / SOL",
+  "venue": "pumpswap",
+  "base_token": "J5bVYumPLjXajF8GZmkfJuTiWvbVBD6JK6ht4n1Gpump",
+  "created_at": "2026-12-02T00:00:43Z",
+  "reserve_usd_at_discovery": "1729.21",
+  "fdv_usd_at_discovery": "1827.6526854821"
+ }
+]

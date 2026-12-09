@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "AfTAGhUpbXSB6BiV6Ax9jrmEJjY2qZnD84meMLLmPg8o",
+  "name": "Saxon / SOL",
+  "venue": "pumpswap",
+  "base_token": "4oTTAyEQDzmJbFumLPAYxPoNaqwceZyYgvS8ruBDpump",
+  "created_at": "2026-11-10T03:21:56Z",
+  "reserve_usd_at_discovery": "1198.908",
+  "fdv_usd_at_discovery": "1437.8886128353"
+ },
+ {
+  "pool": "HBRLxu2ScecccDmVEA9CHYeeSbKtxWKY5sjk1WUzMZyT",
+  "name": "D3X / SOL",
+  "venue": "pumpswap",
+  "base_token": "B3nU3QZNY1fPL4qUWdEGfzxG25eeqNWxCWaBe528pump",
+  "created_at": "2026-11-10T03:17:21Z",
+  "reserve_usd_at_discovery": "4994.6867",
+  "fdv_usd_at_discovery": "8290.5184859412"
+ },
+ {
+  "pool": "9isDgHoMLZFBR49QNrw2EKZjTYqQAJn3PGP1QbYokHks",
+  "name": "Clash / SOL",
+  "venue": "pumpswap",
+  "base_token": "67CaK7YoCr6fVhWWmZ4F6hF1KBwked3ZgPWiGXpRpump",
+  "created_at": "2026-11-10T03:03:49Z",
+  "reserve_usd_at_discovery": "1557.0132",
+  "fdv_usd_at_discovery": "1453.887635"
+ }
+]

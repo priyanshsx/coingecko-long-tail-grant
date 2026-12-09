@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "DiRHpxxBhYM5GLvGMakzqXM91jPZ6szFUgdK3rpkQMXm",
+  "name": "CIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "FBeSusFEnDQ7f6UT2kyLGhTJY88iaKhV62JpHSb2pump",
+  "created_at": "2026-11-09T21:08:13Z",
+  "reserve_usd_at_discovery": "1326.7385",
+  "fdv_usd_at_discovery": "1681.474055"
+ },
+ {
+  "pool": "75kpwFUgtvz9p9g8BajDs22BdHgzEgUGg4MLHRppjouD",
+  "name": "TOMMY / SOL",
+  "venue": "pumpswap",
+  "base_token": "7tLZtt1TmFzhAzMGiwCsS8uYAUrPQ5SAWQH1cCB7pump",
+  "created_at": "2026-11-09T21:05:41Z",
+  "reserve_usd_at_discovery": "2313.4018",
+  "fdv_usd_at_discovery": "2471.58945292"
+ }
+]

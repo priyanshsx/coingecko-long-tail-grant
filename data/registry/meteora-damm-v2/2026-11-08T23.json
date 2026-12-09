@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "7mXa4AqegV116hWxXLfdJWZnVQYWdDbqt7eW8MaQCVf9",
+  "name": "BUTT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2pouN3by7twkiZGy5aEKYUpf78ALDpKRTNu2WsQkpkqt",
+  "created_at": "2026-11-08T23:32:00Z",
+  "reserve_usd_at_discovery": "17.9291",
+  "fdv_usd_at_discovery": "84194.6959989201"
+ },
+ {
+  "pool": "3nx5QYgvoho4FsJRX91rbxS2zhWzYHyrTq8X98fcwGPv",
+  "name": "TRADIE / IMAGINE",
+  "venue": "meteora-damm-v2",
+  "base_token": "A5ffnvMhrXCoN6y5iDdj3LdScSGfwofvDym7v3hNYb97",
+  "created_at": "2026-11-08T23:08:56Z",
+  "reserve_usd_at_discovery": "108.478",
+  "fdv_usd_at_discovery": "139539.552497723"
+ }
+]

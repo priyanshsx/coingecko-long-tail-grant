@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "BfZFQKLE9iydJPX7sLds9KvFvthdATVm2GVrzTWffDZ7",
+  "name": "SOB / SOL",
+  "venue": "pumpswap",
+  "base_token": "9TMQammtzF71oJhBiTZjTY9sFwxSZGJr3q4BaWvBpump",
+  "created_at": "2026-11-08T17:27:08Z",
+  "reserve_usd_at_discovery": "1192.3385",
+  "fdv_usd_at_discovery": "1111.8042599125"
+ },
+ {
+  "pool": "7wkJFNLP1iEbbumAyYWYQiUP2d2Sev4n3LZ4i3LGevF6",
+  "name": "SLINGOOR / ANSEM",
+  "venue": "pumpswap",
+  "base_token": "DNYRJmZuD7cx3rXjaoosQyDx5QBV8ZS3eBWWnUFbpump",
+  "created_at": "2026-11-08T17:19:25Z",
+  "reserve_usd_at_discovery": "6985.6254",
+  "fdv_usd_at_discovery": "12907.6861980568"
+ },
+ {
+  "pool": "C16FRCrtXHriLvJePFJ7NW4PRENzYxhKXHFTPez7Unoe",
+  "name": "BTC / WBTC",
+  "venue": "pumpswap",
+  "base_token": "MUq64uw4qd6uJ9qMVsQhiiG7DckLWLXWZMDB5u3pump",
+  "created_at": "2026-11-08T17:16:45Z",
+  "reserve_usd_at_discovery": "3691.1406",
+  "fdv_usd_at_discovery": "4569.5022088978"
+ }
+]

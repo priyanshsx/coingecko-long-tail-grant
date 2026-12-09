@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "EHKk3dDiG2H5cEbXTFnPm9apCQv6aLVfNnCy9ZqBp1bg",
+  "name": "ANTI-RUG / SOL",
+  "venue": "pumpswap",
+  "base_token": "9GYyGHLtZueQ6WYkFHMJX4P9DTpsRDcdSwmSj4pVpump",
+  "created_at": "2026-11-11T19:22:04Z",
+  "reserve_usd_at_discovery": "24.1585",
+  "fdv_usd_at_discovery": "199.05793526"
+ },
+ {
+  "pool": "GeQmNaXBb86uLLQr3EAEwoukxVqSh4qTm3uXvb3G7Mne",
+  "name": "updog / mihao",
+  "venue": "pumpswap",
+  "base_token": "77HqxiDCgYfXUsDXDD6YVefPhTTz1Z2n8jX4gTxipump",
+  "created_at": "2026-11-11T19:14:39Z",
+  "reserve_usd_at_discovery": "2476.1331",
+  "fdv_usd_at_discovery": "4446.940982768"
+ },
+ {
+  "pool": "HAwNdQibdBc5ieimrHgeZE5eQrkGgk1EY9HevP9RK71o",
+  "name": "GROKIRA / SOL",
+  "venue": "pumpswap",
+  "base_token": "2rRPzRejo3z8mEopq6Pm5VbTZCQCCNKiRZeKtcfLpump",
+  "created_at": "2026-11-11T19:10:46Z",
+  "reserve_usd_at_discovery": "3717.3276",
+  "fdv_usd_at_discovery": "4743.7442452223"
+ }
+]

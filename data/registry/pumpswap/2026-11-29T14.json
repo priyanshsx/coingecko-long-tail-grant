@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "BpMDQbDr8mzejrvTkpC61RZ7hMcq5LdTaQm2TuHxEDfS",
+  "name": "KYC / PUMP",
+  "venue": "pumpswap",
+  "base_token": "ERgzRUEB8towcMrx7vM9wR8hWAGTJcyit6pbRDUfr5uy",
+  "created_at": "2026-11-29T14:11:07Z",
+  "reserve_usd_at_discovery": "2193.7432",
+  "fdv_usd_at_discovery": "2000.2734353463"
+ },
+ {
+  "pool": "A9URVsW2JDCviKzV632ed2YJhdRgnQnBbQbcfmsPdBRR",
+  "name": "IBRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "CJgHWSL3Vy4Jagibu1vjjRhE3VQUT6CdbYKmEwYkSbcC",
+  "created_at": "2026-11-29T14:05:17Z",
+  "reserve_usd_at_discovery": "1220.2393",
+  "fdv_usd_at_discovery": "1188.3337946429"
+ }
+]

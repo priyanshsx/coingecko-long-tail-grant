@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "FcHmxUMU8SRo8o7KTh9TqqZjcWdaZhaRtQ23xkt2Pavq",
+  "name": "ANTMAS / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "AntLTZ5or5TZY5xKxrNuVA89qyLqsvY3y5nRGLVYxMaS",
+  "created_at": "2026-11-22T12:42:41Z",
+  "reserve_usd_at_discovery": "0.0803",
+  "fdv_usd_at_discovery": "3218.407192"
+ },
+ {
+  "pool": "AB7dzvsJb7Xh4iuXt4f83yGgJ9Jfmx29fFSUcfggLFgR",
+  "name": "PushCoin / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FHF5RQv7oc6w54a3v1ayxJ6kP992sMBhGJTjtfhTufU7",
+  "created_at": "2026-11-22T12:40:20Z",
+  "reserve_usd_at_discovery": "2.3631",
+  "fdv_usd_at_discovery": "3.2670996337"
+ },
+ {
+  "pool": "4KHn56B7a27FwEDXxJrqGCnvDvkNGhhKWWa3EfngQsMD",
+  "name": "Singularity / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2VbZHUvAMWkewz7dSZ2ErE8wucgfQ3gwT9SFPwJTLTTy",
+  "created_at": "2026-11-22T12:37:17Z",
+  "reserve_usd_at_discovery": "6.1466",
+  "fdv_usd_at_discovery": "7.0714133707"
+ },
+ {
+  "pool": "BuDf4zv93t3LGoABX35dYgKjhLXD6orGpWgZcqz82aDr",
+  "name": "BUTTHOLE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5GXLxjDZfDhNDW42RCMzcTHesSVFBM4dpTCku1XpXLXa",
+  "created_at": "2026-11-22T12:26:52Z",
+  "reserve_usd_at_discovery": "0.0121",
+  "fdv_usd_at_discovery": "7213.8123036015"
+ }
+]

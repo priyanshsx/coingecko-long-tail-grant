@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "Ep7sBJujD2EsLwtE5WqiZAav4X3YoFxDXh89GoTUCWtw",
+  "name": "\ud83c\udf2d / COST",
+  "venue": "pumpswap",
+  "base_token": "Euj4Mx9GemNfFb36fAXYMKBaA2S9qgnt5qptmo8CKbX6",
+  "created_at": "2026-11-16T12:16:55Z",
+  "reserve_usd_at_discovery": "10204.3196",
+  "fdv_usd_at_discovery": "14196.6842268431"
+ },
+ {
+  "pool": "9ZfetbdabUQAeUHAYJMa7jWJGAtbtWLKma8XEmVhAjaY",
+  "name": "BABOON / SOL",
+  "venue": "pumpswap",
+  "base_token": "B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump",
+  "created_at": "2026-11-16T12:13:11Z",
+  "reserve_usd_at_discovery": "25594.4673",
+  "fdv_usd_at_discovery": "129244.436299163"
+ },
+ {
+  "pool": "F2arhdbhLx8orppGCWwCwefZvSJyJt7PNDRTuDbRyqtL",
+  "name": "Rockstar / SOL",
+  "venue": "pumpswap",
+  "base_token": "9fNQ9U9eZifLRGpNRZ3hDMYG35HqwgTWAbJPPzDwpump",
+  "created_at": "2026-11-16T12:12:42Z",
+  "reserve_usd_at_discovery": "1175.6213",
+  "fdv_usd_at_discovery": "1099.529891"
+ },
+ {
+  "pool": "3MKoz5FekedQqF6fgvPJCVNd9RQ9HUSFGMBoStTbVUH6",
+  "name": "ZELLANA / SOL",
+  "venue": "pumpswap",
+  "base_token": "4221BwRAHoDiWDiimzL5rCqgYRfKvKdWyWohcLgV3CH1",
+  "created_at": "2026-11-16T12:05:33Z",
+  "reserve_usd_at_discovery": "1389.36",
+  "fdv_usd_at_discovery": "1408.50967"
+ }
+]

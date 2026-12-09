@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "Dv4cBbdCp61me6PsgLxzvEQhFHYTKmQdAoyvyw2tbxPn",
+  "name": "TOLY / SOL",
+  "venue": "pumpswap",
+  "base_token": "CttHJahfpRU3V1cAMKDCPcN3L8sNikgLWREWYg6Cpump",
+  "created_at": "2026-11-04T13:34:19Z",
+  "reserve_usd_at_discovery": "1606.3035",
+  "fdv_usd_at_discovery": "1311.8909505822"
+ },
+ {
+  "pool": "F5ePhobA6bafjPxboAH7xZ18iU4fZzBXTNs44niuxECF",
+  "name": "Dumocrats / SOL",
+  "venue": "pumpswap",
+  "base_token": "4eEDTyors4YReX5fBoRFBYNkKs6w66oyQ5CvPcckpump",
+  "created_at": "2026-11-04T13:27:35Z",
+  "reserve_usd_at_discovery": "1556.9816",
+  "fdv_usd_at_discovery": "1807.5992376948"
+ },
+ {
+  "pool": "RoqUpdwiHiX5dmQKxzuqRZ6sNYVa6hJ8rKRHwuW2jb3",
+  "name": "MONKAI / SOL",
+  "venue": "pumpswap",
+  "base_token": "3jXeQDkmM1N7gAS3iubWwmZTaAS4hdMDJ5e5B2uswWaK",
+  "created_at": "2026-11-04T13:20:06Z",
+  "reserve_usd_at_discovery": "14518.2957",
+  "fdv_usd_at_discovery": "52449.9847910599"
+ },
+ {
+  "pool": "2DaVByfGqKFWKTKpmv28YAniJ5MeNu3zDUdrNkB3yMyo",
+  "name": "TRIPLET / SOL",
+  "venue": "pumpswap",
+  "base_token": "HonEQ5chprkY5n7jSZFBb4sdghDtVChu9fVA3YEBpump",
+  "created_at": "2026-11-04T13:18:24Z",
+  "reserve_usd_at_discovery": "1302.8987",
+  "fdv_usd_at_discovery": "1291.9199088769"
+ },
+ {
+  "pool": "3qz27W5Pp7h8FDNwNvr89jhQsQxPRASZdnUKKGJKFH9r",
+  "name": "$LIBCOIN / SOL",
+  "venue": "pumpswap",
+  "base_token": "2UxjHoidyefQxJrCS8qT23JsbqKFcpPCa8ywBYZupump",
+  "created_at": "2026-11-04T13:13:08Z",
+  "reserve_usd_at_discovery": "4142.3795",
+  "fdv_usd_at_discovery": "5986.2605440611"
+ },
+ {
+  "pool": "9jGCZvBfFL58y1JUKcZpLt9Z79JfrDwUtSDytTgbbDU",
+  "name": "NEMO / SOL",
+  "venue": "pumpswap",
+  "base_token": "5ja9qQuE5V9g5TVAFZVdtVQQqoThkAWxEKUaPcC5jN3F",
+  "created_at": "2026-11-04T13:09:04Z",
+  "reserve_usd_at_discovery": "2685.0074",
+  "fdv_usd_at_discovery": "4045.940272"
+ }
+]

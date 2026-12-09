@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "CjsQXXydD1vrZrLn5M1cVJd4qP4wve5YxAgU51zsBMS7",
+  "name": "GTA6 / TTWO",
+  "venue": "pumpswap",
+  "base_token": "2jLVB2yXUx5heiEUBWumcTFAveUhrag4HBBNYqNEpump",
+  "created_at": "2026-11-18T09:22:49Z",
+  "reserve_usd_at_discovery": "3797.0739",
+  "fdv_usd_at_discovery": "3215.0964947358"
+ },
+ {
+  "pool": "GqGWCBf8SCUxFY2Vr1BGNBh8XZJPhxuy8nTrJoKnAMRP",
+  "name": "U.s.gta / SOL",
+  "venue": "pumpswap",
+  "base_token": "8iWWRVByNYLqmuhap8KgT1rCABj33WJWAh9arGtApump",
+  "created_at": "2026-11-18T09:15:38Z",
+  "reserve_usd_at_discovery": "1.9567",
+  "fdv_usd_at_discovery": "3.060612712"
+ },
+ {
+  "pool": "FsGMwu88xii68VZ7xwVwi4R1bzFpi46WJbzcfsXgte8g",
+  "name": "Rockstar / SOL",
+  "venue": "pumpswap",
+  "base_token": "GCQp8d9S7JrQPJUEDuhqXCYSGnq7RfcBH47KRg7Dpump",
+  "created_at": "2026-11-18T09:04:19Z",
+  "reserve_usd_at_discovery": "1233.0314",
+  "fdv_usd_at_discovery": "1194.0259331663"
+ }
+]

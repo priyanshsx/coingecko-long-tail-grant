@@ -1,0 +1,182 @@
+[
+ {
+  "pool": "HHmj4UzxPD3WSYVDzzHnCR435Wt7kvFAugma2j8377v5",
+  "name": "EROSION / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DUZieu4HbTJuRdPy4KmeL4bUkbfffqw8zJwF8Y8rYyeM",
+  "created_at": "2026-12-01T22:44:37Z",
+  "reserve_usd_at_discovery": "0.0319",
+  "fdv_usd_at_discovery": "50807.73126"
+ },
+ {
+  "pool": "GoxWs4wPmAf8Mg8BDzbXz7upZhJ2wKV9tt5fjYiYjzQh",
+  "name": "SHEEP / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7c5bUVs3z9YJJLS3oDqfNFTAYLKJtnSh4B4Vwse1Gp3e",
+  "created_at": "2026-12-01T22:44:34Z",
+  "reserve_usd_at_discovery": "2.415",
+  "fdv_usd_at_discovery": "1.346662104"
+ },
+ {
+  "pool": "3b7bEzXmWTfDZvariPHzbso4Y53mZwX3NBrRJiXiKLzr",
+  "name": "2027 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "C5wHap9bgw8UUg1sZ99k5m1vdrnyh8K2rSBoPXPKYocW",
+  "created_at": "2026-12-01T22:44:05Z",
+  "reserve_usd_at_discovery": "0.0192",
+  "fdv_usd_at_discovery": "205.1244442197"
+ },
+ {
+  "pool": "CG7DoidfMR1yUX8kR2EVGbKXFDL5RhgbQAfsycCBYLMz",
+  "name": "FOMOGUY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5K4sRxHNVkghCUHBhzSS9r8hw1R5PUwGvH9T35HKG5tc",
+  "created_at": "2026-12-01T22:42:26Z",
+  "reserve_usd_at_discovery": "0.000000499564499401087",
+  "fdv_usd_at_discovery": "28428.8105"
+ },
+ {
+  "pool": "AzLY9w2i2A35WHHBUZEat5cLpyijPFrCofyvhovsephF",
+  "name": "NAIWA / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "AR4KxAvgbk2TdG3H9hdiSyyPYv5uddGTKD751gnqJdor",
+  "created_at": "2026-12-01T22:41:39Z",
+  "reserve_usd_at_discovery": "0.0319",
+  "fdv_usd_at_discovery": "60065.55305"
+ },
+ {
+  "pool": "EV5yA8mrMbVpza1GGnRuHrcgM8wmKuSCaQnSURwaMZGr",
+  "name": "FOMOGUY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6W5naxNcHzGJxy67Excp8gEc6CtywVLMNtNWwBUfz1kJ",
+  "created_at": "2026-12-01T22:41:09Z",
+  "reserve_usd_at_discovery": "0.5622",
+  "fdv_usd_at_discovery": "0.3502149743"
+ },
+ {
+  "pool": "gR7gHv8o7YiAxqGoRVvq62FpTa8tiCTMu3P3WyS8WHh",
+  "name": "2027 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Gnpe5Cx8W39sgx62jCadk6tpqTdbXgnUiVn3tNYMGAEf",
+  "created_at": "2026-12-01T22:41:00Z",
+  "reserve_usd_at_discovery": "0.0767",
+  "fdv_usd_at_discovery": "1208.5695884526"
+ },
+ {
+  "pool": "78RcctM6pdHLQcHyQa7K4jJYGgsSfoLCNSpdwpGQgv1S",
+  "name": "2027 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4AJVuHjXsdNnQMTCHBAxgifRsoZZF8Emyv6TTLdnQjUC",
+  "created_at": "2026-12-01T22:40:47Z",
+  "reserve_usd_at_discovery": "0.0064",
+  "fdv_usd_at_discovery": "162.5561433014"
+ },
+ {
+  "pool": "2w4QaA3KMdHqz7ZvxM6xfzfQCJVg7SxDJj1cYdfx3CAs",
+  "name": "Mogmas / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "H4aXnEfTV9ypy6ftKvFmJbVeghpSuvCUkMfzbaJE1P9g",
+  "created_at": "2026-12-01T22:40:06Z",
+  "reserve_usd_at_discovery": "1.1123",
+  "fdv_usd_at_discovery": "0.5865477175"
+ },
+ {
+  "pool": "Fkzio2gjjuWwyJoeU2VwrC9d86UevJSfGUPJeUQ6dnpV",
+  "name": "2027 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6ipf25xSEH6ix4moa2MteN7zZroGeq2X8fAbBD5SB3uH",
+  "created_at": "2026-12-01T22:38:28Z",
+  "reserve_usd_at_discovery": "0.0064",
+  "fdv_usd_at_discovery": "11285.68302"
+ },
+ {
+  "pool": "HdC12AGNTNt84zRr79ELZvtXfAwCy4iWpdowg7ETKegJ",
+  "name": "2027 / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8M89rXsAEAMtGQvV1zxC3y6BpNJxqgk9sxWE6buQ44AG",
+  "created_at": "2026-12-01T22:38:15Z",
+  "reserve_usd_at_discovery": "0.302",
+  "fdv_usd_at_discovery": "1448828.26719405"
+ },
+ {
+  "pool": "3kZy7YraQD9et4Ac4ad9hr8USG1Fpebf7e43faw8rmQt",
+  "name": "CHANCE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EWZABceJ8KG4h7vKTp9SBrgiD7LKGvCPVgPF15Rk55Rj",
+  "created_at": "2026-12-01T22:36:10Z",
+  "reserve_usd_at_discovery": "0.0383",
+  "fdv_usd_at_discovery": "3811.63076"
+ },
+ {
+  "pool": "EvfmUeEVEHRACxkrMEnfQ3iRKgJVbiq5bjf4WYV82Sxq",
+  "name": "LUMI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "He5imWx3HU94AVpPqUDWSG2QVmZTgarkxXUy2YHYCVU3",
+  "created_at": "2026-12-01T22:35:53Z",
+  "reserve_usd_at_discovery": "1.1053",
+  "fdv_usd_at_discovery": "0.5822183061"
+ },
+ {
+  "pool": "4nsRPiuPboCTf7hWT2wHU5Zs3XuuSiSTCmN6mjkup1ZA",
+  "name": "AGI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2oFJvTzFd7igrPqxYHLanjsjP85WomafkqJWZS6Ac1dD",
+  "created_at": "2026-12-01T22:35:51Z",
+  "reserve_usd_at_discovery": "0.0447",
+  "fdv_usd_at_discovery": "2819.4269619195"
+ },
+ {
+  "pool": "6fJ96ruVWa1MQ51Jk7MsHUeJNkMdopLGwpETKkGfyzKp",
+  "name": "FOMOGUY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "C7XCVG3NTULqqiPU1P8Vz8xALdt7PaazvAZQy7FQsVAv",
+  "created_at": "2026-12-01T22:35:49Z",
+  "reserve_usd_at_discovery": "0.0319",
+  "fdv_usd_at_discovery": "589.4611357"
+ },
+ {
+  "pool": "DNQAc4Y9b4GmQrCAP4KroovaG84ahCs6fAyA7inumBuh",
+  "name": "GATO / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2qbwb2Xs72NrrBzjhBrTMTVs2AL1Gnf4JHfRJenMZ7qB",
+  "created_at": "2026-12-01T22:35:30Z",
+  "reserve_usd_at_discovery": "1.2458",
+  "fdv_usd_at_discovery": "0.8238511886"
+ },
+ {
+  "pool": "HPV15vjKVjsntaE4py7ruUUYdjesc5Wp34bU2gMdvFE2",
+  "name": "AGI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "26ZwTtgzVaaX7eruVg4VzKRq1qjqrZfipXGASZDfp666",
+  "created_at": "2026-12-01T22:35:29Z",
+  "reserve_usd_at_discovery": "0.7347",
+  "fdv_usd_at_discovery": "0.4486640029"
+ },
+ {
+  "pool": "67vskAk1YiXnxfPtvvnAWnaESV5vppxJ9mjtT453wAg6",
+  "name": "cleudia / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+  "created_at": "2026-12-01T22:35:21Z",
+  "reserve_usd_at_discovery": "0.000000716246347298101",
+  "fdv_usd_at_discovery": "5515.1828593765"
+ },
+ {
+  "pool": "3ixK7X2bvCvJhBGuVTTDhVzsP8yjxiE3gGHvbF5SHJvw",
+  "name": "FOMOGUY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "gyY35hRs41c6VgL5A8i9DP1QtWq2GVeHuudxL3TZqpk",
+  "created_at": "2026-12-01T22:34:56Z",
+  "reserve_usd_at_discovery": "0.00000035656440930086",
+  "fdv_usd_at_discovery": "2084.4386850576"
+ },
+ {
+  "pool": "7X4DmG6gxyTvmxk6KpkFt5761Bo9GEZP1uGREa64m1od",
+  "name": "FOMOGUY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "JAuRzHgShCvJYxbRn8NbV7Fmi2Rp4r5vJYGFTw2F1cRw",
+  "created_at": "2026-12-01T22:34:54Z",
+  "reserve_usd_at_discovery": "6.785",
+  "fdv_usd_at_discovery": "4.096571211"
+ }
+]

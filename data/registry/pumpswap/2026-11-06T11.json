@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "vF2j3ppiuZiX5PuzFDUHdj5WhRqU8aBFzgTxPBLQkpu",
+  "name": "ALLSTARS / SOL",
+  "venue": "pumpswap",
+  "base_token": "2Bn32nLNQjk6rW4yBooMWZucMQnHLFmbsicbidqUpump",
+  "created_at": "2026-11-06T11:20:43Z",
+  "reserve_usd_at_discovery": "1583.7008",
+  "fdv_usd_at_discovery": "1573.421704"
+ },
+ {
+  "pool": "1UkBuR4Jm7vbzFa6aNncN9gr2HkaCtFBL9YAe7543xZ",
+  "name": "ATM / SOL",
+  "venue": "pumpswap",
+  "base_token": "rAxD9RpFienq6zfq8yZSakZXjewZqTXD9jRd2UEpump",
+  "created_at": "2026-11-06T11:11:12Z",
+  "reserve_usd_at_discovery": "1545.7442",
+  "fdv_usd_at_discovery": "1265.108494"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "43Qs3Swqke6n16XYpgiin4Lio8DuuoXex3nGbgtMBmuC",
+  "name": "Wildfire / SOL",
+  "venue": "pumpswap",
+  "base_token": "9cmL8R2jZjKss6uYiQpQFphv6ygfirZQJEpEatKGpump",
+  "created_at": "2026-11-28T04:12:50Z",
+  "reserve_usd_at_discovery": "1283.6063",
+  "fdv_usd_at_discovery": "1219.1510554841"
+ },
+ {
+  "pool": "382jzMN7ijo5CsjmLZ8cvk3dWfQQhcTiyLp6ULaiVgh8",
+  "name": "RICE / SOL",
+  "venue": "pumpswap",
+  "base_token": "3rVr2RBzEXXKf1cVvZ6HBvFg2XmBK4iMgZv9q9q4pump",
+  "created_at": "2026-11-28T04:07:01Z",
+  "reserve_usd_at_discovery": "1905.5783",
+  "fdv_usd_at_discovery": "1658.4253539116"
+ }
+]

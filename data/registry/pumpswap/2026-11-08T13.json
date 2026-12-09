@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "ALUywhhvV5DaJncyru5HzzB7oMyhq9jE52n5yRAuBTEk",
+  "name": "JASON / SOL",
+  "venue": "pumpswap",
+  "base_token": "DDDfDJGreM6pYbKEiB8NqkZ3RhgG9Q1zKK58SvcHpump",
+  "created_at": "2026-11-08T13:24:06Z",
+  "reserve_usd_at_discovery": "1681.1132",
+  "fdv_usd_at_discovery": "1533.8886927781"
+ },
+ {
+  "pool": "5jEVhevhaq8bPSiPmLCULLYRJ5XcaCXhJuBswcFaPFmC",
+  "name": "MELT / SOL",
+  "venue": "pumpswap",
+  "base_token": "5PmU19opZfFbRTVHzhFdUDp5Z4RdaMxVh2uHxqbGpump",
+  "created_at": "2026-11-08T13:02:58Z",
+  "reserve_usd_at_discovery": "2728.728",
+  "fdv_usd_at_discovery": "2335.678368"
+ }
+]

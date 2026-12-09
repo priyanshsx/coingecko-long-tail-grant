@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "2GDrHXV4HKbYsq882SwXCRQYqCSWp3pTrNRdXjEAfMwm",
+  "name": "CATCOIN / PUMP",
+  "venue": "pumpswap",
+  "base_token": "9JngoeaZHbV4f5EyRR3oDLNPH7VUGw1PYQC4s6j2pump",
+  "created_at": "2026-11-20T01:16:13Z",
+  "reserve_usd_at_discovery": "2254.441",
+  "fdv_usd_at_discovery": "2062.695624"
+ },
+ {
+  "pool": "Hngu2MNsMaaX4vwZvWe1QLDMu37CKR6QP6tAhqeVshv2",
+  "name": "I / SOL",
+  "venue": "pumpswap",
+  "base_token": "3emn4AZwHpsH8K6rqjsMTeFHJTg4XqdPe9PBHpV3JANJ",
+  "created_at": "2026-11-20T01:10:58Z",
+  "reserve_usd_at_discovery": "1384.8282",
+  "fdv_usd_at_discovery": "1248.716112"
+ },
+ {
+  "pool": "Dt4ELfhqzwhwASV6ZQQwoeZtaYii14A4ftjEAVupRPX2",
+  "name": "RUGGED / SOL",
+  "venue": "pumpswap",
+  "base_token": "GT8WxWKEgxzZiKL89Uu288vb8jnescwpNSrvyHzcpump",
+  "created_at": "2026-11-20T01:03:41Z",
+  "reserve_usd_at_discovery": "3528.463",
+  "fdv_usd_at_discovery": "3136.0698706722"
+ }
+]

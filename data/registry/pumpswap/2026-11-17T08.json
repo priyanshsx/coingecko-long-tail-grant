@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "6fnuvCAt6ht4aCM88gqUiDqpmN46zhwDqNkFdHr7QYya",
+  "name": "57651 / SOL",
+  "venue": "pumpswap",
+  "base_token": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+  "created_at": "2026-11-17T08:14:34Z",
+  "reserve_usd_at_discovery": "1.4117",
+  "fdv_usd_at_discovery": "4630045.27431429"
+ },
+ {
+  "pool": "FSET2CtzAXDp6giWPB2SwSPipQDQVhAzK4J8Abt1WuRz",
+  "name": "JENSEN / SOL",
+  "venue": "pumpswap",
+  "base_token": "JD6ZmJbDQ85NHxTyvsx6dBBYE2mdoNaBa3fMVzL4pump",
+  "created_at": "2026-11-17T08:01:32Z",
+  "reserve_usd_at_discovery": "1207.1229",
+  "fdv_usd_at_discovery": "1184.3035569397"
+ }
+]

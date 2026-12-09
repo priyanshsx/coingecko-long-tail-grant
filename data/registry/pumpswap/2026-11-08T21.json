@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "Cdty9DDGghbwqjdDjGtyQTxazEzaex1evsnbQDGwia9x",
+  "name": "AI-Keith / SOL",
+  "venue": "pumpswap",
+  "base_token": "VZicAApNQWC1bZ8UdjM26WovFansgMc2afFYJArpump",
+  "created_at": "2026-11-08T21:23:27Z",
+  "reserve_usd_at_discovery": "1.1235",
+  "fdv_usd_at_discovery": "0.624767292"
+ },
+ {
+  "pool": "4GsM3ws27dTJKp7ijmkpXbydrAQAWjFXqiZwTcnhTRT7",
+  "name": "ABTC / WBTC",
+  "venue": "pumpswap",
+  "base_token": "BCMdoKLrTMt6JFT41TFiNQ91s52NvyrsGvUnnhjnpump",
+  "created_at": "2026-11-08T21:15:57Z",
+  "reserve_usd_at_discovery": "2514.1323",
+  "fdv_usd_at_discovery": "2474.6054769833"
+ },
+ {
+  "pool": "5TpnNJezpwPHSAoD4bUc3JwwinaPQp3iSFFMUY17haBM",
+  "name": "NVIDIH / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "5b8LGwj96DedD5HzzDskfsd2BqTQQ4pFdQganEW9pump",
+  "created_at": "2026-11-08T21:09:45Z",
+  "reserve_usd_at_discovery": "2572.6988",
+  "fdv_usd_at_discovery": "2111.8641788196"
+ },
+ {
+  "pool": "G13wAQBqSXtvYcdcFVpGuX4sHq6YaDYcJzFPiggTVpuP",
+  "name": "CHIMERA / SOL",
+  "venue": "pumpswap",
+  "base_token": "AqQCmcUSWt7SsNVbruq7X93VchQUSsRXE9oYaxR4pump",
+  "created_at": "2026-11-08T21:01:11Z",
+  "reserve_usd_at_discovery": "1610.2075",
+  "fdv_usd_at_discovery": "1613.420253"
+ }
+]

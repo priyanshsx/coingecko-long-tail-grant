@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "4auc6RcxwZGcGK5qSPwv6Dq5Rd3sGv1HumVZhhJZgWpK",
+  "name": "DJT / SOL",
+  "venue": "pumpswap",
+  "base_token": "EWoeXbbFws2CGx3EYzbcbYjmmVGqqBTm98PEAQFApump",
+  "created_at": "2026-11-19T20:21:19Z",
+  "reserve_usd_at_discovery": "1249.4023",
+  "fdv_usd_at_discovery": "1423.717445354"
+ },
+ {
+  "pool": "6qioi1Lo3rZugHpYZc9JGBPZBqrCY7zWALXaB3GCf6gA",
+  "name": "Bufo / ANT",
+  "venue": "pumpswap",
+  "base_token": "GF5iK3GJsPmNUPh4tAWKXtLZ23TtoDVMV2srFha7pump",
+  "created_at": "2026-11-19T20:13:32Z",
+  "reserve_usd_at_discovery": "4288.974",
+  "fdv_usd_at_discovery": "4105.7706886163"
+ },
+ {
+  "pool": "Bw1cbUwbXFFn5xVBX6E7qVSDeb7vmtY8fpJPNYvDoXkA",
+  "name": "LOOSY / TTWO",
+  "venue": "pumpswap",
+  "base_token": "47HUoJ3EiL1h8kej8hEcUjFrxUkohNMSSbQHidPCpump",
+  "created_at": "2026-11-19T20:04:54Z",
+  "reserve_usd_at_discovery": "4280.6698",
+  "fdv_usd_at_discovery": "3838.8539890329"
+ }
+]

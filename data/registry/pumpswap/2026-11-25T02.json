@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "EFC9MpJqwvs7UwYXQnaTHSkjNqhB5ihb2SQ1JXGUwAkP",
+  "name": "JAMES!! / SOL",
+  "venue": "pumpswap",
+  "base_token": "4muuFehB53DhFFvaqe5yCsWk2M1ynYzhD9DDCJf4pump",
+  "created_at": "2026-11-25T02:17:18Z",
+  "reserve_usd_at_discovery": "15.101",
+  "fdv_usd_at_discovery": "6.914378796"
+ },
+ {
+  "pool": "3W96okPw6va1MQEHJnr3qBzhXnWCaWjQU1AMo2YEx41V",
+  "name": "Caiolo / SOL",
+  "venue": "pumpswap",
+  "base_token": "2ksAWrKoyPkXaSo2HBSPrjALrytsm9SVEHq11VQZpump",
+  "created_at": "2026-11-25T02:14:59Z",
+  "reserve_usd_at_discovery": "1267.2519",
+  "fdv_usd_at_discovery": "1196.006054"
+ },
+ {
+  "pool": "6mUjsthr6jMXNovz1AL8ckPhYicAjrBNoJRXj3nUeHmM",
+  "name": "$LCS / SOL",
+  "venue": "pumpswap",
+  "base_token": "6JC4pzudjPC3ENdHJRiSWE1bHtrdoei6W28hMtC7pump",
+  "created_at": "2026-11-25T02:06:32Z",
+  "reserve_usd_at_discovery": "13.5829",
+  "fdv_usd_at_discovery": "5.399604108"
+ }
+]

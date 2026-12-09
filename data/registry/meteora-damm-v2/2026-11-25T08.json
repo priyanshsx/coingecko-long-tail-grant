@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "8YrJ8ybb3qAsADn1bAq2YTRD1gakdEACxuJf3q1eh8So",
+  "name": "BASKET / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "3Tg6YnNrfPdFfsY14MaNsDMWLseAyrUDS3myJtbaJN6f",
+  "created_at": "2026-11-25T08:47:51Z",
+  "reserve_usd_at_discovery": "0.0365",
+  "fdv_usd_at_discovery": "42238.0634319787"
+ }
+]

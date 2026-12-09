@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "DPwihECs7p9Cpya9JDLdH1rkturJfeEi8aMaRvhkGcjz",
+  "name": "Wilat / SOL",
+  "venue": "pumpswap",
+  "base_token": "2RZwXtCTsB6CwMX9BSQtw12URPrd8Tn2twvDnEgJpump",
+  "created_at": "2026-11-14T12:19:06Z",
+  "reserve_usd_at_discovery": "1218.5685",
+  "fdv_usd_at_discovery": "1470.065306"
+ },
+ {
+  "pool": "Dm6mKd48cWggqCS3oSzXHoWWBSs2VRSifjdgcw9dQAm4",
+  "name": "AORP / SOL",
+  "venue": "pumpswap",
+  "base_token": "7KJJfXqe75nHZ2LHk6u851dUxRy1R6VKkXqq3Gpwpump",
+  "created_at": "2026-11-14T12:08:15Z",
+  "reserve_usd_at_discovery": "5022.7646",
+  "fdv_usd_at_discovery": "8973.804051"
+ }
+]

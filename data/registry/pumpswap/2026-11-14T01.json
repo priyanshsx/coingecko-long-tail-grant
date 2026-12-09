@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "ELGqb6P3Gmv7T5EH5jh8oHejcK9MHvUMfhC1HCjedv7Z",
+  "name": "GODF / SOL",
+  "venue": "pumpswap",
+  "base_token": "3jAcdNPVUNe6cXyoQnBcw1BwQa3tDiVBcK6mHJN2pump",
+  "created_at": "2026-11-14T01:21:47Z",
+  "reserve_usd_at_discovery": "2581.1384",
+  "fdv_usd_at_discovery": "2989.1554046234"
+ },
+ {
+  "pool": "9Xvu6Bt8nVKcEeJKx15cU6f5t8szWxyL1X13y6gLHQe8",
+  "name": "WOHAIHAO / SOL",
+  "venue": "pumpswap",
+  "base_token": "4B1mCGeSjTadzH7okALwdFm8taxoHbZBFCTA1nZRpump",
+  "created_at": "2026-11-14T01:21:08Z",
+  "reserve_usd_at_discovery": "1872.172",
+  "fdv_usd_at_discovery": "1648.182448984"
+ },
+ {
+  "pool": "31o4hw3nLKD7U4S3N46GLS5HKEx3kEWyDW1Ys6gEtUS9",
+  "name": "Chunkee / SOL",
+  "venue": "pumpswap",
+  "base_token": "5ZDiuBxCLuAjjxSKiBdumQJ36P7Jd9mh5HFLY94Ppump",
+  "created_at": "2026-11-14T01:11:46Z",
+  "reserve_usd_at_discovery": "1506.6199",
+  "fdv_usd_at_discovery": "1391.1497141322"
+ },
+ {
+  "pool": "4bq8Gm8D5noB3PPFtt9RbtFrrfJStBxurkp1tmPxtVGr",
+  "name": "Theo / SOL",
+  "venue": "pumpswap",
+  "base_token": "Erzs5FwufhBSKeT61tspjD8KnMBQgzygQxkAZrKu2x6i",
+  "created_at": "2026-11-14T01:04:27Z",
+  "reserve_usd_at_discovery": "1278.3937",
+  "fdv_usd_at_discovery": "1293.071444"
+ }
+]

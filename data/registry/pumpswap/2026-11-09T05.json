@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "AckAwDhP4E9uMUmdy7jwi8sjft6juAXnPV44uVQKC8dw",
+  "name": "hoss / SOL",
+  "venue": "pumpswap",
+  "base_token": "CJE1ayid5jogwAP7Z42VR4H6buQsPkhkbDws7DCWpump",
+  "created_at": "2026-11-09T05:32:53Z",
+  "reserve_usd_at_discovery": "1618.172",
+  "fdv_usd_at_discovery": "1656.4816360595"
+ },
+ {
+  "pool": "6q8ev6CdRfEqvTKUWBRT2GPBxkURuSGXekBGD8Kj21SU",
+  "name": "HUNG / SOL",
+  "venue": "pumpswap",
+  "base_token": "CJ88vgZxFcaKwwTNktXK48wAi9fNHxrvKfwK1N9pump",
+  "created_at": "2026-11-09T05:30:49Z",
+  "reserve_usd_at_discovery": "1615.5049",
+  "fdv_usd_at_discovery": "1755.7747311023"
+ },
+ {
+  "pool": "D6LqqoeUcuMge4T8oytnphos46zoZLWfsQFXu58Vp7zK",
+  "name": "JACKET / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "7A7Mc9tJTLm1RSTxbYoFHTCNKPJbRwhayUjM1AiUjJvq",
+  "created_at": "2026-11-09T05:01:46Z",
+  "reserve_usd_at_discovery": "3909.8711",
+  "fdv_usd_at_discovery": "3590.612603"
+ },
+ {
+  "pool": "wrfk5MQzVDjNYdz3MfJSmjmaz1i1R3Xy2AXwUkwdyhq",
+  "name": "MOOHAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "9TTAMxkCwjz63xV5FS84gcoyv3r8UUdQPPMJDjA9pump",
+  "created_at": "2026-11-09T05:01:28Z",
+  "reserve_usd_at_discovery": "1364.0744",
+  "fdv_usd_at_discovery": "1426.295821"
+ }
+]

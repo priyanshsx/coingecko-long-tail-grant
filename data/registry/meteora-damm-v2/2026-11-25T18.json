@@ -1,0 +1,119 @@
+[
+ {
+  "pool": "42G3fgHmizJbbnTmxsiMawWExANYMcYh5W9Re7NENDei",
+  "name": "UP / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EoYERgnU462Hqdnx8uCBhfsWNik6vsLwUFvtq8KSs3Lh",
+  "created_at": "2026-11-25T18:48:19Z",
+  "reserve_usd_at_discovery": "0.002699276705",
+  "fdv_usd_at_discovery": "1396.5505962598"
+ },
+ {
+  "pool": "85z6bDQznrKNvCXGJACXW743JFoo96c3cGzT1D4qZAni",
+  "name": "DUSD / PENGU",
+  "venue": "meteora-damm-v2",
+  "base_token": "B8RHrVBxSjBGKqAbn1tXo6CWjvt5jFkkqjbCZtuDpump",
+  "created_at": "2026-11-25T18:45:15Z",
+  "reserve_usd_at_discovery": "39.8477",
+  "fdv_usd_at_discovery": "107636.30316979"
+ },
+ {
+  "pool": "4FJCrCMwnygDe1hZ81aN22movDB7cYpBp9hJgspnu1H8",
+  "name": "SI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2SZbawW9jyrTK5Awu6bLQTHuU1Gm1Wo32TsXL8JSEBdk",
+  "created_at": "2026-11-25T18:43:41Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "6076.0658290352"
+ },
+ {
+  "pool": "5nHaTDa8gjA6kQYuexQvjE3zEmU4fMRVdcLzE8LUxY5B",
+  "name": "SIC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BQ5cdJJUb2EHzoEoEvFGpnT1sz6j2Hp3dG1EJ5yaRTHu",
+  "created_at": "2026-11-25T18:42:22Z",
+  "reserve_usd_at_discovery": "32.6537",
+  "fdv_usd_at_discovery": "378.354688"
+ },
+ {
+  "pool": "9CpYkqAGfFhSaX5n8tfY2NNBK1YyBiMp4aPnn7ySndAY",
+  "name": "4CHAN / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6DED6KP3nWdoqhPq98qg3Q4fu467W54Fuvds2o75B3K1",
+  "created_at": "2026-11-25T18:37:04Z",
+  "reserve_usd_at_discovery": "6.2215",
+  "fdv_usd_at_discovery": "9.7242178113"
+ },
+ {
+  "pool": "9T6HjZaiuhpfRrXwzwAvg2NLLAbZVreR8NvUteUt9MFR",
+  "name": "UNI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HBE19JmNpkrgx3a4sguzWh7pAem9aFkFwQGD68creAon",
+  "created_at": "2026-11-25T18:35:37Z",
+  "reserve_usd_at_discovery": "0.0062",
+  "fdv_usd_at_discovery": "5766.2056062883"
+ },
+ {
+  "pool": "DcDSbzzxGXfpKS7RyVVwWSP996ALme8ax57wE9DgFWjr",
+  "name": "UNI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6xXL6fyDyb76ZZ8EjmsaZyvzxuTxaBARQUeXxsyhK8bt",
+  "created_at": "2026-11-25T18:34:50Z",
+  "reserve_usd_at_discovery": "0.0062",
+  "fdv_usd_at_discovery": "6995.8059649721"
+ },
+ {
+  "pool": "54rg16DScx7zi1n8uUAH8vdodwHoudkrdZGD9Hb3pVPU",
+  "name": "CI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "H9aczRipr1i9mnuzSoYBioEhUUCmXyPut4tDGJJqANJg",
+  "created_at": "2026-11-25T18:33:03Z",
+  "reserve_usd_at_discovery": "3.8054",
+  "fdv_usd_at_discovery": "6.8202047155"
+ },
+ {
+  "pool": "ABxTVWL8FQcjY8o73nJS7CcusNdGM58ANYwGxjyAj8e7",
+  "name": "BAT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7Jwbi36YxgKQzKefSS9AEXcyn8bZ9mnAZUCd5Yg4xEv8",
+  "created_at": "2026-11-25T18:31:32Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "1245.366313476"
+ },
+ {
+  "pool": "C6NHbBR2mSgikKMFDaZ2hQ91pYDHhiTb6h3PzJv91k4D",
+  "name": "N / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Gyx8L5DebE8Yj3pkLbjqw2rZgbDiXPLpbohWoNdjecYT",
+  "created_at": "2026-11-25T18:24:25Z",
+  "reserve_usd_at_discovery": "0.6644",
+  "fdv_usd_at_discovery": "23711209.8595073"
+ },
+ {
+  "pool": "BQBmyQQXn9gq6RLEBcgyjpiYakAc6JTKG4BkKhRY9pqj",
+  "name": "DUSD / Bonk",
+  "venue": "meteora-damm-v2",
+  "base_token": "B8RHrVBxSjBGKqAbn1tXo6CWjvt5jFkkqjbCZtuDpump",
+  "created_at": "2026-11-25T18:20:11Z",
+  "reserve_usd_at_discovery": "70.4925",
+  "fdv_usd_at_discovery": "109118.728429848"
+ },
+ {
+  "pool": "6xvvKvbbtpmUANdRQ5fEhCuvCurLdTrrkxqKsRCgURJ2",
+  "name": "I / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HSc1JJ6jZPCUvDpeKvSa3KzkACdqKZYTa8ckCoi79cVJ",
+  "created_at": "2026-11-25T18:12:47Z",
+  "reserve_usd_at_discovery": "0.0062",
+  "fdv_usd_at_discovery": "59.7437785615"
+ },
+ {
+  "pool": "HbbHN5upzPBqMt7UaC6RYAMJCu36JdrU8ZGTdrU1UGMa",
+  "name": "I / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BQjQsWPjnBMQiRwuoWLknuUbYCvAgVK1HQY42CHyxrwi",
+  "created_at": "2026-11-25T18:11:25Z",
+  "reserve_usd_at_discovery": "0.0062",
+  "fdv_usd_at_discovery": "5796.2147010466"
+ }
+]

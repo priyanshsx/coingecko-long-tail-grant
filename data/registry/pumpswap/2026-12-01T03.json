@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "AHnd2yqDn6B9naXsjRU3tvNoDSJCCjHqFnZLENAFKz2L",
+  "name": "GOTF / SOL",
+  "venue": "pumpswap",
+  "base_token": "gom6ZixbyTTdJSCLTRrg7eEYabV3yA6ncbxQUUMpump",
+  "created_at": "2026-12-01T03:11:30Z",
+  "reserve_usd_at_discovery": "1095.2626",
+  "fdv_usd_at_discovery": "1080.6476811719"
+ },
+ {
+  "pool": "4F326AwtMmsCJXNrLWg16ivQzH9E8pakciJvkjGprTZU",
+  "name": "penis / SOL",
+  "venue": "pumpswap",
+  "base_token": "HsZ7YnPXgK6ES4DPbXvFKS9jifNB9MuA9XTW7juqpump",
+  "created_at": "2026-12-01T03:11:28Z",
+  "reserve_usd_at_discovery": "6.5807",
+  "fdv_usd_at_discovery": "3.797556352"
+ },
+ {
+  "pool": "CUnLHHYXT6erpRfgoxSCQXjiT6khHGh4XoTHDLzy5JPm",
+  "name": "DORK / DORAE",
+  "venue": "pumpswap",
+  "base_token": "A4RfnhcD1hk2QiVUx3TTtR7Af2RkgjvyJMcnogj9bonk",
+  "created_at": "2026-12-01T03:10:41Z",
+  "reserve_usd_at_discovery": "3.2138",
+  "fdv_usd_at_discovery": "8913.2356657776"
+ },
+ {
+  "pool": "AxCRgVsyPTautLqwBPFigCKeX5e8JsKjzcoUA7Y2yCLe",
+  "name": "WDF / SOL",
+  "venue": "pumpswap",
+  "base_token": "GnEkqxsCqECVmwzfQKVQu1Lh3Akbn2XvFMtLtysHpump",
+  "created_at": "2026-12-01T03:09:53Z",
+  "reserve_usd_at_discovery": "239.4594",
+  "fdv_usd_at_discovery": "2645.1588795987"
+ },
+ {
+  "pool": "Daz5a1NPsLdzc4kv5PwAbuzEN27mcw6HGqkV6MUZkEMf",
+  "name": "Stonk Cats / SOL",
+  "venue": "pumpswap",
+  "base_token": "HFCK8zbuizh4YXyzVJzpawHr3sUpkmpzWLJkAMeyMBqz",
+  "created_at": "2026-12-01T03:09:34Z",
+  "reserve_usd_at_discovery": "0.0829",
+  "fdv_usd_at_discovery": "505.9829584"
+ },
+ {
+  "pool": "DR4xjtQgsjfeSjmbgjkNEX8HDygAi2c3mvoBUWpbjxPF",
+  "name": "jack / SOL",
+  "venue": "pumpswap",
+  "base_token": "G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump",
+  "created_at": "2026-12-01T03:03:45Z",
+  "reserve_usd_at_discovery": "1598.1842",
+  "fdv_usd_at_discovery": "1421.6866844489"
+ }
+]

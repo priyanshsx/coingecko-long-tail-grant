@@ -1,0 +1,83 @@
+[
+ {
+  "pool": "BXebzgth5AtKsDe2MV8GvEN2E8KGbCFxGPsivP7JRtwP",
+  "name": "washington / SOL",
+  "venue": "pumpswap",
+  "base_token": "BrViHE85EvQLrfMovyyEqxDpyoMoHtwKvvjfvRN4Gwcq",
+  "created_at": "2026-12-07T23:03:29Z",
+  "reserve_usd_at_discovery": "0.001804644891",
+  "fdv_usd_at_discovery": "4046.3204215349"
+ },
+ {
+  "pool": "Bty6s5EXAEf775CqYEosWbAxFVoPEjWrJMCq9BcJRtPC",
+  "name": "Dashduck / SOL",
+  "venue": "pumpswap",
+  "base_token": "HwywTwmFBzTEpU9o7WXGQDPj1c4fnKkwkB5Ba1AZpump",
+  "created_at": "2026-12-07T23:02:57Z",
+  "reserve_usd_at_discovery": "0.00108251623654099",
+  "fdv_usd_at_discovery": "173.4951271"
+ },
+ {
+  "pool": "AYgmWsta5tuppgB9SfNHP67zEhZMovNBfnXAdvGXoU8K",
+  "name": "Washington / SOL",
+  "venue": "pumpswap",
+  "base_token": "3iAMdr1FtZEm3bSMM4DmtCtddZ1kjDntC2L7MtVaG5EX",
+  "created_at": "2026-12-07T23:02:16Z",
+  "reserve_usd_at_discovery": "0.00120791723",
+  "fdv_usd_at_discovery": "62422.6515060145"
+ },
+ {
+  "pool": "BfgN1Snt18HveyNGMGUHmtN8WoutQ97YMHTRituwTKz9",
+  "name": "Washington / SOL",
+  "venue": "pumpswap",
+  "base_token": "J81mDhSJxr4kQoye67aZ5sDosQgVQXMjbi95CXDUw5eX",
+  "created_at": "2026-12-07T23:02:00Z",
+  "reserve_usd_at_discovery": "1721.6971",
+  "fdv_usd_at_discovery": "1671.5793324817"
+ },
+ {
+  "pool": "J9ihAfKhSXyBaBxmNzDtXHWnpdFMTcYUMAVeVRTYMtns",
+  "name": "AIMEE / SOL",
+  "venue": "pumpswap",
+  "base_token": "73BMVdym8yDxryEDH4jfGyQwe3dUUPSWEDz2cMrEpump",
+  "created_at": "2026-12-07T23:01:52Z",
+  "reserve_usd_at_discovery": "26.9983",
+  "fdv_usd_at_discovery": "19.0071332538"
+ },
+ {
+  "pool": "HnQbNdAEuxSmaQpxbETRLGVJaoJANnPkv9bmRAHNNcUH",
+  "name": "washington / SOL",
+  "venue": "pumpswap",
+  "base_token": "6RQ3KyWS5E2pViqpwujkjSXoF3XHsy3FbRG1cpAg7af8",
+  "created_at": "2026-12-07T23:01:47Z",
+  "reserve_usd_at_discovery": "0.0179",
+  "fdv_usd_at_discovery": "3064.6714105735"
+ },
+ {
+  "pool": "6kAxxMSMcGRP6NUvQWtZZTRs3XEwFmpQWjFAzQTxqmo4",
+  "name": "WASHINGTON / SOL",
+  "venue": "pumpswap",
+  "base_token": "3QYCi7RASoD98HQErsSZ6KUC1BWoFxVuewkJYUrfqzq7",
+  "created_at": "2026-12-07T23:00:37Z",
+  "reserve_usd_at_discovery": "0.1429",
+  "fdv_usd_at_discovery": "284244.26152444"
+ },
+ {
+  "pool": "4DJCM3SX5drVDxTBiJdZTxdMw5skAJkLnJFYo1WVdN1L",
+  "name": "SANTAHAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "6cJxNmpqBNRehQEdTiggNx578qXkVTAgbvEwZXyZBpFa",
+  "created_at": "2026-12-07T23:00:36Z",
+  "reserve_usd_at_discovery": "0.0004334739228",
+  "fdv_usd_at_discovery": "0.03370195992"
+ },
+ {
+  "pool": "8QvCd6uPCuLYtArhz55qSXyDmBMY6NdGzSteg9m1eGmZ",
+  "name": "FIGHT / SOL",
+  "venue": "pumpswap",
+  "base_token": "7nLtHZK3xoqZLm5MpGxB6bbjuP3yJozGU8BFE6BSpump",
+  "created_at": "2026-12-07T23:00:18Z",
+  "reserve_usd_at_discovery": "1197.0512",
+  "fdv_usd_at_discovery": "1153.0771657645"
+ }
+]

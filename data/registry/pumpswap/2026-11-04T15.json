@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "6fiJZqJCVUVuj7qFDm8GuCSYBrsg9kych7xpM82Gz2tA",
+  "name": "tremp / SOL",
+  "venue": "pumpswap",
+  "base_token": "82BH9WFmtsJGRCdW147cM24K6X8kAkUx2jSd2NyRLfv6",
+  "created_at": "2026-11-04T15:32:15Z",
+  "reserve_usd_at_discovery": "2911.833",
+  "fdv_usd_at_discovery": "2858.349416556"
+ },
+ {
+  "pool": "F3inwYxayTdS2gNxfQ29M7y9uhfH9nCEJt2YKsLjLwSV",
+  "name": "Democat / SPYx",
+  "venue": "pumpswap",
+  "base_token": "Any94UXGVmGSVxRMQswECH96YsA22B3eQbW1KHSNpump",
+  "created_at": "2026-11-04T15:19:19Z",
+  "reserve_usd_at_discovery": "2587.9203",
+  "fdv_usd_at_discovery": "2425.416618"
+ },
+ {
+  "pool": "7iWttAcb3usjMJJtN7Tm5StUJu41VoLtU7gS5LTULdk8",
+  "name": "Tsunami / SOL",
+  "venue": "pumpswap",
+  "base_token": "8pa2v2YeBHeGB9RBnuQuAbV1UCvmqYXYHRAnYtSGpump",
+  "created_at": "2026-11-04T15:14:16Z",
+  "reserve_usd_at_discovery": "1237.8822",
+  "fdv_usd_at_discovery": "1142.0047497747"
+ },
+ {
+  "pool": "HwRotpaf2JLhbPGaSz8uEytToZkwZrxxZBLfv3ZkREJu",
+  "name": "UODF / SOL",
+  "venue": "pumpswap",
+  "base_token": "A5HgibiDoeGHrJeeBPGJHDFsBkM2uwodQAG1TJ2spump",
+  "created_at": "2026-11-04T15:05:55Z",
+  "reserve_usd_at_discovery": "2082.482",
+  "fdv_usd_at_discovery": "2373.1886744065"
+ },
+ {
+  "pool": "7zrogqtBTzeo8czFKSs3N2dT3KQ6kn1ZkHcaCqjL3xL1",
+  "name": "MBG / SOL",
+  "venue": "pumpswap",
+  "base_token": "HzQQyPcBZgqiarw9R8jYDqb89xLUsyHAwezk8CvEpump",
+  "created_at": "2026-11-04T15:05:28Z",
+  "reserve_usd_at_discovery": "41211.8107",
+  "fdv_usd_at_discovery": "371449.335455038"
+ }
+]

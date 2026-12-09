@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "AcT7KfSCjqhf4BnDF7tBDNAYpvgwabrPUZ4xBorEeEo4",
+  "name": "POKEHOOD / SOL",
+  "venue": "pumpswap",
+  "base_token": "BLYdKSwcRnEmtesj5aP6NzV9EyRA9Dr83sL5yhW8pump",
+  "created_at": "2026-11-06T23:25:25Z",
+  "reserve_usd_at_discovery": "2500.7954",
+  "fdv_usd_at_discovery": "2240.3723653335"
+ },
+ {
+  "pool": "ANS69UDTbMCWbW7ZuCYXLZ4HMCQkvzPMtCW9zjPZQGKR",
+  "name": "HODL / SOL",
+  "venue": "pumpswap",
+  "base_token": "DKtofLM6bhb54GQy5YFSWQjQmGiZqAkjzkQJ1LTopump",
+  "created_at": "2026-11-06T23:09:39Z",
+  "reserve_usd_at_discovery": "1647.7788",
+  "fdv_usd_at_discovery": "1346.1975184168"
+ },
+ {
+  "pool": "8Qxt7wp1bW2PejjHH1vCDni5zYwjnNE3ZEcN3pChUTem",
+  "name": "burncoin / PUMP",
+  "venue": "pumpswap",
+  "base_token": "8P8BNixECEJw33Xg2WmqFX2YjcMFVa2PkvaU7Y1Spump",
+  "created_at": "2026-11-06T23:01:22Z",
+  "reserve_usd_at_discovery": "1688.7845",
+  "fdv_usd_at_discovery": "1557.4537347367"
+ },
+ {
+  "pool": "CGAezsCXUptUGbFEbXHSR4cb1xxpdQYV1911P6Vz3uYw",
+  "name": "TI / PUMP",
+  "venue": "pumpswap",
+  "base_token": "AFQ5Un5AdYbD92RkLJV6XGkvaex1nfgtzSUnsdz5pump",
+  "created_at": "2026-11-06T23:00:36Z",
+  "reserve_usd_at_discovery": "1435.4345",
+  "fdv_usd_at_discovery": "1416.54519"
+ }
+]

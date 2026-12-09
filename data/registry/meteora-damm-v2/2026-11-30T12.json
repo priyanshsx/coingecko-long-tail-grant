@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "7WgnCQXnAddBGEgvQRuFwabx4jyWccPxbBnMRJrkeZKR",
+  "name": "Neil / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump",
+  "created_at": "2026-11-30T12:45:13Z",
+  "reserve_usd_at_discovery": "0.9598",
+  "fdv_usd_at_discovery": "2911.829536"
+ },
+ {
+  "pool": "4GxnYAv2W4WMrfsgzB7bYFxH6uGRJFPVurGvjLjydxYD",
+  "name": "fuck / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Eoq4dZxq9eLpZcNoEJGzHzZT3yudSx3R1RihoqqgsAYZ",
+  "created_at": "2026-11-30T12:41:41Z",
+  "reserve_usd_at_discovery": "5.0991",
+  "fdv_usd_at_discovery": "9.0908117556"
+ },
+ {
+  "pool": "5SYc4JFmpKpiDBCF4LFnD6aqfUNg84EJSWNmEycZWWFR",
+  "name": "If / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "2KtpGDgRTdcKfVRoPpAwELq1tLtKvpHEf1eVBouf1LSW",
+  "created_at": "2026-11-30T12:39:39Z",
+  "reserve_usd_at_discovery": "3.8356",
+  "fdv_usd_at_discovery": "6.0972846015"
+ },
+ {
+  "pool": "GLHzwonZhEbH4TJ1FijxBA75c1bcmF3xSSpohqaaMW3h",
+  "name": "NEIL / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "3yzaewZTW3aG4F7hcVzmSizPN33cjpSn7ow95YEPQB5V",
+  "created_at": "2026-11-30T12:34:55Z",
+  "reserve_usd_at_discovery": "0.0071",
+  "fdv_usd_at_discovery": "75.59968127"
+ },
+ {
+  "pool": "HjoPajYuq7JpPVHW6uJp7kK9NV6NRAhQa3vuua66S5M4",
+  "name": "\u202eNONNOS / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DuZWKXDpSzm73izyMLGEP9hPVeHk8L96hbXVDCAzCD39",
+  "created_at": "2026-11-30T12:33:54Z",
+  "reserve_usd_at_discovery": "4.0893",
+  "fdv_usd_at_discovery": "8.120574508"
+ },
+ {
+  "pool": "DL6k5VCNDUrvREYLZ311c6YNAfUPaqQ9W1yovct4hydV",
+  "name": "fuck / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Hcf7mmEur1585GK3yxMeWkKrpZeh76UvVAzGjRUMM8H6",
+  "created_at": "2026-11-30T12:17:31Z",
+  "reserve_usd_at_discovery": "1.0409",
+  "fdv_usd_at_discovery": "0.5933859214"
+ }
+]

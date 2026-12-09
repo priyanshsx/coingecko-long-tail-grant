@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "91LYgswgVNiLsfux9FR4PqNScNmCgUjn5LjeTwSxeqCE",
+  "name": "Peanut / SOL",
+  "venue": "pumpswap",
+  "base_token": "CEdyNDC94wdUBVvnrHqTfcQXNLQ4YQf6h9gfQwfGpump",
+  "created_at": "2026-11-10T17:28:13Z",
+  "reserve_usd_at_discovery": "3333.375",
+  "fdv_usd_at_discovery": "3345.8288626336"
+ },
+ {
+  "pool": "8rXw19EFUE6xeLtJPDdZq3Aq68Le6MLK5x9TKr4a7M8X",
+  "name": "6STAR / SOL",
+  "venue": "pumpswap",
+  "base_token": "4hibeQCY5rZS46PuxuyWRQCKWciqh4LkYzm46Bvkpump",
+  "created_at": "2026-11-10T17:23:49Z",
+  "reserve_usd_at_discovery": "1210.9137",
+  "fdv_usd_at_discovery": "1136.1640632932"
+ },
+ {
+  "pool": "97MM6Lnk6G8ndjqjQ4J3EKt6fYh6rmtCUdT32gxV2x5A",
+  "name": "Trench / SOL",
+  "venue": "pumpswap",
+  "base_token": "29GgAaJnMefDg9hDbcYmuvKre9ZUrkAdfqbBxU4Rpump",
+  "created_at": "2026-11-10T17:23:39Z",
+  "reserve_usd_at_discovery": "1387.8079",
+  "fdv_usd_at_discovery": "1181.5095510918"
+ },
+ {
+  "pool": "5ZCCz8eypFE4NcTd55pK3Di2eUHqAruFyFWUMB7wPxsE",
+  "name": "family / SOL",
+  "venue": "pumpswap",
+  "base_token": "DTj1LRGevx8ZajGsFPuVqYkUA9pw9Sxwu9J4fqqwpump",
+  "created_at": "2026-11-10T17:22:53Z",
+  "reserve_usd_at_discovery": "1829.0694",
+  "fdv_usd_at_discovery": "1474.3764825917"
+ },
+ {
+  "pool": "3vKWTCvCMeUDpDv3iW797AEiA8ZUiEQ85j3KrMpfT5MV",
+  "name": "PDOG / SOL",
+  "venue": "pumpswap",
+  "base_token": "Bmy2XNoysbCCqzqX3CC7DFbHW6FhGJ36MzWD1Wgdpump",
+  "created_at": "2026-11-10T17:03:51Z",
+  "reserve_usd_at_discovery": "3102.8298",
+  "fdv_usd_at_discovery": "2984.1966013544"
+ }
+]

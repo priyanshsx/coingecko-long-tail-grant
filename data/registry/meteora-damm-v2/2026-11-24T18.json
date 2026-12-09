@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "A6uTk3y9v2VDM9FwHY1p4BXtoKfzya6ZyZc79yuzqcVA",
+  "name": "FTT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "8Wok8jzPz3Zid7ZehjQoWM3XnkW1QZpnpwg94VXG68Fn",
+  "created_at": "2026-11-24T18:31:41Z",
+  "reserve_usd_at_discovery": "0.6156",
+  "fdv_usd_at_discovery": "3.4650302661"
+ },
+ {
+  "pool": "5rM194FrLznJExcAsM1yDuKXswyt6zb1Q5i38VJ1Nxhp",
+  "name": "Singularity / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "3m96Xe3fcJstx5xXfzEmcHACopxgsFBFtgeFi8fKkC53",
+  "created_at": "2026-11-24T18:28:25Z",
+  "reserve_usd_at_discovery": "8.0831",
+  "fdv_usd_at_discovery": "9.8631245139"
+ },
+ {
+  "pool": "8bDi7yYQtCt11sjkRKBpdEH67m5gwcVStnDjgb67NAxn",
+  "name": "Holders / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7L5hayxv51ve4z9WnrrLdDHcgsrESByshhs5wRJoahPr",
+  "created_at": "2026-11-24T18:15:50Z",
+  "reserve_usd_at_discovery": "0.7721",
+  "fdv_usd_at_discovery": "687386.321655235"
+ }
+]

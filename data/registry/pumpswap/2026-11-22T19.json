@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "7TKjneN4vmvjJAoLLtLfMFsNgTGrAjfpB4tUyL9ZG5dA",
+  "name": "N\u0430e / SOL",
+  "venue": "pumpswap",
+  "base_token": "EczUJ9Yc8VXRiC6LUMp2C4pMocmXywwqirfaxNDwpump",
+  "created_at": "2026-11-22T19:18:11Z",
+  "reserve_usd_at_discovery": "1396.9176",
+  "fdv_usd_at_discovery": "1262.737111"
+ },
+ {
+  "pool": "BB4tAbnJ991FPQuLePRvY4x4Zo84JRe6JDaJP6AfMocg",
+  "name": "Mariah / SOL",
+  "venue": "pumpswap",
+  "base_token": "Yxy4fzHwULJLAkLPR7jsP66a3kLzpFkj617rj8fpump",
+  "created_at": "2026-11-22T19:14:38Z",
+  "reserve_usd_at_discovery": "2117.4866",
+  "fdv_usd_at_discovery": "2038.8838471711"
+ },
+ {
+  "pool": "8m5Mo9D9DWHZN75dLV6iYNRh1s6PGSqZRJESixyji5Dd",
+  "name": "Loma / SOL",
+  "venue": "pumpswap",
+  "base_token": "5e1Wt8MtyMixEw5n9taXQzQqjRTNdwC76BW5hDRvpump",
+  "created_at": "2026-11-22T19:09:15Z",
+  "reserve_usd_at_discovery": "3973.0006",
+  "fdv_usd_at_discovery": "5450.9535167405"
+ },
+ {
+  "pool": "4ey778LGz14KZAZKRcgZ4aRq1UZ4gJmgL25JWPqTK1wD",
+  "name": "CC131 / SOL",
+  "venue": "pumpswap",
+  "base_token": "5rtYavKsgekDucRXfXahJZ8vTiaeBz2RwVmFTvv3pump",
+  "created_at": "2026-11-22T19:04:34Z",
+  "reserve_usd_at_discovery": "1630.4383",
+  "fdv_usd_at_discovery": "1636.0227919742"
+ }
+]

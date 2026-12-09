@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "5EKN7ssEex4WFgn3yM5vcRq5GvhSmcHVvCdyXwL169wg",
+  "name": "Penguin / SOL",
+  "venue": "pumpswap",
+  "base_token": "q4GNX1sK86V3GXR8r8xrfWV1JXserMD5ERz4NHbQ5gY",
+  "created_at": "2026-11-23T13:11:23Z",
+  "reserve_usd_at_discovery": "1240.9456",
+  "fdv_usd_at_discovery": "1166.6972863697"
+ },
+ {
+  "pool": "E7Tuq5kckagmV66MAhGeyRJDZZdoahryWyJ272kTqgN3",
+  "name": "Trench / SOL",
+  "venue": "pumpswap",
+  "base_token": "E2hYmgX5hst6V1KmGBtz46gQ33UtUarmiEMc6QRCpump",
+  "created_at": "2026-11-23T13:06:16Z",
+  "reserve_usd_at_discovery": "1234.324",
+  "fdv_usd_at_discovery": "1178.6084702285"
+ },
+ {
+  "pool": "9rWcEUgTvydDAR6DANsNi5zmpdjm8oC6s7m6JN3smTbB",
+  "name": "CHUMB / SOL",
+  "venue": "pumpswap",
+  "base_token": "Gz64NXiLRsw5ynAR4HAQnV54xZdeVWCZ8X4YHErKpump",
+  "created_at": "2026-11-23T13:06:08Z",
+  "reserve_usd_at_discovery": "1244.5504",
+  "fdv_usd_at_discovery": "1305.8437565036"
+ }
+]

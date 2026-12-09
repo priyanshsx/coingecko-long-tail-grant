@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "E5WoWZWWkJvcujBNa8uCJ3GptnFAMMLegafGUL3bZ1ZX",
+  "name": "zuzu / PUMP",
+  "venue": "pumpswap",
+  "base_token": "Dbnum5j8Dvchiu3vHehgZQhr9hVpBPBseMWMMNMKpump",
+  "created_at": "2026-11-09T22:22:37Z",
+  "reserve_usd_at_discovery": "1532.8072",
+  "fdv_usd_at_discovery": "1608.084074"
+ },
+ {
+  "pool": "5AkJ675Yq3FyJDmFWb4PmY6gy1kzYRUAEE1jBRx1iQ8i",
+  "name": "Skipper / SOL",
+  "venue": "pumpswap",
+  "base_token": "8xcAhQmSXLs3LsLmMWTUhZZw7rvfYWK4FLLQGGS8pump",
+  "created_at": "2026-11-09T22:13:53Z",
+  "reserve_usd_at_discovery": "1279.4212",
+  "fdv_usd_at_discovery": "1158.8264888718"
+ }
+]

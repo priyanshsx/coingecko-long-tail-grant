@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "6xfK3AHSLZGShaZcy94BUQUtgCosVdrbqzYjHa2WepLQ",
+  "name": "JUDE / SOL",
+  "venue": "pumpswap",
+  "base_token": "Bq8dHkGWsRU1eAQVEF7KgrNdtM48bpMWw1e8U8W1pump",
+  "created_at": "2026-11-22T22:20:55Z",
+  "reserve_usd_at_discovery": "1219.4227",
+  "fdv_usd_at_discovery": "1432.9974747581"
+ },
+ {
+  "pool": "76CSsywVZG8pBZre9oedU6Yd47CKnVgh6TCvPjCPrPj2",
+  "name": "VEST / SOL",
+  "venue": "pumpswap",
+  "base_token": "5ajKDjnprQhAZb7psoUbDSdqocaQJgnWySLTmH8ppump",
+  "created_at": "2026-11-22T22:14:03Z",
+  "reserve_usd_at_discovery": "1324.7509",
+  "fdv_usd_at_discovery": "1457.486451"
+ },
+ {
+  "pool": "AXRgXj92hv5U6Gz7LfdHeWm1mxGaAFnLPLrh1CKTHQUB",
+  "name": "Anusha / SOL",
+  "venue": "pumpswap",
+  "base_token": "DF7SpmTYrr44c2H3XobdcD3G2NyTyGMhxT2R6T7hpump",
+  "created_at": "2026-11-22T22:10:25Z",
+  "reserve_usd_at_discovery": "2222.6946",
+  "fdv_usd_at_discovery": "2411.3519420201"
+ }
+]

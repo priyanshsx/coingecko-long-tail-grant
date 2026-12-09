@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "ApY5XjtRfCGyMcenh7nQUjDjkWJtaU4P7vfXRHbG9ZNp",
+  "name": "GTABOY / SOL",
+  "venue": "pumpswap",
+  "base_token": "ACQaUNABukRNGqJJS2geF1XhDignZuvG21hcE9gZpump",
+  "created_at": "2026-11-11T04:28:28Z",
+  "reserve_usd_at_discovery": "1348.4735",
+  "fdv_usd_at_discovery": "1262.099378"
+ },
+ {
+  "pool": "C5bae16ryJPPAi7rDq3cVxFFkV8VqayEVgymtbejVBxD",
+  "name": "ELON / SOL",
+  "venue": "pumpswap",
+  "base_token": "gGd4NRoKQApFiuFuP6GyEh89pvDoHC69yQ5A4U4hpay",
+  "created_at": "2026-11-11T04:19:38Z",
+  "reserve_usd_at_discovery": "2081.6243",
+  "fdv_usd_at_discovery": "2085.2814506166"
+ },
+ {
+  "pool": "6mrySEb6qE5gg7cSpRnSL9GsCoxvyUVv7MMAkutBkT5s",
+  "name": "Tired / SOL",
+  "venue": "pumpswap",
+  "base_token": "6yXjaaaC6D9987UvJpBHHzU53jK3hPxGpbhcUNXxpump",
+  "created_at": "2026-11-11T04:12:41Z",
+  "reserve_usd_at_discovery": "2003.898",
+  "fdv_usd_at_discovery": "1963.5836868255"
+ },
+ {
+  "pool": "GCQTzRM87voSZTF4MBkzpzMArQfGf37AAvhZJGM6NuW8",
+  "name": "RTBK / SOL",
+  "venue": "pumpswap",
+  "base_token": "3sQMFggWi2Z9T7TPjJ3z6qZxdsdeLzCxEzuGFkBhpump",
+  "created_at": "2026-11-11T04:09:06Z",
+  "reserve_usd_at_discovery": "8.4987",
+  "fdv_usd_at_discovery": "5.0803145589"
+ }
+]

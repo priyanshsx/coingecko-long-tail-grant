@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "GG1zcN1jtea2BZRC1Rse9UJiKavK4DDN9sG29z5kSe75",
+  "name": "RIP / WBTC",
+  "venue": "pumpswap",
+  "base_token": "7sbzuBNq9YVgTyuqYDVSJdX1GbLNvhpPka7hYhoJR2LX",
+  "created_at": "2026-11-05T06:31:35Z",
+  "reserve_usd_at_discovery": "1412.7001",
+  "fdv_usd_at_discovery": "1560.395012"
+ },
+ {
+  "pool": "FxgB3zDKyGYPJhEXN1aGewcZ6TfkHpstsXiPdiUbuKF3",
+  "name": "ZELDA / SOL",
+  "venue": "pumpswap",
+  "base_token": "E1PpVMPtWPhPUKL7DbF6f2eAmuwo3CHBkKusKk54pump",
+  "created_at": "2026-11-05T06:08:21Z",
+  "reserve_usd_at_discovery": "5074.9559",
+  "fdv_usd_at_discovery": "6687.202302151"
+ },
+ {
+  "pool": "8Pd7n2PTEArNGsssDSpP1RVH4erQYe3Bhamh9UhAx9p7",
+  "name": "DEXTERM / SOL",
+  "venue": "pumpswap",
+  "base_token": "2huJ1cxDXpGrh2bPYxptaoLj89to8CnzdVC5aYTEpump",
+  "created_at": "2026-11-05T06:06:21Z",
+  "reserve_usd_at_discovery": "1154.9217",
+  "fdv_usd_at_discovery": "1386.045126"
+ },
+ {
+  "pool": "E2gePfvKV7UxuMzbC24mPdSJSK3dYuHf5FitwggNCHdV",
+  "name": "DEM / BTC",
+  "venue": "pumpswap",
+  "base_token": "62n2ytBBoiJAMSU9sYBfUFRWymVw31Fwb2189egtXkuK",
+  "created_at": "2026-11-05T06:04:55Z",
+  "reserve_usd_at_discovery": "370.7884",
+  "fdv_usd_at_discovery": "374.6986137226"
+ }
+]

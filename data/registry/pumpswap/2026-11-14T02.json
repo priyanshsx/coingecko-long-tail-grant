@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "8G2JKrTmJACqjNSK7GpfPJtStyvqxExruQdoZdLBNLFr",
+  "name": "Billie / SOL",
+  "venue": "pumpswap",
+  "base_token": "4Ddbw3e44CDX8hokU186iTHJ2GpETz4eTvUGwU2Epump",
+  "created_at": "2026-11-14T02:26:35Z",
+  "reserve_usd_at_discovery": "1402.5226",
+  "fdv_usd_at_discovery": "1436.87564"
+ },
+ {
+  "pool": "EA7HbV3UsEqicPYcKZEs5YhRfrxsjiLiLz8RXUtcjwoy",
+  "name": "HARAMBE / SOL",
+  "venue": "pumpswap",
+  "base_token": "EjoWiu2PLuEs6roeM1H9YxApa3LQ3guo9E27Lcu5pump",
+  "created_at": "2026-11-14T02:20:40Z",
+  "reserve_usd_at_discovery": "2332.9361",
+  "fdv_usd_at_discovery": "2136.8948671591"
+ },
+ {
+  "pool": "2b8uvTE2Wc1bh53PQhwkf8L74d4Bsuh8775UuZm1hn4L",
+  "name": "Angel / SOL",
+  "venue": "pumpswap",
+  "base_token": "Hrd1QQnFeZJdX5wYLBmj4SVDcwqXLh8TyJunx4zspump",
+  "created_at": "2026-11-14T02:16:21Z",
+  "reserve_usd_at_discovery": "1212.0903",
+  "fdv_usd_at_discovery": "1180.8638085509"
+ },
+ {
+  "pool": "EzraZEaPyMCYBYvfrhvsvGQSKS8CsQ8W2GnV4pTsRVXM",
+  "name": "BELLA / SOL",
+  "venue": "pumpswap",
+  "base_token": "AnAvhL2uUMs1SKkTzUw7BWfuyFESFxAjmL1E8JkFpump",
+  "created_at": "2026-11-14T02:06:30Z",
+  "reserve_usd_at_discovery": "1202.5164",
+  "fdv_usd_at_discovery": "1167.9376669988"
+ }
+]

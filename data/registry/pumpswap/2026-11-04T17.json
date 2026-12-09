@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "CowBNpAYZn5FxtvgkjTRY9C69Ps2Bp8nRDYt7tiyPLXo",
+  "name": "WANTED / TTWO",
+  "venue": "pumpswap",
+  "base_token": "6sBvfTnThBPUQsEWjiXdgCnHwxGZfEDqegtVu4vLpump",
+  "created_at": "2026-11-04T17:24:37Z",
+  "reserve_usd_at_discovery": "5314.9905",
+  "fdv_usd_at_discovery": "4742.6769553168"
+ },
+ {
+  "pool": "EH138Y6bswKuDZbcXQbun3m4cexqexp72DEdQDsJEsjB",
+  "name": "57651 / WASTED",
+  "venue": "pumpswap",
+  "base_token": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+  "created_at": "2026-11-04T17:20:37Z",
+  "reserve_usd_at_discovery": "0.3745",
+  "fdv_usd_at_discovery": "4509723.16135407"
+ },
+ {
+  "pool": "2cqGVKMW9SBxiPKYutYk1ZNn8av1tSa6AB7viJ3T5QGW",
+  "name": "PAI / SOL",
+  "venue": "pumpswap",
+  "base_token": "GXS1XuYuZJX7NuQvXPJPbpe4YfTsm3UyK4AmqsMcpump",
+  "created_at": "2026-11-04T17:18:12Z",
+  "reserve_usd_at_discovery": "3496.5954",
+  "fdv_usd_at_discovery": "4604.5140308432"
+ },
+ {
+  "pool": "FKVD76qJV3bk3wNL4MTaDZjzRbLcZDugsoSJ5Ahsz1oe",
+  "name": "SAGAS / SOL",
+  "venue": "pumpswap",
+  "base_token": "FED4vFx3rAxmPNrf9i9cy53rrEEwCaX6UFkbsGL7pump",
+  "created_at": "2026-11-04T17:17:57Z",
+  "reserve_usd_at_discovery": "1692.5168",
+  "fdv_usd_at_discovery": "1564.8611660046"
+ }
+]

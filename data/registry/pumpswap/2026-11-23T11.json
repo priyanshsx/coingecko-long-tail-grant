@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "8HkxLT5PQNutXiSRfe9kR91MwqxFtjqT1BPW4ssiXTVB",
+  "name": "GTA 6 Coin / SOL",
+  "venue": "pumpswap",
+  "base_token": "Dv9ZrusuiGxyxgkYpY9tRWfgzn6t3KbowsoMKw2ypump",
+  "created_at": "2026-11-23T11:19:49Z",
+  "reserve_usd_at_discovery": "1270.8276",
+  "fdv_usd_at_discovery": "1359.359435"
+ },
+ {
+  "pool": "BjTt1WXuUzK3BAU2CVXYTJR4iMLexP5hw44tCjwpNjBh",
+  "name": "RAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "AJguyBeAqmxvtfQfreR5f9izeWhrv7d4fv6D74eYpump",
+  "created_at": "2026-11-23T11:06:44Z",
+  "reserve_usd_at_discovery": "1322.4888",
+  "fdv_usd_at_discovery": "1257.0897859048"
+ }
+]

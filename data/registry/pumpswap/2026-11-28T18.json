@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "CKd6xnnYnzb1LXLfiUejBBBVHGE1k2RVW1X4GSAkQEQ5",
+  "name": "www / SOL",
+  "venue": "pumpswap",
+  "base_token": "Ch111huHLVw5HyHQsy7KqMDLbHq2TwhoUdb7Q9VVpump",
+  "created_at": "2026-11-28T18:13:31Z",
+  "reserve_usd_at_discovery": "1334.5621",
+  "fdv_usd_at_discovery": "1514.835876"
+ },
+ {
+  "pool": "7F7mubD7vJm3feqNsrRYczLJiobMVYX6v5VZzM9nXcMY",
+  "name": "ZK6900 / SOL",
+  "venue": "pumpswap",
+  "base_token": "CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump",
+  "created_at": "2026-11-28T18:07:40Z",
+  "reserve_usd_at_discovery": "1510.3973",
+  "fdv_usd_at_discovery": "1312.0178046914"
+ },
+ {
+  "pool": "GpVHB7gsKGwgYXj494ud8dNn4PgbGyzryPVY58Zt8N8L",
+  "name": "EXEN / SOL",
+  "venue": "pumpswap",
+  "base_token": "42xwMx6PQ4PCRZqj9bozaSEsL7JQMFLPLyBqnuvmpump",
+  "created_at": "2026-11-28T18:00:28Z",
+  "reserve_usd_at_discovery": "1080.831",
+  "fdv_usd_at_discovery": "1100.5765959551"
+ }
+]

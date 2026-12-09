@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "J7B1LjBvNV1nxZJDjdtuuqpaYe1CBot6vKx9bJ9MKbC2",
+  "name": "Kuro / SPCX",
+  "venue": "pumpswap",
+  "base_token": "9SXgSTDZ9HiPJYzqXE43tbZPAQdzhDgu2h2YN7Mo9Ye7",
+  "created_at": "2026-11-26T17:15:24Z",
+  "reserve_usd_at_discovery": "4246.7145",
+  "fdv_usd_at_discovery": "4102.561188335"
+ },
+ {
+  "pool": "F84FEMC2fTwYAF9J1aL2R6VSacYf2DttCg3wXXm7YfNB",
+  "name": "bolphante / SOL",
+  "venue": "pumpswap",
+  "base_token": "FVBzzG4ZcAgxSLW1rWjNC9EH9CgEgz1A4puNYexMpump",
+  "created_at": "2026-11-26T17:13:58Z",
+  "reserve_usd_at_discovery": "1770.6575",
+  "fdv_usd_at_discovery": "1694.1050932024"
+ },
+ {
+  "pool": "9Cm58tgM4YB4PVcovL3v6VQx2n3WonEcxHvn1U4hworZ",
+  "name": "TRUMP / SOL",
+  "venue": "pumpswap",
+  "base_token": "AtmZQTxVHZN7yk7a2yodSmQhXgFT4jTPYXd5FrmY5v2t",
+  "created_at": "2026-11-26T17:05:52Z",
+  "reserve_usd_at_discovery": "1378.4885",
+  "fdv_usd_at_discovery": "1292.1768630826"
+ },
+ {
+  "pool": "CtzWBZDXdRxCh7CEbuSBr5vFcRUbPo4Hvi2QYDYDBiiH",
+  "name": "GOLD / SOL",
+  "venue": "pumpswap",
+  "base_token": "9vTeXLqSyFFCaR47N3gmcuWj7mDVVpWUimnwyyEppump",
+  "created_at": "2026-11-26T17:01:34Z",
+  "reserve_usd_at_discovery": "5.009",
+  "fdv_usd_at_discovery": "2.297305066"
+ }
+]

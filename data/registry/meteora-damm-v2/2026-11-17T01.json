@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "dJRVi6sAkpxwZLwRxewxqKhBwzFRpF2qdB2w7WHmAUH",
+  "name": "KOINZ / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "CSdPS6Y4KSzufK4qpUZEEyhahkbnH5KApMuheEyH9nUe",
+  "created_at": "2026-11-17T01:55:43Z",
+  "reserve_usd_at_discovery": "20.5975",
+  "fdv_usd_at_discovery": "14840.8092683298"
+ },
+ {
+  "pool": "D95RVyPkWCiY7GAMV55k3kFBeP7vdvHhp4HjiG6KamnA",
+  "name": "TBBB / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "mGZypHvkdFFhN6vLDFBRXxXKZ6McEwaSHf3t6GfBULL",
+  "created_at": "2026-11-17T01:51:17Z",
+  "reserve_usd_at_discovery": "19.6667",
+  "fdv_usd_at_discovery": "20684.19406"
+ },
+ {
+  "pool": "EJufpihYDc8CB9mpJS73QZn9GMUzkJmu7zkGfFtvAFf9",
+  "name": "Trashcat / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "FCGbe2n7uj17KsyUC3HDzyBQxaz1CMHG8VgMc5aXpump",
+  "created_at": "2026-11-17T01:44:26Z",
+  "reserve_usd_at_discovery": "27.4132",
+  "fdv_usd_at_discovery": "10275.32854"
+ },
+ {
+  "pool": "5Pfhi4FhnP9SWebDkVd1bKLRuDpx5xqZFLEN5tPgxDcG",
+  "name": "SOAP / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "5bs3kHmjo1F3ZL42scfYyx9re3hhnayZYF8NkUr5D8HE",
+  "created_at": "2026-11-17T01:42:22Z",
+  "reserve_usd_at_discovery": "21.7519",
+  "fdv_usd_at_discovery": "89777.2207391182"
+ },
+ {
+  "pool": "23ZWuTkaGSGg86QQ1rbsmy6FEpqDW7hR3rtdjaAgCgVj",
+  "name": "Capybara / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "8qipLp9tPMkhGaf6qW3BzVzyjba1QztZooCzZAw7pump",
+  "created_at": "2026-11-17T01:33:20Z",
+  "reserve_usd_at_discovery": "23.6708",
+  "fdv_usd_at_discovery": "5553.4306716517"
+ },
+ {
+  "pool": "GuuMVhMi5mxqpycwALerShWpHytVMxrLBh8iUtaVDdW1",
+  "name": "BOOK / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "Fqbnp2gsLUhwBwcG3GVGGRAhhvP72UcxaLc7fhZUpump",
+  "created_at": "2026-11-17T01:28:03Z",
+  "reserve_usd_at_discovery": "28.8021",
+  "fdv_usd_at_discovery": "20588.56999"
+ }
+]

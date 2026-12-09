@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "3nn9NofifS1UoWz23TSXVREy3tTA4FnnQQo1hJvkDjxU",
+  "name": "WOKE / SOL",
+  "venue": "pumpswap",
+  "base_token": "Hf1Kcpqd652T6NqDp2xsZN4avatFcFgv9vHSjAYgpump",
+  "created_at": "2026-11-05T11:16:35Z",
+  "reserve_usd_at_discovery": "1774.3567",
+  "fdv_usd_at_discovery": "1570.299495"
+ },
+ {
+  "pool": "BYk5hEgFbDtXofQUkYtx7by6J6jXxSeUVJX36Y3ShTeP",
+  "name": "Ronaldinu / SOL",
+  "venue": "pumpswap",
+  "base_token": "Af62u9MBXbAEknD2VRR6pjF8FYdk1toXP6Hg9qAopump",
+  "created_at": "2026-11-05T11:09:26Z",
+  "reserve_usd_at_discovery": "1635.6224",
+  "fdv_usd_at_discovery": "1375.3617859589"
+ },
+ {
+  "pool": "BHchC3GhteJwsRurV31Mg9u9PpSLFdvtDUCxzdDLgiSi",
+  "name": "7 / SOL",
+  "venue": "pumpswap",
+  "base_token": "AyJ3fiXTrd7s85YKCC56zrmXtHzwqtVqYvtb462ypump",
+  "created_at": "2026-11-05T11:03:59Z",
+  "reserve_usd_at_discovery": "1498.4972",
+  "fdv_usd_at_discovery": "1492.295976"
+ }
+]

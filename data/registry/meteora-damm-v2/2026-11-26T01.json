@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "6w2rzqL56oHHSwiJ8yL72jSmtkcxRVCFth3DiJnxrmNe",
+  "name": "INUFINITY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "ActSiAiVkbKYKY3M7V892CLnbXhGHHXvxWQ77WBEHFqg",
+  "created_at": "2026-11-26T01:46:51Z",
+  "reserve_usd_at_discovery": "0.001133809745",
+  "fdv_usd_at_discovery": "8.6190547909"
+ },
+ {
+  "pool": "6Zc5WpL1AuyctmSrchuaNXENVamWVuUmYJ3zksNsEjs8",
+  "name": "Zero / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DTSkmo3sCCKLCh91dJLiWCpwcKtK3yDBZMqZGSV1pump",
+  "created_at": "2026-11-26T01:30:12Z",
+  "reserve_usd_at_discovery": "0.000001379528029",
+  "fdv_usd_at_discovery": "28927.3279455112"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "P7p1Ex5Yj5Zt94FHvDd2Ku1FHpCiSrcpjHzBKnXSVAK",
+  "name": "ELONGIVING / SOL",
+  "venue": "pumpswap",
+  "base_token": "8buA8qeHPwnQT1ct1WCp6GdQzcV89ygs2gmrLLLKpump",
+  "created_at": "2026-11-27T22:09:37Z",
+  "reserve_usd_at_discovery": "1296.3478",
+  "fdv_usd_at_discovery": "1381.3497667923"
+ },
+ {
+  "pool": "3XxnLJzsDX9miPBNxqp4qSPQzZLrQnHUXPCrax4sEpVX",
+  "name": "HALFA / SOL",
+  "venue": "pumpswap",
+  "base_token": "D6e8HVrF9VaHy3ucNK5762aWL3grCMc1gtpRmrtSpump",
+  "created_at": "2026-11-27T22:08:20Z",
+  "reserve_usd_at_discovery": "1316.3148",
+  "fdv_usd_at_discovery": "1445.995558"
+ },
+ {
+  "pool": "AUoJ6A54tKH9zSoRKH1pB2FVhPjK19qSra8L3AHfYCCS",
+  "name": "PAIRING / SOL",
+  "venue": "pumpswap",
+  "base_token": "GVaUm3JTJuzA8rv8JBGBQK1BbF8ruiM2sRxwDGyMpump",
+  "created_at": "2026-11-27T22:07:20Z",
+  "reserve_usd_at_discovery": "1382.1093",
+  "fdv_usd_at_discovery": "1354.716657"
+ },
+ {
+  "pool": "FAW4krf9c8MVjZp87ftKBo7J8M8WL1Hsd71DiTRWEjri",
+  "name": "Sol / USDC",
+  "venue": "pumpswap",
+  "base_token": "Xb6V46U9hHHxiJnoAFxiEqEh59owzdt1ZL9q5zpVSoL",
+  "created_at": "2026-11-27T22:04:09Z",
+  "reserve_usd_at_discovery": "4991.4524",
+  "fdv_usd_at_discovery": "4630.7007216627"
+ },
+ {
+  "pool": "2GD1CA9eXSzSg6JwpbZP4mY53jEjZMuzF95vekMmfjem",
+  "name": "Hawking / SOL",
+  "venue": "pumpswap",
+  "base_token": "2emrTNWEXk3tuLfjDD6GgRmp1UF5BaDPjDi7kp6eM8u4",
+  "created_at": "2026-11-27T22:03:12Z",
+  "reserve_usd_at_discovery": "2003.2108",
+  "fdv_usd_at_discovery": "2117.0231588522"
+ },
+ {
+  "pool": "BYeApZQMVbACZpywnwRkX1AnUi8iUrJo939ewYNggNSh",
+  "name": "JIMKU / SOL",
+  "venue": "pumpswap",
+  "base_token": "5DnSq6HbnKAELwSP8Gtd5UsYNNaZAwQzgkwioHmtpump",
+  "created_at": "2026-11-27T22:00:02Z",
+  "reserve_usd_at_discovery": "1248.9857",
+  "fdv_usd_at_discovery": "1085.0696781106"
+ }
+]

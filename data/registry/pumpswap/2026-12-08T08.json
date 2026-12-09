@@ -1,0 +1,74 @@
+[
+ {
+  "pool": "6WQFGrcFyXXT5GTGb2XYSwKoCssGoqYLp5eo4K4qxoEJ",
+  "name": "FMUSK / SOL",
+  "venue": "pumpswap",
+  "base_token": "CzYjbdeUhra9HDVBMWVDwCKfX6p9RDd1HU9d5hmbHD8N",
+  "created_at": "2026-12-08T08:04:06Z",
+  "reserve_usd_at_discovery": "0.00000086847235856394",
+  "fdv_usd_at_discovery": "9322.388266"
+ },
+ {
+  "pool": "ApA6ZD9mJ7Qnv3TpCnp5F8wSLzB6U2ASmVbWQQWJGffR",
+  "name": "\u5e73\u5b89\u5e78\u798f / SOL",
+  "venue": "pumpswap",
+  "base_token": "7Yampa2VBb6PQJcKT1bVxEF9trgExFjBwBH8SV6ZwGYh",
+  "created_at": "2026-12-08T08:03:05Z",
+  "reserve_usd_at_discovery": "0.0000001937579639",
+  "fdv_usd_at_discovery": "10197.57572"
+ },
+ {
+  "pool": "EDyyhvuWqfhAD4NPaoWRS8CzXnXD8nmQGTL2Dtknqitc",
+  "name": "FMUSK / SOL",
+  "venue": "pumpswap",
+  "base_token": "5yNrkJCGMtWYxM3KLpeWRPKUPdHficr6tbH6bSQ7afp1",
+  "created_at": "2026-12-08T08:02:33Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "162.4758266148"
+ },
+ {
+  "pool": "4gWpXSEYEU2szt6gZnRKUkSDJgsYYgYorU3AjBGKbdEE",
+  "name": "OILCRAB / SOL",
+  "venue": "pumpswap",
+  "base_token": "4NdU6x5xFeyDYskq1hVCJqZrPEkmjUpXP1QtzxbSbonk",
+  "created_at": "2026-12-08T08:02:29Z",
+  "reserve_usd_at_discovery": "0.000485025831383829",
+  "fdv_usd_at_discovery": "59032.36435"
+ },
+ {
+  "pool": "49dYPy6J2eGfBVWis4sdQDp34cdhhYd71rwcquhS37KC",
+  "name": "MJ / SOL",
+  "venue": "pumpswap",
+  "base_token": "6nUYhFqErWt8ULAZKhhjVPVCm46a2Bm8E8m6o6GVWNE8",
+  "created_at": "2026-12-08T08:01:47Z",
+  "reserve_usd_at_discovery": "0.001202679272",
+  "fdv_usd_at_discovery": "4574.373744"
+ },
+ {
+  "pool": "9FAxCBd1XmEh8Vfx2Tk9DyHeHN2FqvzFT5gNrnJZZ9PU",
+  "name": "SHITPEPE / SOL",
+  "venue": "pumpswap",
+  "base_token": "5u2RtzdYHbZfjFtZn41HwSN97LS8DohcgJx6U1uhpump",
+  "created_at": "2026-12-08T08:01:17Z",
+  "reserve_usd_at_discovery": "4.4569",
+  "fdv_usd_at_discovery": "2.262827014"
+ },
+ {
+  "pool": "Ca4JmRoDMguT8o69YRbrDP7RLUTUi9NH78ZzXJc3mm9q",
+  "name": "ALM / SOL",
+  "venue": "pumpswap",
+  "base_token": "C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump",
+  "created_at": "2026-12-08T08:01:13Z",
+  "reserve_usd_at_discovery": "1297.0956",
+  "fdv_usd_at_discovery": "1201.9908182992"
+ },
+ {
+  "pool": "4t94yFzTPgcwzpn6PKZRESAEwrATxczAbArvtSpusa6j",
+  "name": "JYPA / USDT",
+  "venue": "pumpswap",
+  "base_token": "85CeshXcThMi3CNvDn2H6PPuQPNN7hHEGZ93jrsXcjdD",
+  "created_at": "2026-12-08T08:00:03Z",
+  "reserve_usd_at_discovery": "37.9402",
+  "fdv_usd_at_discovery": "302057.3927"
+ }
+]

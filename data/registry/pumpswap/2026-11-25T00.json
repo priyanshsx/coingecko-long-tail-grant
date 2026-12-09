@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "B6UE1U4u8Sf7hMPwkmT4tvxxz1JzVFsKgWEwuFTNRK9t",
+  "name": "WIKI / SOL",
+  "venue": "pumpswap",
+  "base_token": "E2MJUFBMaTH7j21P2HncB96erJ4dM3FPL2W6i8Dpump",
+  "created_at": "2026-11-25T00:14:30Z",
+  "reserve_usd_at_discovery": "2262.3034",
+  "fdv_usd_at_discovery": "1952.3189986894"
+ },
+ {
+  "pool": "2ZMueWQzH7iM7pRmM8ivYMgyntfBxyAKd9CmJ9esbWGz",
+  "name": "BTC / BTC",
+  "venue": "pumpswap",
+  "base_token": "5RhTigT5wDBPj6XVMLHwQwB4HYm8DxuMbCmGcAiQpump",
+  "created_at": "2026-11-25T00:13:34Z",
+  "reserve_usd_at_discovery": "14564.1024",
+  "fdv_usd_at_discovery": "31052.109978847"
+ },
+ {
+  "pool": "5D1cDQFC8SYPHmok1jsdq6JSCz9J19NWCvR4exKe46EG",
+  "name": "TELEDROID / SOL",
+  "venue": "pumpswap",
+  "base_token": "Ea7ADHtZdQVre2mTBbN9Ps3TBraR6n5GUamGF9Ftpump",
+  "created_at": "2026-11-25T00:12:57Z",
+  "reserve_usd_at_discovery": "2647.1972",
+  "fdv_usd_at_discovery": "2864.7684391311"
+ },
+ {
+  "pool": "3xGFZpmpyXomLAoy5PuyiHJnFTGfeEakpn9SHx5NsLAG",
+  "name": "TENEX / SOL",
+  "venue": "pumpswap",
+  "base_token": "GpCiqGaWm9Lk98r8iFr5W32dkFMVq8suBRDdkfqbpump",
+  "created_at": "2026-11-25T00:06:50Z",
+  "reserve_usd_at_discovery": "7375.621",
+  "fdv_usd_at_discovery": "15100.8262206067"
+ },
+ {
+  "pool": "Cn1LgxYCkgWfW9Xezzrgk7ZwNZKr67mqnSWb4giSABMd",
+  "name": "GG / SOL",
+  "venue": "pumpswap",
+  "base_token": "ApnoY8DtJrZuVtp3TTasyzfqYHe7Mf3qQkvbBjx6pump",
+  "created_at": "2026-11-25T00:06:36Z",
+  "reserve_usd_at_discovery": "198.9048",
+  "fdv_usd_at_discovery": "91.03777444"
+ }
+]

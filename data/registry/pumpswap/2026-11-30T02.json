@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "Ebo6D4W9P4zbsiLjx5iG92upxSue4NrvftRUgJuy4Wdv",
+  "name": "TikTok / SOL",
+  "venue": "pumpswap",
+  "base_token": "2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK",
+  "created_at": "2026-11-30T02:08:25Z",
+  "reserve_usd_at_discovery": "2502.3739",
+  "fdv_usd_at_discovery": "2298.6812373289"
+ },
+ {
+  "pool": "zpZDNqwkMS1a29xKDPQ1vcTNdx1s5vMnUdNxu51cLFX",
+  "name": "BULLISHCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "BzJNtYn1xuGE4FBuZvvDJnYL4ks8X77X6pByHC3Tpump",
+  "created_at": "2026-11-30T02:03:38Z",
+  "reserve_usd_at_discovery": "1138.4863",
+  "fdv_usd_at_discovery": "1024.3425039782"
+ },
+ {
+  "pool": "HJTQf1eBNg5XoJ8UVdWz55wKsGuPi6ZqZXeCYrFz7X3e",
+  "name": "ELF / SOL",
+  "venue": "pumpswap",
+  "base_token": "3Ua7gFgKKLUNZy7rKeMXECRvHVVkJTjKS8kdiwp6pump",
+  "created_at": "2026-11-30T02:03:14Z",
+  "reserve_usd_at_discovery": "1319.045",
+  "fdv_usd_at_discovery": "1264.4053320804"
+ }
+]

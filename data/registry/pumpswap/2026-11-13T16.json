@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "3FLqdg2ERirnHS9TD2sJzx8AQUoqpn6b8yF9HKf5VAo8",
+  "name": "SI / SOL",
+  "venue": "pumpswap",
+  "base_token": "4Y8hiUura5Vmq6xTE8BbUB5UEnjvvNfaBTcj295Ypump",
+  "created_at": "2026-11-13T16:23:38Z",
+  "reserve_usd_at_discovery": "1898.1696",
+  "fdv_usd_at_discovery": "1644.5000538962"
+ },
+ {
+  "pool": "2jKnadK9FR24jiAwRofVs7UHvbGaHZ99Y1Xugkb9mRAo",
+  "name": "MILO / SOL",
+  "venue": "pumpswap",
+  "base_token": "FqmHVSWGmgPHCXQvBSeE82kxMJgS8fBHyiUkJvWopump",
+  "created_at": "2026-11-13T16:20:35Z",
+  "reserve_usd_at_discovery": "1765.9679",
+  "fdv_usd_at_discovery": "1531.0293087894"
+ },
+ {
+  "pool": "A65EhvQiXXv3gAua6QJdJdtmQsJJHsfJyRFvF8Q91v2v",
+  "name": "TipTag / SOL",
+  "venue": "pumpswap",
+  "base_token": "BHYjvx6vLH88CiWHkFBZ1D7V8JsUiCGxoLZgMdqgpump",
+  "created_at": "2026-11-13T16:18:36Z",
+  "reserve_usd_at_discovery": "1166.1774",
+  "fdv_usd_at_discovery": "1321.2186931402"
+ },
+ {
+  "pool": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14",
+  "name": "PEARL / SOL",
+  "venue": "pumpswap",
+  "base_token": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
+  "created_at": "2026-11-13T16:07:33Z",
+  "reserve_usd_at_discovery": "7017.2251",
+  "fdv_usd_at_discovery": "13712.2727353843"
+ }
+]

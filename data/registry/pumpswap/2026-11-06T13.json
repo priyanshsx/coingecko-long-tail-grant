@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "FX9efJdQ98X2xM1PzzAHbduP3wFgs48QH6Rg4DcKA3Db",
+  "name": "POMBERT / SOL",
+  "venue": "pumpswap",
+  "base_token": "2D88NTW3ND7gGYRXpZvsD9jkYn9yN3Qm8CVyprHLpump",
+  "created_at": "2026-11-06T13:31:11Z",
+  "reserve_usd_at_discovery": "1225.2037",
+  "fdv_usd_at_discovery": "1170.0685836654"
+ },
+ {
+  "pool": "GWc8HL8vCGMnmg3n9pC4tmWafYiWpuoxvKrrhzDVZyJf",
+  "name": "LABS / SOL",
+  "venue": "pumpswap",
+  "base_token": "4FHEBKNYy6BZ1QFMKj1xL8HDTM12rdXLRYw8DgiCUnQn",
+  "created_at": "2026-11-06T13:25:27Z",
+  "reserve_usd_at_discovery": "1390.6534",
+  "fdv_usd_at_discovery": "1341.2874936071"
+ },
+ {
+  "pool": "Cxg1G8vPbFcdvDfFKSDDjXM7VJuS83JnEMnqVwdFjfqu",
+  "name": "GM / SOL",
+  "venue": "pumpswap",
+  "base_token": "B7tXcd782qYKZiZk3HNu6nDzsYLto8hr23rLUKBCpump",
+  "created_at": "2026-11-06T13:05:02Z",
+  "reserve_usd_at_discovery": "1605.0827",
+  "fdv_usd_at_discovery": "1362.6692774334"
+ }
+]

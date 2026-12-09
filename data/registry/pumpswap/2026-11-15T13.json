@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "Ds9LtiQXKSobWexRtL9hD9XhYfEt2fRQUges8SY1DRVV",
+  "name": "DYC / TTWO",
+  "venue": "pumpswap",
+  "base_token": "Bqi6MPNQYR1DchXBkxZT2RD3uY7DauXwFwtjB3Zbpump",
+  "created_at": "2026-11-15T13:17:00Z",
+  "reserve_usd_at_discovery": "3645.5714",
+  "fdv_usd_at_discovery": "3020.0658505066"
+ },
+ {
+  "pool": "5uTjMmo26rjKPeo9x4vy76uMyax2h2Uo4cd2KhtGFPNg",
+  "name": "hermano / SOL",
+  "venue": "pumpswap",
+  "base_token": "7eM3RsKhCCgBTVFeCrbHTtKuuSYewKbp4oUQWzavpump",
+  "created_at": "2026-11-15T13:06:16Z",
+  "reserve_usd_at_discovery": "1407.7662",
+  "fdv_usd_at_discovery": "1310.646472"
+ },
+ {
+  "pool": "GZ6QCh2xAkxKKNEfvak9bmbyCSu3pJXw6NJjqLPr8wdz",
+  "name": "pls / SOL",
+  "venue": "pumpswap",
+  "base_token": "3Ev32Ns2fkfEppgYnskq6rDL5TfXfjhtEXWkPz2Vpump",
+  "created_at": "2026-11-15T13:00:40Z",
+  "reserve_usd_at_discovery": "1240.8407",
+  "fdv_usd_at_discovery": "1391.99689"
+ }
+]

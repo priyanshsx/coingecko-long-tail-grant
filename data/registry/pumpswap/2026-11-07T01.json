@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "EUtUEojisBNVxgEe3xCZwAHgfsJsygdjoszdrrWeTq3h",
+  "name": "WOFI / SOL",
+  "venue": "pumpswap",
+  "base_token": "CsLURQNNnX5o1LjQskUpfaXc7DuFyd111n2x2CCmpump",
+  "created_at": "2026-11-07T01:30:03Z",
+  "reserve_usd_at_discovery": "1265.5125",
+  "fdv_usd_at_discovery": "1133.7325012848"
+ },
+ {
+  "pool": "7xfY46cX3iERduX2denyAM4PLxpQeCouVCaZ9N3gYh76",
+  "name": "scamsem / PUMP",
+  "venue": "pumpswap",
+  "base_token": "41WpXn15fxQXEGhiKnkqHcoJn14tNXXgmymLKE57pump",
+  "created_at": "2026-11-07T01:10:26Z",
+  "reserve_usd_at_discovery": "6253.6012",
+  "fdv_usd_at_discovery": "8283.1669071886"
+ },
+ {
+  "pool": "4W4xgE3r89iMRXwfoCwqS2TwCz8o7vZQ4k15qGxzGV49",
+  "name": "CALL / SOL",
+  "venue": "pumpswap",
+  "base_token": "7tAjeX7mNQg2jsJkDH1ePwVNBG5J9xKoys2CMZdfpump",
+  "created_at": "2026-11-07T01:10:08Z",
+  "reserve_usd_at_discovery": "1533.7228",
+  "fdv_usd_at_discovery": "1225.162879"
+ }
+]

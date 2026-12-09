@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "ErFWfGpuGzzhpXGoeUHP5K6FJsrouwermTyYLn9k9V1V",
+  "name": "FIGHT / SOL",
+  "venue": "pumpswap",
+  "base_token": "7cvxx7DZaQrxU2xuK6J9YS7FDrePom3tvJd1qSgupump",
+  "created_at": "2026-12-01T04:07:35Z",
+  "reserve_usd_at_discovery": "1337.278",
+  "fdv_usd_at_discovery": "1416.38368"
+ },
+ {
+  "pool": "EmUefrwEVzxVfWpojYpGB4L1een6XTMsdgrxt5B1f3xu",
+  "name": "CI / SOL",
+  "venue": "pumpswap",
+  "base_token": "5cj5c1ctRY3J5YGYXA5L3gEzf2RCujxB5a6WQxDcpump",
+  "created_at": "2026-12-01T04:02:02Z",
+  "reserve_usd_at_discovery": "1248.9117",
+  "fdv_usd_at_discovery": "1168.2139579726"
+ }
+]

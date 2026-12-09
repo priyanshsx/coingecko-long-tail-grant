@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "EmH4KxUgTKFZZYaV11fyQQKfWEWwCazFu3cKsTytNZDF",
+  "name": "Harlod / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "54Y8m6knQZS9AofXJNaHf7C5xK317xQmhY4j48AaHnWs",
+  "created_at": "2026-12-06T09:03:51Z",
+  "reserve_usd_at_discovery": "0.0000567591018",
+  "fdv_usd_at_discovery": "15113.2064293976"
+ },
+ {
+  "pool": "HUtUi9tnUSMAqDM55TNSmF22nfFUg3mbGD3gp1XkawdG",
+  "name": "\u30af\u30de / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BdGSCcs5qSWMR7vURY1rJTwAQtmVwngCDFeBw9PD7WRS",
+  "created_at": "2026-12-06T09:03:40Z",
+  "reserve_usd_at_discovery": "0.0181",
+  "fdv_usd_at_discovery": "368.3760095214"
+ },
+ {
+  "pool": "C25HB37c1syebwr7hLquoUruEN39mFLgo3mmzJydDxff",
+  "name": "CLOAK / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FaFHY1ehQ3uAACqXphatEMennbsjW6FSaRLVmtYfYHAj",
+  "created_at": "2026-12-06T09:03:23Z",
+  "reserve_usd_at_discovery": "0.0121",
+  "fdv_usd_at_discovery": "222.9683985884"
+ }
+]

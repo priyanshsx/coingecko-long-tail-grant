@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "AYdrtzNCd7vp5PSHFrEXFySCahkjPWkZjTdqLdMt1iv",
+  "name": "DUSD / ETH2",
+  "venue": "meteora-damm-v2",
+  "base_token": "B8RHrVBxSjBGKqAbn1tXo6CWjvt5jFkkqjbCZtuDpump",
+  "created_at": "2026-11-27T22:11:39Z",
+  "reserve_usd_at_discovery": "341.028",
+  "fdv_usd_at_discovery": "107870.092780274"
+ }
+]

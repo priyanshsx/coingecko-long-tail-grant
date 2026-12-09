@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "GoK44hMZsBp5CUW5PLV1qjkcaPbKvqUQFqxpHcHn5vnd",
+  "name": "Jose / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5NRzuqfyd4r7dHHKDpMY9HdGM2BMgSQhcZAbXTcfLoat",
+  "created_at": "2026-11-07T18:54:30Z",
+  "reserve_usd_at_discovery": "3.028",
+  "fdv_usd_at_discovery": "3738.5473748186"
+ },
+ {
+  "pool": "DPsTQzyc225z4zU5joxSgqsTH2dzpenKfG2fHMwkPJCB",
+  "name": "BTC / wXRP",
+  "venue": "meteora-damm-v2",
+  "base_token": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+  "created_at": "2026-11-07T18:07:34Z",
+  "reserve_usd_at_discovery": "3.8137",
+  "fdv_usd_at_discovery": "1468256.703"
+ }
+]

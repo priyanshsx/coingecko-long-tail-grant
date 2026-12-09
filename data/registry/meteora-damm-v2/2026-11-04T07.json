@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "EKosy1L97LZFirJWc1TsjMNH9Es4zKR9q7FB4WCmUZYC",
+  "name": "Anakin / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5gGh5uXR6QWAVAKLsZeFHK7sTFe6dUYVC4rHCVwQsEFP",
+  "created_at": "2026-11-04T07:54:51Z",
+  "reserve_usd_at_discovery": "0.4214",
+  "fdv_usd_at_discovery": "0.212213477"
+ },
+ {
+  "pool": "GZ1FTquBLS2tbPQGAmXDSpB2Y7Cx3nJoF7SmgHbsJDce",
+  "name": "Dacity / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "F3szc9BkWc919444rDDMkqqaF5vQWHz2c8rASBbvMYkq",
+  "created_at": "2026-11-04T07:47:57Z",
+  "reserve_usd_at_discovery": "0.3913",
+  "fdv_usd_at_discovery": "0.208069592"
+ },
+ {
+  "pool": "HH1Tag6ExCsjGncJyjTBVrvZFSZrHz25Qrs4M27xJojp",
+  "name": "RAM / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EartG67e5yTjUPUh2dqVvNZ6Xoj3d8qWDhDkeySx4vU9",
+  "created_at": "2026-11-04T07:29:13Z",
+  "reserve_usd_at_discovery": "0.5578",
+  "fdv_usd_at_discovery": "0.2842751531"
+ },
+ {
+  "pool": "AjJobotzjvcAjLGZWhPsDYWmF3ek9Gb9Zufgqwf2eDN2",
+  "name": "RAM / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyyPN8LpFYzxLTvSGsuWnBcGYdSLb43vpi3T785ARoXS",
+  "created_at": "2026-11-04T07:26:46Z",
+  "reserve_usd_at_discovery": "0.58",
+  "fdv_usd_at_discovery": "0.2927343245"
+ }
+]

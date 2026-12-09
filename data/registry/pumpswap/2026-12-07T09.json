@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "cYE5Arkm5mhp8dtf99geUG9ECm5t3zEwT2ixvp6nmhN",
+  "name": "RPOW / SOL",
+  "venue": "pumpswap",
+  "base_token": "GTMT8oQPWdVmCdobbxyy7uzhynKePqftxMLA859KNDQ6",
+  "created_at": "2026-12-07T09:02:03Z",
+  "reserve_usd_at_discovery": "0.0179",
+  "fdv_usd_at_discovery": "1228626513.73834"
+ },
+ {
+  "pool": "crgypHW5p4JTXfUfafP1wUKo8KaL53HveRQG5NHQ6Uq",
+  "name": "RWD / SOL",
+  "venue": "pumpswap",
+  "base_token": "7zdudxbRg7WGTGUhL7hTLKwPGoiSoH7jrKU1m4atpump",
+  "created_at": "2026-12-07T09:01:44Z",
+  "reserve_usd_at_discovery": "0.6191",
+  "fdv_usd_at_discovery": "0.3113950121"
+ },
+ {
+  "pool": "6UCNgvsrx7AqWfJtQjLnJxBaxa3hPto6yraHgjuUhscQ",
+  "name": "NEX Ai / SOL",
+  "venue": "pumpswap",
+  "base_token": "D9RK6L5Zkp6UeHCsu2yHrXJxTcnpXvRpM98FNJsMtNAG",
+  "created_at": "2026-12-07T09:00:40Z",
+  "reserve_usd_at_discovery": "0.000000870513095354345",
+  "fdv_usd_at_discovery": "3.0857957522"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "TLywsnisoRebuDASExEA6yULocPp52kJMeKAqTMUC1L",
+  "name": "Spud / SOL",
+  "venue": "pumpswap",
+  "base_token": "GE7RugdZTJ3srM6NVpeJ98D3Gee7jLjixrc2R5MSpump",
+  "created_at": "2026-11-29T22:13:58Z",
+  "reserve_usd_at_discovery": "1661.0579",
+  "fdv_usd_at_discovery": "1257.770327"
+ },
+ {
+  "pool": "GM3G3ZVq4u9jw5zbRjZKBXR5vYxFhaJtEnwvdHp1j7L7",
+  "name": "DOOM / SOL",
+  "venue": "pumpswap",
+  "base_token": "GyVMxY3oQBubkN6uKiyjZeNsCC5knUYVuzQx8Bkxpump",
+  "created_at": "2026-11-29T22:12:58Z",
+  "reserve_usd_at_discovery": "4753.7615",
+  "fdv_usd_at_discovery": "7641.420133941"
+ },
+ {
+  "pool": "7YN3z737qww46vWt98LhnUwaM4djmgUHKwrinkvJ53y2",
+  "name": "Herd / SOL",
+  "venue": "pumpswap",
+  "base_token": "8rXvcENfiKcMUyf9d661HY2EXBNjco7eqsSjcmKNpump",
+  "created_at": "2026-11-29T22:05:57Z",
+  "reserve_usd_at_discovery": "1179.2803",
+  "fdv_usd_at_discovery": "1050.010517"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "FDU3uATJTZQY2LiowiZt58cUmxjHXRyLzU4RcLdHK9wb",
+  "name": "GOTF / SOL",
+  "venue": "pumpswap",
+  "base_token": "91Nahzz8NX1p9dc466RF5me5Q1LGDfY4KjBbyrnmpump",
+  "created_at": "2026-11-26T05:08:10Z",
+  "reserve_usd_at_discovery": "1235.6741",
+  "fdv_usd_at_discovery": "1273.9035345108"
+ },
+ {
+  "pool": "3HZez3ezzSDTZaT12pqMZwii8Ury9rknjQumsJQYwYt7",
+  "name": "Elonmas / SOL",
+  "venue": "pumpswap",
+  "base_token": "6B5X3keXJ4J8LLvswa2mbqMhrRDbt85Jo88sbB6apump",
+  "created_at": "2026-11-26T05:03:46Z",
+  "reserve_usd_at_discovery": "12606.8171",
+  "fdv_usd_at_discovery": "28998.6748458052"
+ }
+]

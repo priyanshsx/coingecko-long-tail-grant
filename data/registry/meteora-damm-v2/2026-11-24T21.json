@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "67HADxQvUdP3X66NJouLrUEzrvHeTuusiJCCpKWE5qDR",
+  "name": "MSTR / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz",
+  "created_at": "2026-11-24T21:46:41Z",
+  "reserve_usd_at_discovery": "1177.8196",
+  "fdv_usd_at_discovery": "462213.796344255"
+ },
+ {
+  "pool": "HA2h5F9rMGwv52wiy6baS7hhC6h5W6zALzoQkHhPJWwY",
+  "name": "Circuit / CHRISTMAS",
+  "venue": "meteora-damm-v2",
+  "base_token": "HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+  "created_at": "2026-11-24T21:40:00Z",
+  "reserve_usd_at_discovery": "59.237",
+  "fdv_usd_at_discovery": "55457.4094947655"
+ },
+ {
+  "pool": "EWZK335uYXDQUTeYKRLWe8yT4LkZEDfCz4U9SwVvrwVE",
+  "name": "CSR / HELIA",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-24T21:19:04Z",
+  "reserve_usd_at_discovery": "2.3678",
+  "fdv_usd_at_discovery": "35137.8808"
+ },
+ {
+  "pool": "68gXELdiQa7KfVBycXMAtQD6rZJ3vCAZ1TVwWGioHhUd",
+  "name": "CROWD / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "9yx6MbYQvdsyvRL5uNQydN1R7Bc6juhozQZcvZAoHat9",
+  "created_at": "2026-11-24T21:14:35Z",
+  "reserve_usd_at_discovery": "1.0812",
+  "fdv_usd_at_discovery": "0.5761582825"
+ },
+ {
+  "pool": "8Xa5UcW3LQZgpv1wLEbngmLfa8z41MBEGSXK8uRLusYK",
+  "name": "GAS / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "EbzFkGNV1wv2YU9ax3EwBHC3Bz67GmqnA647QcEhDUSD",
+  "created_at": "2026-11-24T21:00:09Z",
+  "reserve_usd_at_discovery": "457.7568",
+  "fdv_usd_at_discovery": "13026.70916"
+ }
+]

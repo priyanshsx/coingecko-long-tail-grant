@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "5Z3xUHer9mh4RveSBYQBmCDX9u1vT8Q9Vb2FygoXrTyh",
+  "name": "Angel / SOL",
+  "venue": "pumpswap",
+  "base_token": "G5cNUy9dmcrhMX8HT26upogz6o8PsoTBAnZbrHnxpump",
+  "created_at": "2026-11-14T13:26:07Z",
+  "reserve_usd_at_discovery": "1332.9341",
+  "fdv_usd_at_discovery": "1396.372200892"
+ },
+ {
+  "pool": "2z6DSt8VxZRY5Nxm9jjrHx82ibXbKfGAcNNLeRnVLoWS",
+  "name": "WKC / SOL",
+  "venue": "pumpswap",
+  "base_token": "AnipbUNHMHiBWk395s8ECeVR9hi9eKupLzQJjYdNpump",
+  "created_at": "2026-11-14T13:23:27Z",
+  "reserve_usd_at_discovery": "2688.5709",
+  "fdv_usd_at_discovery": "3853.852776"
+ },
+ {
+  "pool": "5SNKhJXNTCWQZP1JzDNfgkpegYCoHJ3coMz8mywCDUpT",
+  "name": "GTA$ / SOL",
+  "venue": "pumpswap",
+  "base_token": "GtAUtApvLbYu3xwowergGfcFXy3JiWyBHJjY6k1dCash",
+  "created_at": "2026-11-14T13:22:10Z",
+  "reserve_usd_at_discovery": "1308.7321",
+  "fdv_usd_at_discovery": "1548.504608"
+ }
+]

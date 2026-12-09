@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "jqdkWh9Bz3PMTCCeBfAmJ5hWG9KMg191uFvkJuBpGGJ",
+  "name": "DUVAL / SOL",
+  "venue": "pumpswap",
+  "base_token": "A4gVFNgUiknUhf7Vb1AANthYRS6r1pwfzKKJ9P7vpump",
+  "created_at": "2026-11-24T10:13:17Z",
+  "reserve_usd_at_discovery": "1773.0882",
+  "fdv_usd_at_discovery": "1686.0585923113"
+ },
+ {
+  "pool": "rRxRNjG3LJvFRbY17k27DzqBkwTtVaYT3K9mmsX3NKP",
+  "name": "BLACKBALLED / SOL",
+  "venue": "pumpswap",
+  "base_token": "FvcUtkcpCVfKLANAuTbRYtnpM5wzBYLkx1zL84Qrpump",
+  "created_at": "2026-11-24T10:13:03Z",
+  "reserve_usd_at_discovery": "1530.8662",
+  "fdv_usd_at_discovery": "1531.4239704224"
+ },
+ {
+  "pool": "CSvKMfrQ2TedEZEDpFSoHbGqxNb1A3w5o2vVM6Y5eoQ5",
+  "name": "DUVAL / SOL",
+  "venue": "pumpswap",
+  "base_token": "7fmD1p3jzva28EPP9bPqbDoxZGj5j398yJoE3EVypump",
+  "created_at": "2026-11-24T10:11:57Z",
+  "reserve_usd_at_discovery": "5294.6402",
+  "fdv_usd_at_discovery": "6348.3583234807"
+ },
+ {
+  "pool": "3mL1rNJnZuXZLdXiM8Z9AgMroamNpsNfoze4bSBpYNxR",
+  "name": "JENSEN / SOL",
+  "venue": "pumpswap",
+  "base_token": "guP2tcTJz7NH6RS5WjDPRtZf5sdNyqoaMjNhVabpump",
+  "created_at": "2026-11-24T10:10:37Z",
+  "reserve_usd_at_discovery": "1370.5902",
+  "fdv_usd_at_discovery": "1395.9888322994"
+ },
+ {
+  "pool": "BNpzmHBDKBSQB4oXSQw31DtEJm7EdXBvBAv5fKysro4Z",
+  "name": "GOTF / SOL",
+  "venue": "pumpswap",
+  "base_token": "S9X15M5DnsKoMowaD17nFnHU4Lu2ZGiBNktgFhcpump",
+  "created_at": "2026-11-24T10:10:06Z",
+  "reserve_usd_at_discovery": "1596.6101",
+  "fdv_usd_at_discovery": "1624.4197996978"
+ }
+]

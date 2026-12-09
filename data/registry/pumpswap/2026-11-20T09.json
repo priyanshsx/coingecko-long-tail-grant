@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "8kk71vnCUv6XeeDGEjNUEQ4XH8GEF97SnQvkQWsJjyhU",
+  "name": "BRUVIMEME / SOL",
+  "venue": "pumpswap",
+  "base_token": "39zwqaSwcYbbmTvYexdWJKmECcjzdWoohTshSFJ4pump",
+  "created_at": "2026-11-20T09:21:39Z",
+  "reserve_usd_at_discovery": "175.4033",
+  "fdv_usd_at_discovery": "1784.6972032"
+ },
+ {
+  "pool": "FJbWg11YL6St6dx4cQKorcUQpAgxyweNStcxrntqesZY",
+  "name": "57651 / SKR",
+  "venue": "pumpswap",
+  "base_token": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+  "created_at": "2026-11-20T09:15:38Z",
+  "reserve_usd_at_discovery": "1.3388",
+  "fdv_usd_at_discovery": "3578181.75137724"
+ }
+]

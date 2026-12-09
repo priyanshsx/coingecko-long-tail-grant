@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "6r4kahs58GJZreGkn3ewtodYBY7LmRKzYqjgFsft6LmN",
+  "name": "Miner / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5jKCqUMX6DHpCyZRf1b6HTJmKee3tNNM89kMDQ4nybRK",
+  "created_at": "2026-11-30T06:35:47Z",
+  "reserve_usd_at_discovery": "3.2557",
+  "fdv_usd_at_discovery": "5.5278052858"
+ },
+ {
+  "pool": "E5aaTHGvtMGea9BW3qNieUMzQG18GB2tm3mPcpgGgUbM",
+  "name": "PUMPMAS / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Dc2STHWuTSfyC2y9qah8K4944f6wVML8w3kEpgrceTAq",
+  "created_at": "2026-11-30T06:15:41Z",
+  "reserve_usd_at_discovery": "0.00000142219610720059",
+  "fdv_usd_at_discovery": "41.39916698"
+ },
+ {
+  "pool": "96cmbZyWTv12mhH4fjoTXWAeuwEScRSbPPm4h2m5wp9J",
+  "name": "Ovus / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BQPS6U8ZRfbqo77MArFVSgKGnaDMWPgtWsCpnKq24i2F",
+  "created_at": "2026-11-30T06:09:02Z",
+  "reserve_usd_at_discovery": "25.7915",
+  "fdv_usd_at_discovery": "23.3333939325"
+ },
+ {
+  "pool": "6sREk7hnT876nca5g4Ukh4tT4WE5f8tpdPGurKBDvv8W",
+  "name": "BTC2 / Rings",
+  "venue": "meteora-damm-v2",
+  "base_token": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
+  "created_at": "2026-11-30T06:08:38Z",
+  "reserve_usd_at_discovery": "137.5626",
+  "fdv_usd_at_discovery": "36961.967322"
+ },
+ {
+  "pool": "CSQ5byb17KKxeTHqdk7zXcrcBcsqFwpKTM4RopuKCVvH",
+  "name": "JLP / ONYC",
+  "venue": "meteora-damm-v2",
+  "base_token": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+  "created_at": "2026-11-30T06:04:36Z",
+  "reserve_usd_at_discovery": "41.9227",
+  "fdv_usd_at_discovery": "597914525.48387"
+ }
+]

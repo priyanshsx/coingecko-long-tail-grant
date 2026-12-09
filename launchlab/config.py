@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 CACHE_DIR = DATA_DIR / "cache"            # raw API responses, git-ignored
+REGISTRY_DIR = DATA_DIR / "registry"      # which pools were sampled, per launch hour
 OUTPUT_DIR = DATA_DIR / "processed"       # published outputs, committed
 #--------------------------------------------------------------#
 
@@ -34,15 +35,23 @@ VENUES = {
 
 # Cohorts: one cohort = one venue x one UTC launch day
 COHORT_DAYS = 35          # launch days covered, counting back from yesterday
-POOLS_PER_DAY = 20        # pools sampled per venue per launch day
-DAY_SLICES = 4            # the day is sampled in 4 six-hour slices, so the
-                          # sample isn't bunched at one time of day
+POOLS_PER_DAY = 24        # pools sampled per venue per launch day
+DAY_SLICES = 24           # the day is sampled hour by hour, so the sample
+                          # covers every hour, not one busy stretch
 #--------------------------------------------------------------#
 
 # Measurement
 CHECKPOINTS = [1, 7, 15, 30]          # days after launch we report on
 HORIZON_DAYS = 30                     # nothing is measured beyond day 30
 PULL_WINDOWS_MIN = {"1h": 60, "24h": 1440}
+
+# Activity. Dead pools still see dust trades from bots (fractions of a cent),
+# so "any trade" is not a useful sign of life. A pool counts as active on a
+# day only if that day's trading volume clears a threshold. The summary also
+# reports the other thresholds, so the finding can be checked for sensitivity.
+ACTIVE_DAY_VOLUME_USD = 500
+ACTIVE_SENSITIVITY_USD = [100, 500, 1000]
+MIN_CANDLE_VOLUME_USD = 1       # candles below this are dust, ignored for "last trade"
 #--------------------------------------------------------------#
 
 # Inspector thresholds

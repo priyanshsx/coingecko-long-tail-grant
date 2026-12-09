@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "64b346riXENjX1cjpReGy1mSoQz7GK75CppQp9nE7HWL",
+  "name": "QI / SOL",
+  "venue": "pumpswap",
+  "base_token": "6aCyaMpK8nrAk4gkQwrtBgYb982frBiaY5Qi4nLEpump",
+  "created_at": "2026-11-16T16:10:37Z",
+  "reserve_usd_at_discovery": "1226.8428",
+  "fdv_usd_at_discovery": "1168.8744571544"
+ },
+ {
+  "pool": "7fFmg8L7SywuxRgVtyXGnxYy6b1JgmSRHD7598TrWacW",
+  "name": "WAGMI / PUMP",
+  "venue": "pumpswap",
+  "base_token": "HekGWhw6s7r8bC5F3ieeaqfV9UDu2JQMkpJCYJ5rpump",
+  "created_at": "2026-11-16T16:03:46Z",
+  "reserve_usd_at_discovery": "2096.0379",
+  "fdv_usd_at_discovery": "2082.333586"
+ },
+ {
+  "pool": "BoaurHCi54XxzuiSR1M9QZq2vribUMG1PB5WqhBhBAac",
+  "name": "BTC / 57651",
+  "venue": "pumpswap",
+  "base_token": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+  "created_at": "2026-11-16T16:02:31Z",
+  "reserve_usd_at_discovery": "1.1522",
+  "fdv_usd_at_discovery": "1468259.077"
+ }
+]

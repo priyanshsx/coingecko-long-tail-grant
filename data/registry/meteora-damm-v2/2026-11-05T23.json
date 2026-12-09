@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "CyFTCsXNsWn7QDspxPpTPQDjEKKwcYsmJUbaDQvxKLBw",
+  "name": "FUSE3 / IFHC",
+  "venue": "meteora-damm-v2",
+  "base_token": "FUSE3in85PPWaA7BdRucpRyemH69nLQHdCU6NfwfWXqL",
+  "created_at": "2026-11-05T23:26:50Z",
+  "reserve_usd_at_discovery": "758.9153",
+  "fdv_usd_at_discovery": "296628.4676"
+ },
+ {
+  "pool": "14iV8YQsEnhU91TxDVX1rEpK89EvVoqDZRkqvg4wjjmt",
+  "name": "AFTERPRIME / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7XMNdnDoxD6xyVo7ZUgAVQZCejSaTpK8c6FXQiYoA6ea",
+  "created_at": "2026-11-05T23:26:08Z",
+  "reserve_usd_at_discovery": "409.7965",
+  "fdv_usd_at_discovery": "380.9907975"
+ },
+ {
+  "pool": "5kgzg3Tdk4KBxXHHg4ZmQTgH9wUSvEwqBorJY2HLyWxq",
+  "name": "IFHC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EJaknLSRiM3Xbd9oKEJ8X2ZxQ6AkiwC6RUwfE4suEVjv",
+  "created_at": "2026-11-05T23:17:07Z",
+  "reserve_usd_at_discovery": "15878.5366",
+  "fdv_usd_at_discovery": "45849.0257764033"
+ },
+ {
+  "pool": "5nee9Art77mxCKhysYfnbH5hu8XwTsQ8bxKRheJiGhbS",
+  "name": "IFHC / LPPP",
+  "venue": "meteora-damm-v2",
+  "base_token": "EJaknLSRiM3Xbd9oKEJ8X2ZxQ6AkiwC6RUwfE4suEVjv",
+  "created_at": "2026-11-05T23:17:00Z",
+  "reserve_usd_at_discovery": "376.8206",
+  "fdv_usd_at_discovery": "45577.9815356917"
+ }
+]

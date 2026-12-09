@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "7nCTKoeyyVr4NPNywGXVXc15929YJLUtmX1orWL191xB",
+  "name": "ANTISOCIAL / SOL",
+  "venue": "pumpswap",
+  "base_token": "CFM5FDz9NTucnkN45a6m1VDaKDtYYMn5DksFn17qpump",
+  "created_at": "2026-11-17T01:23:32Z",
+  "reserve_usd_at_discovery": "1257.2281",
+  "fdv_usd_at_discovery": "1615.237919"
+ },
+ {
+  "pool": "4929NCbAnhB3kh7X6SiaUZmGu8w7EfDExqMrdbf82AKy",
+  "name": "smowl / SOL",
+  "venue": "pumpswap",
+  "base_token": "2MWKEDN8MjYLgJ7E1FBmbVf2CaypWhaKQybPC9Rbpump",
+  "created_at": "2026-11-17T01:21:18Z",
+  "reserve_usd_at_discovery": "1186.5705",
+  "fdv_usd_at_discovery": "1146.8700038842"
+ },
+ {
+  "pool": "2f4pSzv5p93C32n8WCgA8SjDBpGC6hgJx8HKi1m8VcTT",
+  "name": "SPAX10R / SOL",
+  "venue": "pumpswap",
+  "base_token": "941dyEVrMt8uEmtABhXiJQ6yZSGqepumQZQwLYzpump",
+  "created_at": "2026-11-17T01:18:26Z",
+  "reserve_usd_at_discovery": "1582.5981",
+  "fdv_usd_at_discovery": "1478.9408780345"
+ }
+]

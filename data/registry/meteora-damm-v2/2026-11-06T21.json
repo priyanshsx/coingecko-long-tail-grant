@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "D2ifJ9MDxvjnH86g6DXa798kEkFPjPzDo79yYFuT4Yk6",
+  "name": "BREAK / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "BREAKLm9nsBW8M5ZTk52EUpwSC5cdCepdjUMSPnCxTgd",
+  "created_at": "2026-11-06T21:12:14Z",
+  "reserve_usd_at_discovery": "51.3893",
+  "fdv_usd_at_discovery": "22391.5245471229"
+ },
+ {
+  "pool": "2bqUw36hzPEWeZe5w7qo43JXo3xABwSMfNmWEwXC9rVq",
+  "name": "PRIVACY / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "DGuudmnJZ6yeFJTQEM1FgFeWB7dz2mo8sqjRqDWDfhLn",
+  "created_at": "2026-11-06T21:07:28Z",
+  "reserve_usd_at_discovery": "4.2502",
+  "fdv_usd_at_discovery": "41339.6837627697"
+ }
+]

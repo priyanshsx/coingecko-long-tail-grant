@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "21AxH4HwrqzRnUZgJkYpeo1tHj1E7vFoMMTYBPPu4soP",
+  "name": "JOB / MCDx",
+  "venue": "pumpswap",
+  "base_token": "9VhhPYW32vC5RJ1ksvmHUc5FkKNYUn2qqm6QXpMrpump",
+  "created_at": "2026-11-05T15:36:30Z",
+  "reserve_usd_at_discovery": "4495.5364",
+  "fdv_usd_at_discovery": "4167.0142726099"
+ },
+ {
+  "pool": "H1SUd6Dn7oyWG98yHXx1RgJcr3MkaHyZxW1BPLrnXra2",
+  "name": "RI / SOL",
+  "venue": "pumpswap",
+  "base_token": "44NqkcaxQTEhunUyhHPBzsPBRKsKQ7wr1YHmpyQGpump",
+  "created_at": "2026-11-05T15:28:51Z",
+  "reserve_usd_at_discovery": "1184.2766",
+  "fdv_usd_at_discovery": "1419.7841471257"
+ },
+ {
+  "pool": "9icJRrZeVFLonFyC5XJ9CJekdyirt2KvLSzQ9GMtahFD",
+  "name": "PAWKET / SOL",
+  "venue": "pumpswap",
+  "base_token": "ECNQSQA7Y5bnXzbotgv6XcG15c6jpJ6V2BFbYzJrpump",
+  "created_at": "2026-11-05T15:09:09Z",
+  "reserve_usd_at_discovery": "29731.885",
+  "fdv_usd_at_discovery": "189813.17228353"
+ },
+ {
+  "pool": "3jW1ykKqUTNgNUDGbrwXpvZKtMFf4pWytoTP3TeXhKBQ",
+  "name": "Rocco / TTWO",
+  "venue": "pumpswap",
+  "base_token": "HZbiEpF2oM658EpjNRRqxharz5L9Ddm8akpSH2R5pump",
+  "created_at": "2026-11-05T15:05:35Z",
+  "reserve_usd_at_discovery": "18511.2292",
+  "fdv_usd_at_discovery": "29867.4366070637"
+ },
+ {
+  "pool": "5n8V68fCaNTRQvaXzrmBryDe5jFLrgm65pFfsmia6Nro",
+  "name": "WEALTH / SOL",
+  "venue": "pumpswap",
+  "base_token": "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump",
+  "created_at": "2026-11-05T15:04:33Z",
+  "reserve_usd_at_discovery": "17954.9443",
+  "fdv_usd_at_discovery": "53268.9846558537"
+ },
+ {
+  "pool": "AswL3vGRG24m4iUB8ikMmPiJcfdf17NAUstsK1C7BqJN",
+  "name": "MCD / MCDx",
+  "venue": "pumpswap",
+  "base_token": "EhxkzrJ1XgvrrqkvJNZv1A3AXKtcTjhP7R7D1Sbxpump",
+  "created_at": "2026-11-05T15:01:21Z",
+  "reserve_usd_at_discovery": "3021.1",
+  "fdv_usd_at_discovery": "2387.1296206065"
+ }
+]

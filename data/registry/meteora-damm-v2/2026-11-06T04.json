@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "5nHC4FpH6qopR1HVoqTpPwMD6uNjV5XN9y8wtkVYU3Br",
+  "name": "OIF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "7V4U1jf2y4NScGs61tFLuGgNFq4uqtbTFKUL7EFNhxpr",
+  "created_at": "2026-11-06T04:36:10Z",
+  "reserve_usd_at_discovery": "176.3223",
+  "fdv_usd_at_discovery": "214.2993757"
+ }
+]

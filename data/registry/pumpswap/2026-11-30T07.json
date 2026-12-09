@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "EqcvKhtP7PCmCzA22fNCgdRvzMu7tQfq8sEAfPwGQSjc",
+  "name": "BINU / SOL",
+  "venue": "pumpswap",
+  "base_token": "J1pRqkQuQHjPwKUVaXi7y741dVpRjxh989a8EFHepump",
+  "created_at": "2026-11-30T07:09:06Z",
+  "reserve_usd_at_discovery": "4.7973",
+  "fdv_usd_at_discovery": "5.730007156"
+ },
+ {
+  "pool": "6v5QZmBTy2xCpHGvukM2n1DkpS7ivHpAidMu8C6CMsQc",
+  "name": "GTAVI / SOL",
+  "venue": "pumpswap",
+  "base_token": "B7D9ksXpUqyhE4vq52JQSAFCEDccSDby5gQPBaMRpump",
+  "created_at": "2026-11-30T07:06:53Z",
+  "reserve_usd_at_discovery": "1393.3",
+  "fdv_usd_at_discovery": "1332.3571842022"
+ }
+]

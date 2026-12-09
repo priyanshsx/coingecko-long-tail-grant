@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "6t2ojRgx18n6dckPUvaAWJpQy3VMa1CtFLSx8UZPuucQ",
+  "name": "USPR / SOL",
+  "venue": "pumpswap",
+  "base_token": "76Z4Fjgvk93EMSYPJLJMMGDhTynooLif3Az4vcN3pump",
+  "created_at": "2026-11-09T11:30:56Z",
+  "reserve_usd_at_discovery": "1186.1705",
+  "fdv_usd_at_discovery": "1317.5193133691"
+ },
+ {
+  "pool": "A5RPpvXjLCtyi79w7yzfmCZGe552TxNPmdK9gixskTxD",
+  "name": "VS / SOL",
+  "venue": "pumpswap",
+  "base_token": "B9ard9dyipfpzf2EWxVnREEaQBbZoiytFKZ6cwt2pump",
+  "created_at": "2026-11-09T11:18:32Z",
+  "reserve_usd_at_discovery": "2036.9653",
+  "fdv_usd_at_discovery": "2115.800013"
+ },
+ {
+  "pool": "CUqLFrUfvqijTrPTMCzXfoSodHhiGkSK4fvS9pNjCuD",
+  "name": "BANK / COINx",
+  "venue": "pumpswap",
+  "base_token": "5vF6GKASqDF5iNKAyEwbimhivXPW32bACEe4WXfapump",
+  "created_at": "2026-11-09T11:07:31Z",
+  "reserve_usd_at_discovery": "1645.8777",
+  "fdv_usd_at_discovery": "1936.420245"
+ }
+]

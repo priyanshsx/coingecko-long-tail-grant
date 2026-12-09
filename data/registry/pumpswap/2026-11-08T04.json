@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "AEwvZctGTRQCrSdgq2UW6n79RLdBxNbkWQAZ2gRMZVfm",
+  "name": "C\u043ein / SOL",
+  "venue": "pumpswap",
+  "base_token": "8pP2Hgkkq7s8Moabis5B4eWp9yJEme8Ni89gHeB5pump",
+  "created_at": "2026-11-08T04:31:11Z",
+  "reserve_usd_at_discovery": "1568.0438",
+  "fdv_usd_at_discovery": "1376.5273208779"
+ },
+ {
+  "pool": "J4h6LKdgwobnfLfAigMdYrRy2wWtefsuAAScKMDK3DRm",
+  "name": "onkey / SOL",
+  "venue": "pumpswap",
+  "base_token": "Esa4Frf4yxhyG5CR3gyvY9qCXz2tF2itPpT4nhLWpump",
+  "created_at": "2026-11-08T04:18:57Z",
+  "reserve_usd_at_discovery": "1268.2016",
+  "fdv_usd_at_discovery": "1181.8468999304"
+ },
+ {
+  "pool": "5QUA8YPQyk5gD7pvq2xYSkHSiVgtyLohbrbhgXnMNT95",
+  "name": "Slingpad / SOL",
+  "venue": "pumpswap",
+  "base_token": "AxVwrg2rMh85gEGHezr8SBZGFTeLpQvC9MaEQ4pLpump",
+  "created_at": "2026-11-08T04:04:39Z",
+  "reserve_usd_at_discovery": "1222.1532",
+  "fdv_usd_at_discovery": "1417.744119"
+ }
+]

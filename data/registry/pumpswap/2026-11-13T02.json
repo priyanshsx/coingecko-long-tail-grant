@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "HHGeWNvSPnG2bYeRPiFM2v94exsNpsj9mbTztTpoWi4o",
+  "name": "JENSWAN / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "2uBwYfuaU2juRuLG8dty56hzPpqcgejtQDwXqFBKQETg",
+  "created_at": "2026-11-13T02:22:54Z",
+  "reserve_usd_at_discovery": "3277.8709",
+  "fdv_usd_at_discovery": "2829.2113602022"
+ },
+ {
+  "pool": "5XJa9ifknLUDBofTdcREuVcRikwbNkX3wS1GuHM9hoVq",
+  "name": "X / SOL",
+  "venue": "pumpswap",
+  "base_token": "BaKz91DUVUXq6auSzBKr8npj9TE5GhToHb5FHit3pump",
+  "created_at": "2026-11-13T02:07:04Z",
+  "reserve_usd_at_discovery": "1726.0755",
+  "fdv_usd_at_discovery": "1516.0447275605"
+ },
+ {
+  "pool": "CW8CJreAf2iXMfkzsQy1FoRLrsnG4wwPk7e1j1M8KBSz",
+  "name": "CHARITY / SOL",
+  "venue": "pumpswap",
+  "base_token": "G9E8zzhdqCGpGqrHSgL2CKW1MuAbCVTQPFUhFk72pump",
+  "created_at": "2026-11-13T02:02:39Z",
+  "reserve_usd_at_discovery": "1824.161",
+  "fdv_usd_at_discovery": "1691.1193037581"
+ }
+]

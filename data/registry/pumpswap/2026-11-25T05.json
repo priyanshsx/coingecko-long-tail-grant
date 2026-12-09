@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "5vwnUj1dWFC2wbdMeWyWNMau4r1wqXi1GkggXZdf4Ppm",
+  "name": "MGOAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "5XSkDTZidMNUwRos7DdBoFVH4S5DSf5WwmJN2DVspump",
+  "created_at": "2026-11-25T05:16:34Z",
+  "reserve_usd_at_discovery": "3.9619",
+  "fdv_usd_at_discovery": "1.8166135398"
+ },
+ {
+  "pool": "Gj8xSzJScbE3AQztMtvJZ2rXdvXqhgfricYMbDCGVn1e",
+  "name": "404GIRL / SOL",
+  "venue": "pumpswap",
+  "base_token": "7wohLebdTHjfCjP6PTVM3HJwMNed4vEL1ZyTawtupump",
+  "created_at": "2026-11-25T05:11:11Z",
+  "reserve_usd_at_discovery": "1329.6193",
+  "fdv_usd_at_discovery": "1423.2621051164"
+ },
+ {
+  "pool": "H67ed3WoSqXm3uzpqGmHwcTzxPyJdWwhSBvgxt2HfSXh",
+  "name": "MGOAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "HHUhnimqGyh414W278iRjFVwwC8wPMngcQXzBdPLpump",
+  "created_at": "2026-11-25T05:08:56Z",
+  "reserve_usd_at_discovery": "6.8447",
+  "fdv_usd_at_discovery": "3.69924497"
+ },
+ {
+  "pool": "532cn5PtGarYAVQdcRG8HdJXeVXNuqKrcUetqY8Pw2vW",
+  "name": "wind / SOL",
+  "venue": "pumpswap",
+  "base_token": "BVi66NwGeWRswTkQYVyLPb6a8Skqvvg3vYV342J3pump",
+  "created_at": "2026-11-25T05:05:53Z",
+  "reserve_usd_at_discovery": "9.0594",
+  "fdv_usd_at_discovery": "4.186625328"
+ },
+ {
+  "pool": "BhyH1hCM1pUsCJBV5nASSWiX8p7xmtN4D7HPCVs63vbp",
+  "name": "FUCKCANCER / SOL",
+  "venue": "pumpswap",
+  "base_token": "4UMErmfmKzDCVmHrwBUbnDnbQnVKVYAcT7X5AdTkpump",
+  "created_at": "2026-11-25T05:00:32Z",
+  "reserve_usd_at_discovery": "2483.8177",
+  "fdv_usd_at_discovery": "2659.1408128589"
+ }
+]

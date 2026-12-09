@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "EHXBMd9YtdUYYQfngHfLwwWHN6zNmKRv5XBcPJfKDNqy",
+  "name": "JENSEN / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "F4R2L9BVsGJvMcCU2sLDqY6idVSG4rymVkkuyssApump",
+  "created_at": "2026-11-15T19:23:49Z",
+  "reserve_usd_at_discovery": "2598.9378",
+  "fdv_usd_at_discovery": "2118.8535773042"
+ },
+ {
+  "pool": "FHkaaZUDt4DmMCqNaD24BbYewzNAuzWvXXKdnWAR3aUJ",
+  "name": "DYC / TTWO",
+  "venue": "pumpswap",
+  "base_token": "Da5Gbwd8GCuKwd5fv4pk7bBh12UKjUg5iH3VthDWCity",
+  "created_at": "2026-11-15T19:21:26Z",
+  "reserve_usd_at_discovery": "3381.2521",
+  "fdv_usd_at_discovery": "2903.5569957236"
+ },
+ {
+  "pool": "GjbimWQPFbf47bV9siURoc9TKkn8iSrpPmckbTfyTuNF",
+  "name": "FIX6900 / SOL",
+  "venue": "pumpswap",
+  "base_token": "3unDHbPUsLqQtoHgvuCsRSArnuhVjhsn11vRht5Xpump",
+  "created_at": "2026-11-15T19:15:39Z",
+  "reserve_usd_at_discovery": "1202.4819",
+  "fdv_usd_at_discovery": "1393.247205"
+ },
+ {
+  "pool": "EF9972PkNZM8Jh2FQfudphqR1Zij7aiAiMFdnAw7xQPJ",
+  "name": "JENSEN / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "9scVbbC7HUwXaBmo8bnYfm2Pa5oouZpjy2NvrvwLpump",
+  "created_at": "2026-11-15T19:07:31Z",
+  "reserve_usd_at_discovery": "8163.1643",
+  "fdv_usd_at_discovery": "9299.0957401724"
+ }
+]

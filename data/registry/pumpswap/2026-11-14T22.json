@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "DyXsXGqrLk2rVuaVWajU5P7RMgCvEky8MsroqKS8QY2M",
+  "name": "offchain / SOL",
+  "venue": "pumpswap",
+  "base_token": "7TQHQkyLb8hNJZKejRZeA3CUdoifzeERHVT1Vqyapump",
+  "created_at": "2026-11-14T22:25:39Z",
+  "reserve_usd_at_discovery": "1422.6494",
+  "fdv_usd_at_discovery": "1467.70182"
+ },
+ {
+  "pool": "GqwmjPnjJqaukVA3cyFKyDzah3sbUo5gtTqaEEVNg6wb",
+  "name": "CALEBcsw / SOL",
+  "venue": "pumpswap",
+  "base_token": "7xff6RiGgvNyZ9C8uJ8aqBepJzoaKCWxd3YLzaCXpump",
+  "created_at": "2026-11-14T22:21:18Z",
+  "reserve_usd_at_discovery": "3290.0361",
+  "fdv_usd_at_discovery": "4533.855288"
+ },
+ {
+  "pool": "2vnwZNmCLxPNK7ZL8NPNifVPtDhRqkE4meLmafuaesa6",
+  "name": "MECHAZILLA / SOL",
+  "venue": "pumpswap",
+  "base_token": "8zHBBbMb7tGwN6JrJ836ftsrjpxYP2uUbJi7C7rWpump",
+  "created_at": "2026-11-14T22:20:19Z",
+  "reserve_usd_at_discovery": "1339.2625",
+  "fdv_usd_at_discovery": "1415.2656790227"
+ },
+ {
+  "pool": "95J8ESrFfFq7DVwBaefJBYYYponAVyJEvX3wT123HhDs",
+  "name": "J*B / USDC",
+  "venue": "pumpswap",
+  "base_token": "3Kf7Jxy1dB5TH56qFkC6XUW9S3qtMZQJzuUPzbdMpump",
+  "created_at": "2026-11-14T22:08:46Z",
+  "reserve_usd_at_discovery": "4682.646",
+  "fdv_usd_at_discovery": "4679.9883659331"
+ },
+ {
+  "pool": "2faFWJwQytjnkiQVkH6KH5ZsKuL5F9vREVeQeGmv7BQE",
+  "name": "Sfk / SOL",
+  "venue": "pumpswap",
+  "base_token": "EGQ2w24MchzwFrzj9Q94PFGrDRv6HWzcV6JfzFpHpump",
+  "created_at": "2026-11-14T22:01:26Z",
+  "reserve_usd_at_discovery": "4167.2074",
+  "fdv_usd_at_discovery": "6391.740545"
+ }
+]

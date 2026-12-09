@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "CH8autjJ5Ewf81XGeDxXpDWZBokSX21u9zJnoR9GnziD",
+  "name": "XDC NET / USDC",
+  "venue": "pumpswap",
+  "base_token": "W3XFHoNuutw1r79S3AtNX3NzR4XvMpvz4PGerUmpump",
+  "created_at": "2026-11-20T02:11:49Z",
+  "reserve_usd_at_discovery": "2733.6346",
+  "fdv_usd_at_discovery": "2581.8275287854"
+ },
+ {
+  "pool": "EcvZDFg1kG8pwRNz5hxYPGuBTDcgWWYxdu9YHfThMCPU",
+  "name": "MF / SOL",
+  "venue": "pumpswap",
+  "base_token": "7xumDqxh6AfkPov41c2R6SdCiPrZdWJJTsbogiSepump",
+  "created_at": "2026-11-20T02:00:15Z",
+  "reserve_usd_at_discovery": "1259.5786",
+  "fdv_usd_at_discovery": "1584.991107"
+ }
+]

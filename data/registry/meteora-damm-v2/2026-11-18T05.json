@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "Ee4iDt9Abf5txFBYQ3276yNg1BFm8LuupnBH45wq77ef",
+  "name": "GATO / DUSD",
+  "venue": "meteora-damm-v2",
+  "base_token": "HsprHxBRgiVaQdRf3TnKNuZZtaX9JUSPgMFdAkk6pump",
+  "created_at": "2026-11-18T05:54:43Z",
+  "reserve_usd_at_discovery": "72.0125",
+  "fdv_usd_at_discovery": "640784.06130082"
+ },
+ {
+  "pool": "EfwygK9jML7eRCzNwwTmf1A2A3nNVaYyfnKh6u5fawRt",
+  "name": "NPR / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "NPRY8f8yWQiT5qPXzH4Ux7tKBrC8TBcTh8x2W8ywsr2",
+  "created_at": "2026-11-18T05:37:40Z",
+  "reserve_usd_at_discovery": "32755.8106",
+  "fdv_usd_at_discovery": "1669614.577"
+ },
+ {
+  "pool": "HaXHKM9FUgNnsJBfWo5P2jX1PqPzxuoh2okj51S96tM8",
+  "name": "UFD / DUSD",
+  "venue": "meteora-damm-v2",
+  "base_token": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
+  "created_at": "2026-11-18T05:16:43Z",
+  "reserve_usd_at_discovery": "2.9124",
+  "fdv_usd_at_discovery": "4335659.88461032"
+ }
+]

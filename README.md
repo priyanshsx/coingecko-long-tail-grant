@@ -32,7 +32,7 @@ All data is Solana onchain data: pools on PumpSwap (where pump.fun tokens gradua
 
 ## Setup
 
-Requires Python 3.9+ and a CoinGecko API key on the Analyst plan or above (the megafilter endpoint needs it).
+Requires Python 3.11+ and a CoinGecko API key on the Analyst plan or above (the megafilter endpoint needs it).
 
 ```bash
 git clone <this repo>
@@ -49,7 +49,7 @@ cp .env.example .env          # then put your key in .env
 # Quick check: 3 launch days, 8 pools per venue per day (about 1 minute)
 python3 launchlab/build_dataset.py --days 3 --per-day 8
 
-# Full dataset: 35 launch days, 20 pools per venue per day (about 15 minutes)
+# Full dataset: 35 launch days, 24 pools per venue per day (about 20 minutes)
 python3 launchlab/build_dataset.py
 ```
 
@@ -66,7 +66,7 @@ Outputs land in `data/processed/`:
 
 ## Methodology
 
-**Cohorts.** One cohort is one venue x one UTC launch day. Each day is sampled in four six-hour slices so the sample isn't bunched at one time of day. Today is excluded because it isn't over.
+**Cohorts.** One cohort is one venue x one UTC launch day. Each launch day is sampled hour by hour, so the sample covers the whole day rather than one busy stretch. Within each hour, pools are picked in a fixed order based on a hash of their address, so the same run always picks the same pools and the choice has nothing to do with how a token performed. The pools found for each launch hour are saved in `data/registry/`, so every later run measures exactly the same pools. Today is excluded because it isn't over.
 
 **Dead pools are included.** We checked before building (see `tools/probe_endpoints.py`): the megafilter keeps returning pools whose liquidity has gone to zero. Survival figures are not flattered by survivors-only data.
 
@@ -83,14 +83,14 @@ Outputs land in `data/processed/`:
 
 Excluded pools stay in `pools.csv` with the reason, and every summary reports how many were excluded.
 
-**On a DEX, a missing hour means no one traded.** CoinGecko creates a candle only when a trade happens. Inactivity is measured (`hours_to_last_trade`, `trading_hours_first_7d`), never treated as missing data.
+**On a DEX, a missing hour means no one traded.** CoinGecko creates a candle only when a trade happens. Inactivity is measured (`hours_to_last_trade`, which ignores candles under $1, and `trading_hours_first_7d`), never treated as missing data.
 
 **Definitions**
 
 | Figure | Definition |
 |---|---|
 | Launch price | Close of the first hour with a trade |
-| Trading at day N | At least one trade on or after day N |
+| Active at day N | At least $500 traded during day N (the 24 hours starting at day N). Dead pools still get dust trades from bots, worth fractions of a cent, so "any trade" would count them as alive. `summary.json` also reports the share at $100 and $1,000 |
 | Return at day N | Last traded price at day N vs launch price |
 | Max loss from launch | Lowest price in the first 30 days vs launch price |
 | Days underwater | Days in the first 30 that closed below launch price |
@@ -121,6 +121,7 @@ launchlab/
 tools/
   probe_endpoints.py the endpoint check run before the pipeline was built
 data/
+  registry/          which pools were sampled for each launch hour (fixed once found)
   processed/         published outputs
 ```
 

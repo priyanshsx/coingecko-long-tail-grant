@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "F5wUJrpxEXXMxLR5gbbSbPQF69x8sosgPZ8Ci3C699t",
+  "name": "HIKIKOMORI / USELESS",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-18T04:38:12Z",
+  "reserve_usd_at_discovery": "180.8422",
+  "fdv_usd_at_discovery": "157599.692400076"
+ },
+ {
+  "pool": "GZm7Dn78DKivk345AzbdZm8bMBrnbpQcpsaCV78Diibr",
+  "name": "HIKIKOMORI / TURBO",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-18T04:22:10Z",
+  "reserve_usd_at_discovery": "161.9938",
+  "fdv_usd_at_discovery": "158946.118663515"
+ },
+ {
+  "pool": "Dfvkqaz5getd72RBuCn4rvan2yyekhswwQV8vvhXK1Ff",
+  "name": "HIKIKOMORI / POPCAT",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-18T04:06:18Z",
+  "reserve_usd_at_discovery": "170.0926",
+  "fdv_usd_at_discovery": "156442.484166876"
+ }
+]

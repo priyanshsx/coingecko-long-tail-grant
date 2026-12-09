@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "3at75NMPaYCdomGu4YrLxY6nwBDcBzuy23vETTtXq5MG",
+  "name": "Seamus / SOL",
+  "venue": "pumpswap",
+  "base_token": "DrZNzBZi2v3D183c87nW6nR6CKyuNPm9atJJ6TWppump",
+  "created_at": "2026-11-15T22:15:13Z",
+  "reserve_usd_at_discovery": "1165.721",
+  "fdv_usd_at_discovery": "1389.643493"
+ },
+ {
+  "pool": "GHLhGNswXmYFa41aEgJKwYCyGtvG4WS4RKwrPPhdvdTz",
+  "name": "GRTP / SOL",
+  "venue": "pumpswap",
+  "base_token": "Hb6YuvdKZoi9nWZG5g9C3c9N3DcbeToJdJs2ZV9Z4TgV",
+  "created_at": "2026-11-15T22:14:53Z",
+  "reserve_usd_at_discovery": "26.6014",
+  "fdv_usd_at_discovery": "11126902331100.0"
+ },
+ {
+  "pool": "6Lk5AZYQ9TkvqMzAc6YQ2RwWSg46RzuN3enqu6g6xQAE",
+  "name": "WIGGLES / SOL",
+  "venue": "pumpswap",
+  "base_token": "2kWx47CUrcXtzptFNnbSXKq3vo1ebqyLBhRytKRGpump",
+  "created_at": "2026-11-15T22:13:56Z",
+  "reserve_usd_at_discovery": "7093.6515",
+  "fdv_usd_at_discovery": "8681.1525194274"
+ },
+ {
+  "pool": "2ovJYQdi21M3wxocqbkUcdzFErqYMpJ2mxAXR8e4UFkg",
+  "name": "GTA / SOL",
+  "venue": "pumpswap",
+  "base_token": "HK2DyNqnN6hMm57uYfpnZDL1opzUwt2dPMafYbfahEUr",
+  "created_at": "2026-11-15T22:06:50Z",
+  "reserve_usd_at_discovery": "1216.5695",
+  "fdv_usd_at_discovery": "1514.423172"
+ }
+]

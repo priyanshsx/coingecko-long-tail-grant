@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-12-09T08:17:59Z",
+  "settings": {
+    "days": 35,
+    "per_day": 24,
+    "venues": [
+      "pumpswap",
+      "meteora-damm-v2"
+    ],
+    "checkpoints": [
+      1,
+      7,
+      15,
+      30
+    ],
+    "decimals": 6,
+    "active_day_volume_usd": 500
+  },
+  "api": {
+    "plan": "pro",
+    "calls": 1,
+    "cache_hits": 4197,
+    "errors": 0,
+    "first_errors": []
+  },
+  "sha256": {
+    "pools.csv": "8f3f1961a546a753ea5791feeda6392dd4aa19c4202a80929f76954f7d2e5094",
+    "cohorts.csv": "795535779585544ac5bc916a6bb34fcbbf1a49867e49e12bc864d095f9fca1dc",
+    "summary.json": "a6e9942fc7a05946f7f4aab9e9569702933aedf1cb08524742909411b1c6d408"
+  }
+}

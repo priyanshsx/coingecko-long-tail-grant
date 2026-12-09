@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "9PKEAHDRGqkbZw7t8eRJ2hAavRActGCRjroM8aNQUC1P",
+  "name": "AVENGERS / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HxfR3vLJsrg1rvFA3MzyWZaonLJNp4QpFsYj1M6ppump",
+  "created_at": "2026-11-19T22:07:37Z",
+  "reserve_usd_at_discovery": "82.408",
+  "fdv_usd_at_discovery": "7332.281449"
+ },
+ {
+  "pool": "91b1aAtR5vYuc1EDYcAWQg8gvFWbdLCKpLzKFZQp3nPE",
+  "name": "INSCRIBOOR / WBTC",
+  "venue": "meteora-damm-v2",
+  "base_token": "3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH",
+  "created_at": "2026-11-19T22:04:30Z",
+  "reserve_usd_at_discovery": "21110.6051",
+  "fdv_usd_at_discovery": "95608.5099110015"
+ }
+]

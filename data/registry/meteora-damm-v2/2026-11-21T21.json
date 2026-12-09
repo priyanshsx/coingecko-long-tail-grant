@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "DK4dfpAbnQWq1oKaMRFBLVAbTkYZ2KSSxfuDZc8QPNfq",
+  "name": "Circuit / CHOO",
+  "venue": "meteora-damm-v2",
+  "base_token": "HygNWegGFjQqNMCsQmXbFgr3ViybkEN6fQtmvLXVXJmd",
+  "created_at": "2026-11-21T21:38:58Z",
+  "reserve_usd_at_discovery": "91.3764",
+  "fdv_usd_at_discovery": "56121.5330394052"
+ },
+ {
+  "pool": "2C9VZCkR5q5QdRNrRGbqgDEJg876ouwU311ry7hsqDDg",
+  "name": "ORION / JUP",
+  "venue": "meteora-damm-v2",
+  "base_token": "3GyZNmDFkZA2bvTwcYUzRnQYKatiafemx6kB1TJaeQbC",
+  "created_at": "2026-11-21T21:31:50Z",
+  "reserve_usd_at_discovery": "10.5224",
+  "fdv_usd_at_discovery": "2597.738031666"
+ }
+]

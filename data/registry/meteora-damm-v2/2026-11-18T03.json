@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "8MJGAYFUt4ENcEunVz5hfRA3ZcAXs353Am6xcaW7Axgg",
+  "name": "ANT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EadD2LMp6EbH9PrbXUFWcrZKMhoKVrZN1gpwRhH5pump",
+  "created_at": "2026-11-18T03:49:29Z",
+  "reserve_usd_at_discovery": "1.2185",
+  "fdv_usd_at_discovery": "11821.8886908348"
+ },
+ {
+  "pool": "4dHG2TrTQbEDr1NPykvfBWDjoDYWULqKRYq5AoPAi2qe",
+  "name": "AI / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "A8mt1ypn7fX5jidk5xNRjpNGpSGZiU6ZXKW1ZzJRpump",
+  "created_at": "2026-11-18T03:26:19Z",
+  "reserve_usd_at_discovery": "6.3942",
+  "fdv_usd_at_discovery": "1023.8657545816"
+ },
+ {
+  "pool": "8XLo39rTqiRPM96DpCeKYU29TgiNR6W4RRp661GtS1LY",
+  "name": "DJT / TRILLELON",
+  "venue": "meteora-damm-v2",
+  "base_token": "HRw8mqK8N3ASKFKJGMJpy4FodwR3GKvCFKPDQNqUNuEP",
+  "created_at": "2026-11-18T03:17:13Z",
+  "reserve_usd_at_discovery": "2033.1696",
+  "fdv_usd_at_discovery": "111830.140611009"
+ }
+]

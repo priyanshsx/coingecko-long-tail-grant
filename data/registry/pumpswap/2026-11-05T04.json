@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "X1BLFYFDYMuFTppgmR9R6rtExo4qXTvsepxgzTtrG1q",
+  "name": "UCI / USDC",
+  "venue": "pumpswap",
+  "base_token": "FZcbX6uBkeACEg38cFBqvQgTJiL98aKovQT23AfCpump",
+  "created_at": "2026-11-05T04:24:52Z",
+  "reserve_usd_at_discovery": "4768.8226",
+  "fdv_usd_at_discovery": "4899.4183011594"
+ },
+ {
+  "pool": "4vMrUWSUHvgWTUHnazm7x9uur5BNPHTnSFoHeyaJUCCh",
+  "name": "OSSOFF2028 / SOL",
+  "venue": "pumpswap",
+  "base_token": "CubGUDyRQaUhefJeRosc9x96tyduvz1MoT3MncNFpump",
+  "created_at": "2026-11-05T04:23:59Z",
+  "reserve_usd_at_discovery": "6008.6559",
+  "fdv_usd_at_discovery": "11968.64679"
+ },
+ {
+  "pool": "Hk2Q57sJ8wqYnRcMKCcxd7BXL4pBDeuLHM7Qbjatq4dW",
+  "name": "KIDSTONE / SOL",
+  "venue": "pumpswap",
+  "base_token": "9mSWVoFWHVJJunDkY84yB9oeHfxX9FdTZiHcQrF2pump",
+  "created_at": "2026-11-05T04:01:53Z",
+  "reserve_usd_at_discovery": "1320.7107",
+  "fdv_usd_at_discovery": "1213.835237"
+ }
+]

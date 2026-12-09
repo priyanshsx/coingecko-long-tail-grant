@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "59uHNPp8xYV8Vq3zDZZfRsMiJsPRgWqkE6saMg98o3eq",
+  "name": "mihoe / WBTC",
+  "venue": "meteora-damm-v2",
+  "base_token": "FhCi1iWfdQyw5YhBXg4er9M2azPk7yWUPsXZoShXpump",
+  "created_at": "2026-11-23T04:40:57Z",
+  "reserve_usd_at_discovery": "12.4973",
+  "fdv_usd_at_discovery": "162.387734303"
+ },
+ {
+  "pool": "EyQ8pseyktXRxMXYm1nHMvHS6zRJyYVk2kkw2uCM69V8",
+  "name": "BTC2 / FIONA",
+  "venue": "meteora-damm-v2",
+  "base_token": "G7M3qZQQzjESrLFkt4skjPqZHBY2x1GdZYHEiuxBDUSD",
+  "created_at": "2026-11-23T04:20:27Z",
+  "reserve_usd_at_discovery": "19.8606",
+  "fdv_usd_at_discovery": "36442.351281"
+ }
+]

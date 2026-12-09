@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "AnxmwMiLhhcf1DLErqtgeZ5Ws8b4faybx9n5k5YYGv8H",
+  "name": "TITTY / SOL",
+  "venue": "pumpswap",
+  "base_token": "5Kcuiqh3ebktBAe8cBwPasKnR9izUu1AXs4BPefJpump",
+  "created_at": "2026-11-13T05:17:41Z",
+  "reserve_usd_at_discovery": "1369.8527",
+  "fdv_usd_at_discovery": "1531.770743"
+ },
+ {
+  "pool": "9Ad915xgvbv9qVC3nEm7uUEGLQGoz27Qvsbwhy8pUHQy",
+  "name": "LOCUS / SOL",
+  "venue": "pumpswap",
+  "base_token": "5MvyRRwvyo8sRRH4H43tDXf7QLHf9M4T2WRfCwNVpump",
+  "created_at": "2026-11-13T05:16:50Z",
+  "reserve_usd_at_discovery": "2312.9126",
+  "fdv_usd_at_discovery": "2342.0044136692"
+ }
+]

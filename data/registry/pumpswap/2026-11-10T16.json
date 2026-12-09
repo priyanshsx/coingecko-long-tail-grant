@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "BheoG3Q8XcLq7dNpD2z5YXkGgf7ADojWVgvQBW6DDNFa",
+  "name": "FuckHigh / SOL",
+  "venue": "pumpswap",
+  "base_token": "6vw2pNSMn1mFc76tzL8v7V4XmJ8b565ttqSC6PBGpump",
+  "created_at": "2026-11-10T16:25:37Z",
+  "reserve_usd_at_discovery": "1257.3802",
+  "fdv_usd_at_discovery": "1166.1901119712"
+ },
+ {
+  "pool": "7H9nm9c4Ef4DAXAmeKbVLtzwgXjcZePotv8sSFUbpVXi",
+  "name": "GALVANI / SOL",
+  "venue": "pumpswap",
+  "base_token": "Ereedz94JPD19GHJpe3uPYsKYE4qBspNYeyHtUetpump",
+  "created_at": "2026-11-10T16:24:05Z",
+  "reserve_usd_at_discovery": "1704.5005",
+  "fdv_usd_at_discovery": "1829.5590478039"
+ },
+ {
+  "pool": "3r7X1PeqaGSfZsu3tUkvGAVTQmdeEWq8HuvhEsB2X9cz",
+  "name": "Mazinda / SOL",
+  "venue": "pumpswap",
+  "base_token": "3FVRCKJYNj1pZqpg6jHWDBaSbAYNdhckcLRvTeoeLK2B",
+  "created_at": "2026-11-10T16:19:46Z",
+  "reserve_usd_at_discovery": "1505.6719",
+  "fdv_usd_at_discovery": "1347.4219186595"
+ }
+]

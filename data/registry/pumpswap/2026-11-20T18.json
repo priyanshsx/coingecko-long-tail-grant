@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "3Xzcjc54NGKJwkwkJiB9pkLQt5qb5ctp8AqS4BHim535",
+  "name": "Rockstar / SOL",
+  "venue": "pumpswap",
+  "base_token": "ER73VbsoXr4UQVwPwtzC5QT1mx6DM55fssqDWrSspump",
+  "created_at": "2026-11-20T18:18:13Z",
+  "reserve_usd_at_discovery": "1221.6468",
+  "fdv_usd_at_discovery": "1229.677572"
+ },
+ {
+  "pool": "5aorbZJuiRWLDNFMSor5dNbFDFkGVd58jd9s4obJc8kV",
+  "name": "BIGFOOT / SOL",
+  "venue": "pumpswap",
+  "base_token": "Aykavwa4Z1Z2pW3CRuRpXBXrNZAtuhzAskgBFXFgpump",
+  "created_at": "2026-11-20T18:15:29Z",
+  "reserve_usd_at_discovery": "2004.4078",
+  "fdv_usd_at_discovery": "1611.8478476673"
+ },
+ {
+  "pool": "Cq6KScCpo4qbwFvZ7oivDAmZsziJMsnwLFW3nYzrbxhL",
+  "name": "BIGFOOT / SOL",
+  "venue": "pumpswap",
+  "base_token": "9g9AqLhfhu1fqY9czKLxXsxD62whPUKg3ztu4euYpump",
+  "created_at": "2026-11-20T18:15:26Z",
+  "reserve_usd_at_discovery": "1693.7729",
+  "fdv_usd_at_discovery": "1639.8881293226"
+ },
+ {
+  "pool": "5PHshySG9tNsXRxUFdGNnx8n5w4GaCeD4GWQuQnZRJ18",
+  "name": "NORA / SOL",
+  "venue": "pumpswap",
+  "base_token": "BMunynAcG6ABGzn2LSufnR1mKmVDdMtafy662t4wpump",
+  "created_at": "2026-11-20T18:07:51Z",
+  "reserve_usd_at_discovery": "1297.7778",
+  "fdv_usd_at_discovery": "1159.1464324453"
+ },
+ {
+  "pool": "4CatZvSYTvwfJSmy2AtYWDiR9ySuypgutWSEPg4trZGY",
+  "name": "NORA / SOL",
+  "venue": "pumpswap",
+  "base_token": "ei5DwkdJy6ewCW4tgxmiRfoJjU3CyXJdEtL23uHpump",
+  "created_at": "2026-11-20T18:00:36Z",
+  "reserve_usd_at_discovery": "15707.6682",
+  "fdv_usd_at_discovery": "54094.8162400491"
+ }
+]

@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "91fVrzApanXzPzGr36abS194xngGbD7hFKNKCLFwVULY",
+  "name": "MFC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EUSDC4fDX37G5zKTTB1iJ89mpdhRXZr51d1xvRLJDNYV",
+  "created_at": "2026-11-23T00:37:07Z",
+  "reserve_usd_at_discovery": "10.8846",
+  "fdv_usd_at_discovery": "13.3456553206"
+ },
+ {
+  "pool": "7i6mLG6JzYFaKmFgj7kEUmeRHMSD5KgkmcHmckmL3hXo",
+  "name": "highcap / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DrvfYYHuJNNSRbd8iF1mCxHRSGvWfZDrJMfxPkJitsWG",
+  "created_at": "2026-11-23T00:36:47Z",
+  "reserve_usd_at_discovery": "4.7616",
+  "fdv_usd_at_discovery": "5.7635563025"
+ },
+ {
+  "pool": "GdK8RitJ4mvjEPGTAYTSMR28bGj7FRMEegensMeiud34",
+  "name": "COGE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "CQomyf9MJWenmjCCwDQX7jdLG5pmMV1h85RKrrthK6si",
+  "created_at": "2026-11-23T00:28:27Z",
+  "reserve_usd_at_discovery": "0.0181",
+  "fdv_usd_at_discovery": "78089.3694453694"
+ },
+ {
+  "pool": "WhiVSMKYNLKY58NPscxTKWCfJWkjhqUGzJ7zo9gZbGw",
+  "name": "Rockstar / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FqoK8q5KY5htXU7kKsUYxMxjAaQyCQ8HW7839aPhLkP",
+  "created_at": "2026-11-23T00:25:40Z",
+  "reserve_usd_at_discovery": "6.9282",
+  "fdv_usd_at_discovery": "8.5781069509"
+ },
+ {
+  "pool": "D2TVWJTvwsZwvesLUKsz9n2wqHBdhmrr12FG8hdwYLji",
+  "name": "CRIMECAT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "JATFcxvznWvYmZ4CEGpMaTRo1jXLtKwqezqGTv6h6q2Y",
+  "created_at": "2026-11-23T00:17:53Z",
+  "reserve_usd_at_discovery": "0.6705",
+  "fdv_usd_at_discovery": "31385921.8301648"
+ },
+ {
+  "pool": "GLMP45k6PGFa3RuHapjxPzvWFLahB2NrkKsFkqXz8qBQ",
+  "name": "ETH2 / NIO",
+  "venue": "meteora-damm-v2",
+  "base_token": "GGNe5pwe3pGjvmYC7QtaLpU2JzCmqcksX8dTs59mDUSD",
+  "created_at": "2026-11-23T00:06:31Z",
+  "reserve_usd_at_discovery": "31.1319",
+  "fdv_usd_at_discovery": "93564.570265304"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "92G3NBqbhuAbk2of5ckdxSxwzaWJvBTTAKm8nJtnHJuL",
+  "name": "Tilly / SOL",
+  "venue": "pumpswap",
+  "base_token": "D7jrV6NuMGVfewJSQSMV36cXY5AzqHnoDeQMWK9Upump",
+  "created_at": "2026-11-11T21:30:10Z",
+  "reserve_usd_at_discovery": "5649.9585",
+  "fdv_usd_at_discovery": "9582.0635293549"
+ },
+ {
+  "pool": "GhiUA1whqmvqHfXVHjaSyfwbtkY3784gQ2zVU3GXsc6H",
+  "name": "HermesWorld / SOL",
+  "venue": "pumpswap",
+  "base_token": "37q7HETkhKc24nzbBbNM78zj4eMZXAeE9L2TMTAHqpay",
+  "created_at": "2026-11-11T21:14:25Z",
+  "reserve_usd_at_discovery": "1488.6866",
+  "fdv_usd_at_discovery": "1463.29029"
+ },
+ {
+  "pool": "AusWEfi1py2oxThRWyGh86QcUyNH9jButcqb6vSzbqaq",
+  "name": "SKUNK / PUMP",
+  "venue": "pumpswap",
+  "base_token": "BetzJU2X9UEgG2qdo8UKbJ6q1iiFGs23axh8vRqEpump",
+  "created_at": "2026-11-11T21:08:51Z",
+  "reserve_usd_at_discovery": "2094.8284",
+  "fdv_usd_at_discovery": "1954.6577750661"
+ },
+ {
+  "pool": "JD17wUvssdSNgECFMjA5YGfJwoyCXHzbo9fbxJo6atD1",
+  "name": "files / SOL",
+  "venue": "pumpswap",
+  "base_token": "4eiNbSrXgtbeuBSvyKLvZjZB1NTz1DsLrUrHXS3Npump",
+  "created_at": "2026-11-11T21:02:28Z",
+  "reserve_usd_at_discovery": "2498.6209",
+  "fdv_usd_at_discovery": "2287.5500534461"
+ },
+ {
+  "pool": "Eoe22HdCa9rhtBwKL6nNZmZxfuzF35xkxobcvfaF1vWQ",
+  "name": "Max / SOL",
+  "venue": "pumpswap",
+  "base_token": "5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump",
+  "created_at": "2026-11-11T21:00:29Z",
+  "reserve_usd_at_discovery": "54503.9186",
+  "fdv_usd_at_discovery": "182379.846826458"
+ }
+]

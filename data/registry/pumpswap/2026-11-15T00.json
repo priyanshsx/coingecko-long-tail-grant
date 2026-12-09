@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "A3jnjmkwicqKJNYdju2wa7APPmgX6AutthjtbyJcuGKx",
+  "name": "HYGG / SOL",
+  "venue": "pumpswap",
+  "base_token": "HHoDt9mEET28qFFWtUPNTqGcmRQPh3TJChAWHmBopump",
+  "created_at": "2026-11-15T00:19:26Z",
+  "reserve_usd_at_discovery": "11385.794",
+  "fdv_usd_at_discovery": "31748.9889847121"
+ },
+ {
+  "pool": "Fyir3CxCCSoALxkRHogFn357jKeQE6xsAAuEA1HKPNHA",
+  "name": "chairman / SOL",
+  "venue": "pumpswap",
+  "base_token": "CTaZ1bq3Qvr1J8ESgZFgQEwSV2nLUpV6D6J3WrP8pump",
+  "created_at": "2026-11-15T00:19:23Z",
+  "reserve_usd_at_discovery": "1539.733",
+  "fdv_usd_at_discovery": "1412.6209742574"
+ },
+ {
+  "pool": "6snurzpHuD5FqHApjYXdNZfzR6d7WKRXA1wsyU9MDrAw",
+  "name": "USDC / USDC",
+  "venue": "pumpswap",
+  "base_token": "Acgs6mb4PC7tQbDm9T4EeTfNx3ZDh5fNSjHcHZQLpump",
+  "created_at": "2026-11-15T00:08:14Z",
+  "reserve_usd_at_discovery": "7199.8009",
+  "fdv_usd_at_discovery": "7777.2494977307"
+ }
+]

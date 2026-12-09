@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "AScuB3idCU48LvrUNUCsZjURUe2VmS4nugXycUbvFrcJ",
+  "name": "Open AI / SOL",
+  "venue": "pumpswap",
+  "base_token": "8QUUD6YtFdxg9G3Xd1SDczQYGYVNaLss4jjV7MBpump",
+  "created_at": "2026-11-29T21:12:00Z",
+  "reserve_usd_at_discovery": "1134.9214",
+  "fdv_usd_at_discovery": "1374.808952"
+ },
+ {
+  "pool": "DJeFtttVk1yS9Yt6oMZvMuz22yowKgQSPQ6t1rtvVhvZ",
+  "name": "SolSZN / SOL",
+  "venue": "pumpswap",
+  "base_token": "3XuRtfMpG6tiUSv7sCo97ee4ps9nau2dXKRdwLGfpump",
+  "created_at": "2026-11-29T21:09:25Z",
+  "reserve_usd_at_discovery": "1400.719",
+  "fdv_usd_at_discovery": "1422.8404169625"
+ },
+ {
+  "pool": "Cu74zd4wPeo3yMR2hWUzSuia6aBgHxXBAZCh43vwrtWN",
+  "name": "DOGGO / SOL",
+  "venue": "pumpswap",
+  "base_token": "86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump",
+  "created_at": "2026-11-29T21:06:43Z",
+  "reserve_usd_at_discovery": "1230.5384",
+  "fdv_usd_at_discovery": "1151.7554690793"
+ }
+]

@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "EZK1aeQLj6FDwwmEVPkt1GFyyWED74h14nxXG5UyLVA",
+  "name": "TOAD / SOL",
+  "venue": "pumpswap",
+  "base_token": "aWFBv8R63rKxiP7tG5cGUAaRpGBVt7ZCa1CvYzYpump",
+  "created_at": "2026-12-01T07:09:25Z",
+  "reserve_usd_at_discovery": "6.0815",
+  "fdv_usd_at_discovery": "3.347294906"
+ },
+ {
+  "pool": "6f9M89Ja2aDKTicWJpnnqcdxmb9shJLZ1ypmeGU6df7w",
+  "name": "EBOTRIAL / SOL",
+  "venue": "pumpswap",
+  "base_token": "3xjz34RbpmYr9BhzvrL9BzydufG3vch3tFgPrhvsmoon",
+  "created_at": "2026-12-01T07:08:10Z",
+  "reserve_usd_at_discovery": "0.000116757636439168",
+  "fdv_usd_at_discovery": "511.6831309408"
+ },
+ {
+  "pool": "3uV5iM9yAoYoMcCHbmiwMbP2Z8HnNCVcvxopbaZ9PBgG",
+  "name": "Mirumi / SOL",
+  "venue": "pumpswap",
+  "base_token": "hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump",
+  "created_at": "2026-12-01T07:00:38Z",
+  "reserve_usd_at_discovery": "2555.8495",
+  "fdv_usd_at_discovery": "2871.2147686932"
+ }
+]

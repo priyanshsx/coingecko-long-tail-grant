@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+  "name": "DELIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+  "created_at": "2026-11-30T16:08:00Z",
+  "reserve_usd_at_discovery": "12777.3907",
+  "fdv_usd_at_discovery": "29913.8136631554"
+ },
+ {
+  "pool": "5PD5NHmeGKae1dUoYu72P4BUzSQKhgGykuymJyc28JFa",
+  "name": "ANOMALY / SOL",
+  "venue": "pumpswap",
+  "base_token": "2VvXCY8Hhsm4ZBDKWWRzFWVouLCij5dLkY8xEcwMq6yE",
+  "created_at": "2026-11-30T16:03:29Z",
+  "reserve_usd_at_discovery": "1167.7677",
+  "fdv_usd_at_discovery": "1251.4504594062"
+ }
+]

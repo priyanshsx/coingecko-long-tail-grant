@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "DFg8Pg4VGfHZTa2oGnN3wcGrqcqKmaJVx2yL7tECG6Km",
+  "name": "Bully / SOL",
+  "venue": "pumpswap",
+  "base_token": "JcM8AAbFqH3NtNS84EEmRFz47RBV7Xsew99fGQqpump",
+  "created_at": "2026-11-30T09:09:55Z",
+  "reserve_usd_at_discovery": "1302.3348",
+  "fdv_usd_at_discovery": "1253.963166001"
+ },
+ {
+  "pool": "GfT8K3kn73xchiJ622EoBsh6GUxz3jfdK6DHh1uHzS26",
+  "name": "USBR / SOL",
+  "venue": "pumpswap",
+  "base_token": "JyQ8UVWfCzZYuRGj4b6QTbjYJpez9U1F33CpM6Zpump",
+  "created_at": "2026-11-30T09:09:25Z",
+  "reserve_usd_at_discovery": "1108.3012",
+  "fdv_usd_at_discovery": "1020.4904103089"
+ }
+]

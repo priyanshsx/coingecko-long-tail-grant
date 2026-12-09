@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "s6V4ZLDmGc64auCVsjXLdFdNKxNt6pZAMSy3VQEZyi7",
+  "name": "Zaltana / SOL",
+  "venue": "pumpswap",
+  "base_token": "5aHPQXzs4PzmZKfh1spmCNLVGfHeQerPijeHUzdmpump",
+  "created_at": "2026-11-20T19:21:42Z",
+  "reserve_usd_at_discovery": "1329.2942",
+  "fdv_usd_at_discovery": "1465.4242463276"
+ },
+ {
+  "pool": "Ewm3uhhbJsH6pxHNeS58CV8fqsL7AY5W64YeR2MQLAPy",
+  "name": "Saraya / SOL",
+  "venue": "pumpswap",
+  "base_token": "GfrmGNjtwWtbVJLhvrM6JABEsPJsSaszJychkpskpump",
+  "created_at": "2026-11-20T19:10:41Z",
+  "reserve_usd_at_discovery": "1185.095",
+  "fdv_usd_at_discovery": "1109.7532088368"
+ },
+ {
+  "pool": "8asyxUC4ZzJCBmbPDpVwAmxpe2Q3ywnZygEkyu5tXjBB",
+  "name": "OBUR-X / SOL",
+  "venue": "pumpswap",
+  "base_token": "ATp3AuJK5kJKghJqv4yU1uneurM54zKfD455W8ffpump",
+  "created_at": "2026-11-20T19:04:58Z",
+  "reserve_usd_at_discovery": "6512.232",
+  "fdv_usd_at_discovery": "13026.6408501871"
+ }
+]

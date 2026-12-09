@@ -1,0 +1,146 @@
+[
+ {
+  "pool": "BHo3ptZUrccaXFSGqXCm9bmoKqeF4kDzbCG7ypMuoGJY",
+  "name": "SONWIZ / SOL",
+  "venue": "pumpswap",
+  "base_token": "276q8zW6hUQMq3ybDQergCgtGR6NRQcFJu8mKBpApump",
+  "created_at": "2026-12-08T23:04:39Z",
+  "reserve_usd_at_discovery": "0.00004973223748",
+  "fdv_usd_at_discovery": "23.8530279246"
+ },
+ {
+  "pool": "8JXUDwYBoNL4abC6iBPC7VEmSFBa3o6tRcan9yBFr49o",
+  "name": "Shitcoin / SOL",
+  "venue": "pumpswap",
+  "base_token": "CvBAw72ktozFwqRdSVAj8zYqC5yeQotekkQeiBnYuiu",
+  "created_at": "2026-12-08T23:04:31Z",
+  "reserve_usd_at_discovery": "0.002696662256",
+  "fdv_usd_at_discovery": "29.1833106176"
+ },
+ {
+  "pool": "8nVNeEqFP1s5DkYv9B2LjdJtUU6ZpgXqF7t4JddfTXMq",
+  "name": "Buffett / SOL",
+  "venue": "pumpswap",
+  "base_token": "DPEZ6F7srFrH5nduifQxmQgGdKifpLWK5sATpNCKwgS4",
+  "created_at": "2026-12-08T23:04:02Z",
+  "reserve_usd_at_discovery": "0.002276161306",
+  "fdv_usd_at_discovery": "0.2703823886"
+ },
+ {
+  "pool": "64uNZSJ9597KsSF8JmPnMFmUVujXEGtS45P2at7CTS1m",
+  "name": "RUMORS / SOL",
+  "venue": "pumpswap",
+  "base_token": "424FSnmz8Yz12AqK9FAGx2FUF3eeDy2tXDPcr7zUgRQZ",
+  "created_at": "2026-12-08T23:03:50Z",
+  "reserve_usd_at_discovery": "0.006",
+  "fdv_usd_at_discovery": "667109.9641"
+ },
+ {
+  "pool": "ESoi3HHweXdXUBnqgpMmZTeAE4mEGXYPs8GTRc4vk45K",
+  "name": "AMERICA / SOL",
+  "venue": "pumpswap",
+  "base_token": "5cWxmetwnYGPd9BV3SPpHEvBahc8cQn6SPWhjxFCWbG2",
+  "created_at": "2026-12-08T23:03:10Z",
+  "reserve_usd_at_discovery": "0.00003765151239",
+  "fdv_usd_at_discovery": "70144.40037"
+ },
+ {
+  "pool": "8KmD51FdfvpiB4KN7t9Hq8T6ZtAJ41hSYCkaBqeRZDJy",
+  "name": "LPQC / SOL",
+  "venue": "pumpswap",
+  "base_token": "7krUrGHzpqnE5zLzjvqJqyxRahzs4AZo8kvqKnpdYXdp",
+  "created_at": "2026-12-08T23:03:05Z",
+  "reserve_usd_at_discovery": "0.0715",
+  "fdv_usd_at_discovery": "0.1707888505"
+ },
+ {
+  "pool": "DRxs2XhDWfP9JjDrSKdYFFhneQANaHC7hBAXNruw5Tux",
+  "name": "Shitcoin / SOL",
+  "venue": "pumpswap",
+  "base_token": "DyRXPB7kMXrcjJTn6swhQUp4gHCULPqaMqeM85omxbRW",
+  "created_at": "2026-12-08T23:02:32Z",
+  "reserve_usd_at_discovery": "0.0000065930501862254",
+  "fdv_usd_at_discovery": "0.02189474275"
+ },
+ {
+  "pool": "A7eLkSWMtebqtQGfPitBWVpBzLYi4hxCmUy5egJZ2ve5",
+  "name": "AMERICA / SOL",
+  "venue": "pumpswap",
+  "base_token": "3aqWc8fi7nFb9LC6JLZfVTL7fCRpRoATm51zGsw3fg9J",
+  "created_at": "2026-12-08T23:02:32Z",
+  "reserve_usd_at_discovery": "0.0119",
+  "fdv_usd_at_discovery": "62633.83317"
+ },
+ {
+  "pool": "FzeJ7Ru6ycRgEh3pw36fWs4WebSAzb6caTVqAroYJ1Au",
+  "name": "Pois / SOL",
+  "venue": "pumpswap",
+  "base_token": "E3ycfDBbExptPbgyYwhETEignHtVrn3oew2TyvAW2AVt",
+  "created_at": "2026-12-08T23:02:25Z",
+  "reserve_usd_at_discovery": "0.0478",
+  "fdv_usd_at_discovery": "49853.81795"
+ },
+ {
+  "pool": "A1FKbKRu7RXWJ1kkLwXUCuMY9qSHiU51nrxQtvVKSoZ8",
+  "name": "Buffett / SOL",
+  "venue": "pumpswap",
+  "base_token": "AzHW4a9bXLbXjSUNvkqRD8v9JtsPYGAUzLNH2peHpLz9",
+  "created_at": "2026-12-08T23:01:57Z",
+  "reserve_usd_at_discovery": "0.000744121203714154",
+  "fdv_usd_at_discovery": "0.03635651741"
+ },
+ {
+  "pool": "8syRf2B44hitLAFmdftEJ1f23U7oNTC21nDPEGSJKBEv",
+  "name": "ACT: N / SOL",
+  "venue": "pumpswap",
+  "base_token": "HpedtCrcAqrXrU166ZUfiWWi1951HVvT4qYgUnLhhEmT",
+  "created_at": "2026-12-08T23:01:23Z",
+  "reserve_usd_at_discovery": "0.0006015857138",
+  "fdv_usd_at_discovery": "10346.6136569083"
+ },
+ {
+  "pool": "4AGiUvD6Wn2kbZNwFJvAaZHj4k5G1jstSfycrU1PocJX",
+  "name": "bullieve / SOL",
+  "venue": "pumpswap",
+  "base_token": "v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump",
+  "created_at": "2026-12-08T23:01:22Z",
+  "reserve_usd_at_discovery": "76612.3095",
+  "fdv_usd_at_discovery": "1325817.71718266"
+ },
+ {
+  "pool": "FkEFxgHen9RPsd21cH4yNJo1h9ZB3TuCwzU6jUmiAx9b",
+  "name": "LOKI / SOL",
+  "venue": "pumpswap",
+  "base_token": "AnYL1bjNAEWVNe97RFBKMaFQinrajAt8f6wehvMFpump",
+  "created_at": "2026-12-08T23:01:13Z",
+  "reserve_usd_at_discovery": "2.1727",
+  "fdv_usd_at_discovery": "1.1916270118"
+ },
+ {
+  "pool": "CPZsywK8MkNsMsQuanSSxnwW6PYkAiFMszJmFtWsNmET",
+  "name": "soalna / SOL",
+  "venue": "pumpswap",
+  "base_token": "ENHVk3qdtugWM5hdJUpwWnHrc2gySzKsyMBwKUofpump",
+  "created_at": "2026-12-08T23:00:53Z",
+  "reserve_usd_at_discovery": "1.0421",
+  "fdv_usd_at_discovery": "0.5870213884"
+ },
+ {
+  "pool": "KF7CbDtYpqu5LCQZqTuWTHyRecmHSVSsrCsZM36zr8K",
+  "name": "GOLDCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "F5tRpTgQke3iwsZLEe8SByz8efwWwM3DhWmjqUz9fjwm",
+  "created_at": "2026-12-08T23:00:51Z",
+  "reserve_usd_at_discovery": "0.0000000758971090431426",
+  "fdv_usd_at_discovery": "422.1523326"
+ },
+ {
+  "pool": "9EoYVSCtqCRUdEFzPE1KDzYAAnXnfE5fE8SnUjkpPJE6",
+  "name": "\u30ed\u30c7\u30aa / SOL",
+  "venue": "pumpswap",
+  "base_token": "8FYKJ3U1G4hDZVjWDEpyJ2DUkNp1jrjGkxttQ1ZXeVjw",
+  "created_at": "2026-12-08T23:00:09Z",
+  "reserve_usd_at_discovery": "0.2977",
+  "fdv_usd_at_discovery": "34186.38097"
+ }
+]

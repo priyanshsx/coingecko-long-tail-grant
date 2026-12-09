@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "FM5HLJgxrehRhNRN2Hoiuq24s7X8DPaMkTrAodd1LggF",
+  "name": "FUCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "2UcqYeGG2waJRagLdqRxHjQ3umwqacF4TmqmRTtppump",
+  "created_at": "2026-11-11T09:30:32Z",
+  "reserve_usd_at_discovery": "1657.8706",
+  "fdv_usd_at_discovery": "1699.0417625146"
+ },
+ {
+  "pool": "D5YSMfk2Rzjm2SW4d6ZX9ge6jnNfMhpHB6JpF6NDu7XL",
+  "name": "woohao / SOL",
+  "venue": "pumpswap",
+  "base_token": "BLVpn8ofkjnAzpWGaVpspZ5bHTeXDbXFgX4vn3fkpump",
+  "created_at": "2026-11-11T09:10:02Z",
+  "reserve_usd_at_discovery": "2385.4382",
+  "fdv_usd_at_discovery": "1958.6548743164"
+ },
+ {
+  "pool": "B8NUCzvFLMzkQCcAEZUbbaKs8TmqoAPb6JUKEiNPkG4r",
+  "name": "xfill / SOL",
+  "venue": "pumpswap",
+  "base_token": "5obfMMi4cm9dkt6DQcWTunS5JQNJiBiHKghYb194pump",
+  "created_at": "2026-11-11T09:02:20Z",
+  "reserve_usd_at_discovery": "1334.6414",
+  "fdv_usd_at_discovery": "1276.4886761673"
+ }
+]

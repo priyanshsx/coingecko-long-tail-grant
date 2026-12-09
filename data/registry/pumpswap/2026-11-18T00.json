@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "7Dhfrnwrrtjxy5zk5gdXMChMT62s6qFwbhDYpAKMNPg7",
+  "name": "Caracal / SOL",
+  "venue": "pumpswap",
+  "base_token": "HvVnuBgXVVyRZxooQ41zmCcjVfVnF6i9CbFH9925pump",
+  "created_at": "2026-11-18T00:19:27Z",
+  "reserve_usd_at_discovery": "1328.6852",
+  "fdv_usd_at_discovery": "1398.27257651"
+ },
+ {
+  "pool": "8BH5Bk1buTQE86Wnd7vCFkFH9bEHSoJPLjSUddUKSjuy",
+  "name": "VICE 6 / SOL",
+  "venue": "pumpswap",
+  "base_token": "3p3MCchZS2E4qUYV3MYpgAdNLGduFLAQKQr3DoU3pump",
+  "created_at": "2026-11-18T00:11:03Z",
+  "reserve_usd_at_discovery": "1372.2591",
+  "fdv_usd_at_discovery": "1256.1292889045"
+ },
+ {
+  "pool": "2YP3Bw83YQHdnd9H2TqX77ZW6zVFqUjta9CHbBsvRJAJ",
+  "name": "GTAVI / SOL",
+  "venue": "pumpswap",
+  "base_token": "6wiaCq8oQiupFfeDU4ouAuYnCKXCch581HAmpvrxpump",
+  "created_at": "2026-11-18T00:10:10Z",
+  "reserve_usd_at_discovery": "1494.4638",
+  "fdv_usd_at_discovery": "1293.8999618616"
+ }
+]

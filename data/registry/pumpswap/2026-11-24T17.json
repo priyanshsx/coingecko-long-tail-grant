@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "FMNN8nPmmFu7DDZBCnuHtG5qYwXmEYMAQqbMKBQZWBiy",
+  "name": "$BOMBO / SOL",
+  "venue": "pumpswap",
+  "base_token": "DRv6ZqSDCSdr9LNhNEPkhTqsQ3ipZ5QUHDEBRyTBpump",
+  "created_at": "2026-11-24T17:05:14Z",
+  "reserve_usd_at_discovery": "2282.4477",
+  "fdv_usd_at_discovery": "1903.376509"
+ },
+ {
+  "pool": "3Qxb2vSZ2KqAgwqr1XBox4w8d9YQw4SzbschCRTHQ4BC",
+  "name": "SOLACE / SOL",
+  "venue": "pumpswap",
+  "base_token": "3f4Hu5JTMCEcgadoaxio9QJFsvvUpo61UHCMyp9npump",
+  "created_at": "2026-11-24T17:04:03Z",
+  "reserve_usd_at_discovery": "1391.2476",
+  "fdv_usd_at_discovery": "1268.4907063285"
+ },
+ {
+  "pool": "ExPnzr4T8gNQ4MiBiUVV44cAM6AhsqgMoDXKnB3yscND",
+  "name": "INU / SOL",
+  "venue": "pumpswap",
+  "base_token": "7kw3wJVAf5eaX1HjgFTNiruigtqwqrsPfYXQE8i8pump",
+  "created_at": "2026-11-24T17:02:41Z",
+  "reserve_usd_at_discovery": "1178.4048",
+  "fdv_usd_at_discovery": "1346.1294000348"
+ }
+]

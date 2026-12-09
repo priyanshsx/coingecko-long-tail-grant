@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "86ufP1F3MDJShDywDnoiHRU1meSqAfLezcqqHmEEchEJ",
+  "name": "DBEAST / SOL",
+  "venue": "pumpswap",
+  "base_token": "3aYnQvvgb43K2ebQhQjbawegrPVVkazrNH9Akyrumoon",
+  "created_at": "2026-11-25T03:17:47Z",
+  "reserve_usd_at_discovery": "0.012",
+  "fdv_usd_at_discovery": "2.5436563011"
+ },
+ {
+  "pool": "BPNxxxsviHbagAKiJyR5VXAYoPSebcBLa1ycnCeRou9",
+  "name": "ANT / SOL",
+  "venue": "pumpswap",
+  "base_token": "76EB6NkVpK5QWzUQgvXyCCCtEFX7E9Efq8thvJgupump",
+  "created_at": "2026-11-25T03:16:13Z",
+  "reserve_usd_at_discovery": "1263.8424",
+  "fdv_usd_at_discovery": "1360.8268833991"
+ },
+ {
+  "pool": "7Fqrj8mNh7UqqCuZapfmSEK4q8GJxs7cjUp4A4EyVzjW",
+  "name": "memecat / SOL",
+  "venue": "pumpswap",
+  "base_token": "J7hSb4BCEJnnwFuUVYR8wS18BW4SxGmmwoAxsQpXpump",
+  "created_at": "2026-11-25T03:13:17Z",
+  "reserve_usd_at_discovery": "1206.5306",
+  "fdv_usd_at_discovery": "1104.292465"
+ }
+]

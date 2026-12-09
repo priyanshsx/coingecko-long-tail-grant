@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "8PX1hY5KPUTuSEzHcyVDrgWRhsVA5xeavEZouuFKWgKJ",
+  "name": "MEMEMAN / SOL",
+  "venue": "pumpswap",
+  "base_token": "73c1ih4kbQsPWsEw35EeDwk4QgJ9mZMkM7LqJgYZpump",
+  "created_at": "2026-11-09T23:21:17Z",
+  "reserve_usd_at_discovery": "1507.7256",
+  "fdv_usd_at_discovery": "1324.9734462202"
+ },
+ {
+  "pool": "6CGDbXHdhHi3xaG9Xy8g6FBtv4jwgHeGQyoHT1gjS3Li",
+  "name": "SI / SOL",
+  "venue": "pumpswap",
+  "base_token": "377vooyXxovSQxoLk35DqfjtyRJNPQrc8pNYLte5pump",
+  "created_at": "2026-11-09T23:11:04Z",
+  "reserve_usd_at_discovery": "1226.394",
+  "fdv_usd_at_discovery": "1139.599708"
+ }
+]

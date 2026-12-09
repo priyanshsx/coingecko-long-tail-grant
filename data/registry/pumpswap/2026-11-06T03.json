@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "BNqRzuxKXCBUGBRgYmfCfH8CQZM15NQQGEs84e4JdAct",
+  "name": "MPGA / SOL",
+  "venue": "pumpswap",
+  "base_token": "3xgBHG43bZ7tWf98WeNEfvkMXuq6BR2x657rk9AHpump",
+  "created_at": "2026-11-06T03:28:43Z",
+  "reserve_usd_at_discovery": "2303.7132",
+  "fdv_usd_at_discovery": "2482.155195"
+ },
+ {
+  "pool": "5gzxF2FikrvRMHpz3CktDNqLF2WDMgxGNFZ2o2Kq529c",
+  "name": "CALLING / SOL",
+  "venue": "pumpswap",
+  "base_token": "5ve4fMHU4BsSgJvjF9NEMp5m9yNLqYkugPKbV7SZpump",
+  "created_at": "2026-11-06T03:26:44Z",
+  "reserve_usd_at_discovery": "1350.9927",
+  "fdv_usd_at_discovery": "1158.833944314"
+ },
+ {
+  "pool": "4xVrbUCSFrXMJHHhZmWduKY1nSLfhm2yhtaEV12QKG3M",
+  "name": "ELIZUBETH / SOL",
+  "venue": "pumpswap",
+  "base_token": "HgitrELLEjavWQqSB88CsqafhyczZeebRDRCqLYipNWy",
+  "created_at": "2026-11-06T03:24:38Z",
+  "reserve_usd_at_discovery": "1211.7505",
+  "fdv_usd_at_discovery": "1438.967652"
+ },
+ {
+  "pool": "CxGWJQHmNwhG5aicpC6r8tCoEovWjJYKT24x1rEYzaWM",
+  "name": "callinu / PUMP",
+  "venue": "pumpswap",
+  "base_token": "fF44qzhsdUR5VQuQAHYxxt25iHCrKadWM3fABAApump",
+  "created_at": "2026-11-06T03:09:52Z",
+  "reserve_usd_at_discovery": "1727.2025",
+  "fdv_usd_at_discovery": "1825.590021"
+ },
+ {
+  "pool": "FnWodpa1q5g26gyXRG9FmsLTqPANqF2vZeF5bynbANFY",
+  "name": "CALLING / PUMP",
+  "venue": "pumpswap",
+  "base_token": "C8DkGvb1Ee1kMjjkwektDnyZf88hWKc95PaUASNjpump",
+  "created_at": "2026-11-06T03:06:23Z",
+  "reserve_usd_at_discovery": "4327.9494",
+  "fdv_usd_at_discovery": "5256.1280025288"
+ }
+]

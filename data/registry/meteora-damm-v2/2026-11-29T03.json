@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "4Q7Htpv6RibVzdfzaNkLLgxJwNPR8HQyNtKbp1E3NuAq",
+  "name": "TESLA / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5esgesqyKas1vSpAqYtmaEWVomLrqLbvy6iuYD3oXFs8",
+  "created_at": "2026-11-29T03:13:03Z",
+  "reserve_usd_at_discovery": "3.5245",
+  "fdv_usd_at_discovery": "0.09294723241"
+ }
+]

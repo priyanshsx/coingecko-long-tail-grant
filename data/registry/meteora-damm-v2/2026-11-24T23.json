@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "281rJ9jNitCWbUrd1AeoXtAy6GxcpvPZKszUamfVsfej",
+  "name": "CSR / 4CHAN",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-24T23:18:03Z",
+  "reserve_usd_at_discovery": "9.0363",
+  "fdv_usd_at_discovery": "35179.79573"
+ },
+ {
+  "pool": "HjZajdZy6nkhPeUTXK4WjC1cQLDa5z4uvKQ9p9XhvfW8",
+  "name": "CSR / RTM",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-24T23:16:20Z",
+  "reserve_usd_at_discovery": "9.2356",
+  "fdv_usd_at_discovery": "35051.62371"
+ },
+ {
+  "pool": "HWkUYKNXexrHuSB9Uv9AR4gNEDhwwEpvRFeGQLg3GoAw",
+  "name": "CSR / DIGS",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-24T23:16:04Z",
+  "reserve_usd_at_discovery": "8.3585",
+  "fdv_usd_at_discovery": "35191.07879"
+ },
+ {
+  "pool": "EBQNayoghvKq4GbFKmPmQ4TW2beY4p97Lv2b6yZoa3bP",
+  "name": "CSR / Smoove",
+  "venue": "meteora-damm-v2",
+  "base_token": "9xzmB67zWX8PJiGpQFbWuNBXTqyPpu2qV3mxQfhqUREV",
+  "created_at": "2026-11-24T23:15:27Z",
+  "reserve_usd_at_discovery": "5.0712",
+  "fdv_usd_at_discovery": "35225.98545"
+ }
+]

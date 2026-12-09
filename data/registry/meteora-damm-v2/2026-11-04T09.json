@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "55Gq9NDNFDwZAk488Awfsdou1nLuwN8cdyg2DBVuo7Zb",
+  "name": "CONFUSED / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "nXXgWKARYtcYCrwJXoME5W5dqRGZUkADYro5DUi7hjg",
+  "created_at": "2026-11-04T09:59:53Z",
+  "reserve_usd_at_discovery": "0.5599",
+  "fdv_usd_at_discovery": "0.3165837079"
+ },
+ {
+  "pool": "HDMzfgFHakJuvVccz1pL85qcEUYVkCfbea8YVAJ87s45",
+  "name": "MAMESUKE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "GDQjFfMnhqHWNoZKw2jEC3Rn4Vt3kv9cAGFb5mTu2tDh",
+  "created_at": "2026-11-04T09:49:31Z",
+  "reserve_usd_at_discovery": "0.4274",
+  "fdv_usd_at_discovery": "0.2162709093"
+ },
+ {
+  "pool": "J2KDnGFJAahbAHBNV2nfjmWRoLzioT6SgXeE8pQWHHoN",
+  "name": "AMD / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5SGmBeyoCp6J2rQvXXe8H7oZ6B8jebu2sGjYwVMY9dxV",
+  "created_at": "2026-11-04T09:19:25Z",
+  "reserve_usd_at_discovery": "0.4334",
+  "fdv_usd_at_discovery": "0.2170429274"
+ }
+]

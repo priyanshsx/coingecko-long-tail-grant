@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6LHLDdfB54L1XQnGC8MrQNUBYnsmxAHJetXzwZTyFwia",
+  "name": "SWRDXSTFF / SOL",
+  "venue": "pumpswap",
+  "base_token": "Csoj9XHJfBAxsKswqKKBENnGeoRDHtACfyYi7HmJpump",
+  "created_at": "2026-11-20T03:20:33Z",
+  "reserve_usd_at_discovery": "2132.371",
+  "fdv_usd_at_discovery": "1664.0358153183"
+ },
+ {
+  "pool": "5aaYk53FkfwKubX51W6GCmSbXUUXBcXU4GkHVtirCLbv",
+  "name": "Snowflake / SOL",
+  "venue": "pumpswap",
+  "base_token": "GtGuiVyFuGGvDJbdS4tYRCqniB6is8tZiTN9Z7fSpump",
+  "created_at": "2026-11-20T03:18:17Z",
+  "reserve_usd_at_discovery": "1267.0847",
+  "fdv_usd_at_discovery": "1433.2157046698"
+ },
+ {
+  "pool": "5AnhFUWmc1eTNEcKELvNEWbRWudnJJgmUd9Z8tSWoYtG",
+  "name": "GODF / SOL",
+  "venue": "pumpswap",
+  "base_token": "12aK2Xz5n7yaFZNAxoNTSS3nAJy3yuUjX41b2cQSpump",
+  "created_at": "2026-11-20T03:08:51Z",
+  "reserve_usd_at_discovery": "1099.6615",
+  "fdv_usd_at_discovery": "1007.5928582328"
+ },
+ {
+  "pool": "AEqriE9AUnTBMvSRE1yXYHWfD3ZrqMUWJ2PQMUynJTXT",
+  "name": "BEAR / TSLAx",
+  "venue": "pumpswap",
+  "base_token": "DCPm44cT9i39HjR13QHYgxkR7wEx9TDeniGuayB5pump",
+  "created_at": "2026-11-20T03:02:53Z",
+  "reserve_usd_at_discovery": "2236.3914",
+  "fdv_usd_at_discovery": "2068.2545587949"
+ }
+]

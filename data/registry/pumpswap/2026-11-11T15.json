@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "4TVdNs6ZrLuhRVSqkJde25TjknvszAkBFJUzWh3iS1EX",
+  "name": "PINCHE / SOL",
+  "venue": "pumpswap",
+  "base_token": "J8wTCpixaFM3qh9wiUxAySseh8w2dMqsBMXPQB1Hpump",
+  "created_at": "2026-11-11T15:30:06Z",
+  "reserve_usd_at_discovery": "1313.7561",
+  "fdv_usd_at_discovery": "1671.070413"
+ },
+ {
+  "pool": "3kSopKqpGdR7CeR5BUxUsNFL4TCDQ1ahb1bfrAWH5VKk",
+  "name": "M\u0101o / SOL",
+  "venue": "pumpswap",
+  "base_token": "AWL7bYYUH3StCYySsyHPb5Gog5VC7SxWrbR3TTHspump",
+  "created_at": "2026-11-11T15:09:23Z",
+  "reserve_usd_at_discovery": "2451.6879",
+  "fdv_usd_at_discovery": "2410.7767368157"
+ },
+ {
+  "pool": "2RUqbjHc3LdEcw125WRhYWCQBmTwpL7ZeU3jPRsZtPJV",
+  "name": "Preacha / SOL",
+  "venue": "pumpswap",
+  "base_token": "AgJo2dWfLcT5GWj5Hy6XXhV1GWLR7yCcARnywzLVpump",
+  "created_at": "2026-11-11T15:03:36Z",
+  "reserve_usd_at_discovery": "95.3216",
+  "fdv_usd_at_discovery": "2369.5686453297"
+ }
+]

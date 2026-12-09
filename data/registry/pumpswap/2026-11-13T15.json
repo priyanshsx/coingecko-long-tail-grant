@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "99ARZ6Ma16sJXmmPrpjNyLH8d2p8JdKgGZ5RD9E9BZ7a",
+  "name": "RWA / SOL",
+  "venue": "pumpswap",
+  "base_token": "CczMv6GBMyFgybUKgRrbUxPwYrju7vqJv5L9FR2Hpump",
+  "created_at": "2026-11-13T15:17:42Z",
+  "reserve_usd_at_discovery": "1243.1376",
+  "fdv_usd_at_discovery": "1307.6173699659"
+ },
+ {
+  "pool": "H2gYgajGZERmaWPUrHWvA3F4kKhsS9kmX92syedqiYtq",
+  "name": "DICKBUTT / SOL",
+  "venue": "pumpswap",
+  "base_token": "2jj2M89bjusTbdu7CAPW4tWFgmF95dXDACzaPkcNpump",
+  "created_at": "2026-11-13T15:15:35Z",
+  "reserve_usd_at_discovery": "21068.9564",
+  "fdv_usd_at_discovery": "112763.991481314"
+ },
+ {
+  "pool": "29CWnZ63a9ckiNMqQBaottVKdvSATDHZdN4inJd3eHev",
+  "name": "PILL / SOL",
+  "venue": "pumpswap",
+  "base_token": "2KbYJiBRLqWakPj5uvwnGsySA7VKxW4pSEidSkSHpump",
+  "created_at": "2026-11-13T15:00:06Z",
+  "reserve_usd_at_discovery": "1372.073",
+  "fdv_usd_at_discovery": "1315.5781285174"
+ }
+]

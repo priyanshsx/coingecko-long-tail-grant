@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "FoGP1qwmfPgx3Avjfu94sFXKBnMCUHD4u4NdduRCFU9F",
+  "name": "Charity / SOL",
+  "venue": "pumpswap",
+  "base_token": "HoKL2uYp373qybUYwRZuAkK1wNP9HXhpxFF2dJGhpump",
+  "created_at": "2026-11-28T17:13:32Z",
+  "reserve_usd_at_discovery": "1323.0924",
+  "fdv_usd_at_discovery": "1237.2437661189"
+ },
+ {
+  "pool": "H8BApgwXmvFoTgGfJmBsmeSDHFnBjEynGLjYRHDSBHpq",
+  "name": "MoonBoy / SOL",
+  "venue": "pumpswap",
+  "base_token": "8RbqPU5KTSTQiW1cKpiEM5yQM7ToTsiJzYkhD1K6pump",
+  "created_at": "2026-11-28T17:10:41Z",
+  "reserve_usd_at_discovery": "1194.8509",
+  "fdv_usd_at_discovery": "1311.0578362449"
+ },
+ {
+  "pool": "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2",
+  "name": "nelson / SOL",
+  "venue": "pumpswap",
+  "base_token": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+  "created_at": "2026-11-28T17:08:43Z",
+  "reserve_usd_at_discovery": "9043.0232",
+  "fdv_usd_at_discovery": "16135.4016499304"
+ },
+ {
+  "pool": "9q2GcFjVTKJnufdvwHXhJvUFD78avXAcDKfXKJc99jC3",
+  "name": "CIP / SOL",
+  "venue": "pumpswap",
+  "base_token": "5EsaNeYX2wD5qTk87SGnv62JHz7nFWSwu18Dj2Ujpump",
+  "created_at": "2026-11-28T17:06:25Z",
+  "reserve_usd_at_discovery": "1418.5522",
+  "fdv_usd_at_discovery": "1411.6934387314"
+ },
+ {
+  "pool": "BqF9LyuSFeRELpJAAetcyYjD5NJJQ7AmdT9dFJBhAWqx",
+  "name": "OOPS / SOL",
+  "venue": "pumpswap",
+  "base_token": "CN8pajasY5HmK9iDJ4mCEjGk9YQYXb8pDToR1h8fpump",
+  "created_at": "2026-11-28T17:00:05Z",
+  "reserve_usd_at_discovery": "3.9895",
+  "fdv_usd_at_discovery": "4.512465358"
+ }
+]

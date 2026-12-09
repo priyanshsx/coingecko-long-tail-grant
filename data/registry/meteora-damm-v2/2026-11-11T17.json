@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "HAvKxhfZDDJxXXXY7DHNd9RgFbVCBDhdzSfDc526hRH",
+  "name": "TIKTOK / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4hDgg4HBSfbsPajeW6mvSv7778YQVJQWEGHnM5nM8mhc",
+  "created_at": "2026-11-11T17:50:20Z",
+  "reserve_usd_at_discovery": "7.4857",
+  "fdv_usd_at_discovery": "12.80015655"
+ },
+ {
+  "pool": "8hhQP1HKsngBFHzgWPVkaWAMvzRq5dsPnh4cZgAa4AsM",
+  "name": "Hope / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "GxRPJsRK9TE9EgBhLxrFGcRYLGqPJe4fxtiPmdXCpump",
+  "created_at": "2026-11-11T17:49:44Z",
+  "reserve_usd_at_discovery": "5.0643",
+  "fdv_usd_at_discovery": "18017.8476356102"
+ }
+]

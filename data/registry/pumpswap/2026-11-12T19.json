@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "8DuBSinxSX7KbZCU9KBRxecLSMvNjod6DTLM88TDUCvb",
+  "name": "3 / SOL",
+  "venue": "pumpswap",
+  "base_token": "BAMB2EWFrQkcsjM4ePvGu5R64NVjNuEfDS2At7Qhpump",
+  "created_at": "2026-11-12T19:27:48Z",
+  "reserve_usd_at_discovery": "1147.0151",
+  "fdv_usd_at_discovery": "1353.2059310749"
+ },
+ {
+  "pool": "CAAEYHK7XdMiLsaji2PtPEAyo7da6EoEDNBZ5u1qnXuS",
+  "name": "SCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "5dcLfACWzsHMRZJK1X3i5Uki9eyizeqJ5uW5TwSpump",
+  "created_at": "2026-11-12T19:21:36Z",
+  "reserve_usd_at_discovery": "34.0254",
+  "fdv_usd_at_discovery": "1.2876420074"
+ },
+ {
+  "pool": "F8vSqsDdYhjzWXL73XbeugVzBi9eomTE4AAJWNW9Z4GH",
+  "name": "Krillion / SOL",
+  "venue": "pumpswap",
+  "base_token": "7zV4gfwUj31GRAnHBmW1hNx5sfHRBMeA9yAgsxt3pump",
+  "created_at": "2026-11-12T19:20:32Z",
+  "reserve_usd_at_discovery": "4736.6219",
+  "fdv_usd_at_discovery": "5234.104388098"
+ },
+ {
+  "pool": "5xy9EC3zuiJqS8yNwf7eBVFw7a6LtJDDYVLk9Es99R2y",
+  "name": "MaWin / SOL",
+  "venue": "pumpswap",
+  "base_token": "FMK5RyfhwcPaRUYaRQ5jAG3VNiVyYR5iq57TBhnPpump",
+  "created_at": "2026-11-12T19:08:19Z",
+  "reserve_usd_at_discovery": "1268.6695",
+  "fdv_usd_at_discovery": "1256.814122"
+ }
+]

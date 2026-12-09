@@ -1,0 +1,182 @@
+[
+ {
+  "pool": "2KqGsLG4zFL5FTCDyG4CBtuUfv1CGy2tWYrgyzeg3eiZ",
+  "name": "Blip / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FnpvcjuNRZtZgPxwZ9jTRxrbNcuxsx9gwS4XXUoB2enN",
+  "created_at": "2026-12-07T01:37:57Z",
+  "reserve_usd_at_discovery": "1.2304",
+  "fdv_usd_at_discovery": "0.7273045077"
+ },
+ {
+  "pool": "71BjaqjN8ZfipcbReMiRVLKThX9njujfdJVAhSJiq8Uu",
+  "name": "BTC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FQWWSsPvUSMRZtC9dmhsy1QWwtBuA2sN2mFkjJpxpump",
+  "created_at": "2026-12-07T01:37:26Z",
+  "reserve_usd_at_discovery": "0.000000565449372965452",
+  "fdv_usd_at_discovery": "608.8589393"
+ },
+ {
+  "pool": "C9JLnRUxjCUjzj7TYFmQiUf32QdhDpKdq5djmvDPrgJe",
+  "name": "USDC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "BLZUpFSVdVQEMVLqewbidad6uWca8c1NrEeyrs385s5M",
+  "created_at": "2026-12-07T01:36:49Z",
+  "reserve_usd_at_discovery": "1.2714",
+  "fdv_usd_at_discovery": "0.7236215283"
+ },
+ {
+  "pool": "Fq3ykWW3Km9suLn2L3CVYGNpmdQXhJpsCVLVpBZdqiAB",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "3KBaoZgj837e3WKX18naqpb5ADLXYff8NbiiyC62sqpR",
+  "created_at": "2026-12-07T01:36:28Z",
+  "reserve_usd_at_discovery": "0.5253",
+  "fdv_usd_at_discovery": "0.3054799865"
+ },
+ {
+  "pool": "ACJ3aVZDUbKuXq44zN7nymE658MKreuf9JYNwng2wLHN",
+  "name": "Satoshi / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Dg4VzLyJzKvXfbqYmPd9CEPsEMWtMWwyYJUJUKVNkLvy",
+  "created_at": "2026-12-07T01:35:14Z",
+  "reserve_usd_at_discovery": "1.4366",
+  "fdv_usd_at_discovery": "50.3756387064"
+ },
+ {
+  "pool": "HLNA3qee2yxxq5zh2un7ScSwYTwVpN6CxWP1yv15NN3f",
+  "name": "Adamtoshi / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Abh6HZyoDKvpizN2wmsdaWJqqaZmLXempDor19LpwifG",
+  "created_at": "2026-12-07T01:34:16Z",
+  "reserve_usd_at_discovery": "0.024",
+  "fdv_usd_at_discovery": "626.1053267761"
+ },
+ {
+  "pool": "79fvPYH9fwcY9T68KzCTXS7neKcBneGi1HPaFNZBg6C6",
+  "name": "ADAM / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DurrJJwuP7w7d6JFVTvzfjRnfDRQUhRPvwtivLxEpump",
+  "created_at": "2026-12-07T01:32:18Z",
+  "reserve_usd_at_discovery": "0.0000011309021017357",
+  "fdv_usd_at_discovery": "464.7948191"
+ },
+ {
+  "pool": "8ru9BRsPNDYc59jNE1A3bS838QSUS4q97FJToxJpsqY9",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "GKEE5N6EJ56bVHGn2TaeXj2buw7NNAuzfkYKpQR4mCd",
+  "created_at": "2026-12-07T01:32:02Z",
+  "reserve_usd_at_discovery": "3.8482",
+  "fdv_usd_at_discovery": "2.1693529132"
+ },
+ {
+  "pool": "9NwJNvqJxvkDfZackshdcRMqDYe2jBvEbEc24GQvf76o",
+  "name": "LAURA / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7NFzHNy9dkm5xnUDivqvRDtACj2PccqqKTssgKgwM9dJ",
+  "created_at": "2026-12-07T01:30:58Z",
+  "reserve_usd_at_discovery": "1.0993",
+  "fdv_usd_at_discovery": "0.5516400096"
+ },
+ {
+  "pool": "G81xhFydUUXrJkKoNCJB83MTEzvyfxkKEBbFPAB6AiAg",
+  "name": "HIKIKOMORI / ZEC",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-12-07T01:30:52Z",
+  "reserve_usd_at_discovery": "105.5961",
+  "fdv_usd_at_discovery": "154337.956767722"
+ },
+ {
+  "pool": "Qdv5V2rjk6MJoVziPQFVfU3NuvtpaQ7NZkF3yH771cH",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DDRMdKBuZtzcTYHbtVv9xrmwqsLEKzK3BFEKJPhJrA67",
+  "created_at": "2026-12-07T01:28:59Z",
+  "reserve_usd_at_discovery": "0.573",
+  "fdv_usd_at_discovery": "0.3324020011"
+ },
+ {
+  "pool": "EVHetr6rDXMwnKS6vGi9rPKukPVg4DnuagcmZSAEQGkj",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5KxpHxjuiogkDUsPc18cNubjzkv8WvzkGMrbYBMVe999",
+  "created_at": "2026-12-07T01:28:15Z",
+  "reserve_usd_at_discovery": "0.9372",
+  "fdv_usd_at_discovery": "0.544085571"
+ },
+ {
+  "pool": "2e3u1RMU2ii17Np2a9yfVNEm9Y1qd9p2H9wCqnxnQWUn",
+  "name": "ABTC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "Aecno152Ja5xtEF4WrcRTij8TwDjPHuSYcNqoRrfH6MJ",
+  "created_at": "2026-12-07T01:27:17Z",
+  "reserve_usd_at_discovery": "0.00009156501081",
+  "fdv_usd_at_discovery": "17570.7637047548"
+ },
+ {
+  "pool": "5kTWb1HijMGUGQdZgQfKdqUWaSabNLrrGvhMy8R2BZrL",
+  "name": "ABTC / WBTC",
+  "venue": "meteora-damm-v2",
+  "base_token": "Dxbv4Ly3NYS8dBNov7rVWHq76GNtrwAr1psrLHbNETCH",
+  "created_at": "2026-12-07T01:26:41Z",
+  "reserve_usd_at_discovery": "4797.6842",
+  "fdv_usd_at_discovery": "4890.2569255966"
+ },
+ {
+  "pool": "AyWBLThh4JARmqfLz196DSbycDbd1XgMxGeZjycbRzyi",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EUD4t3875tpwq8vJcpr8jvVgWN9wCvvZbb15TJK81cBE",
+  "created_at": "2026-12-07T01:25:40Z",
+  "reserve_usd_at_discovery": "0.4022",
+  "fdv_usd_at_discovery": "0.2399730951"
+ },
+ {
+  "pool": "61YaNoMjy68MkPK36YZUsW33uEMoxsRHa2GcuQdiMawt",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "7W1HL1w1Zz2deJkG6G4tNdTpUUeWei8jUaQrkfqdhCTT",
+  "created_at": "2026-12-07T01:25:22Z",
+  "reserve_usd_at_discovery": "1.3147",
+  "fdv_usd_at_discovery": "277.6673773316"
+ },
+ {
+  "pool": "2CgZbJKjEEz2EqDdB2qqTMwoxz3CCw62tkFBvSeUeqmm",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "zScJ3o7Tk1uuhvMrHQfW77Sg1mANWMFtAJmPFYrfr3m",
+  "created_at": "2026-12-07T01:25:19Z",
+  "reserve_usd_at_discovery": "0.000108509957225841",
+  "fdv_usd_at_discovery": "15186.9370882665"
+ },
+ {
+  "pool": "Hvi3XreLTZBE7VL49bzhiWb7yoWmdFFcRkrmNQhvnxbL",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "E9mq1pVx1UfnTa63Z5yERQk31rsu8q1GskWEXhN1S999",
+  "created_at": "2026-12-07T01:24:47Z",
+  "reserve_usd_at_discovery": "0.8775",
+  "fdv_usd_at_discovery": "0.4558699572"
+ },
+ {
+  "pool": "APvCAoRak6pDCnCLivWj6FKGLMpqXcDR3PhsrDPEbgVh",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "DyaJ2HfcfSRQienhxqgJdY57JcpTuhtuLENnQ9A11y6B",
+  "created_at": "2026-12-07T01:24:40Z",
+  "reserve_usd_at_discovery": "0.000002301527684",
+  "fdv_usd_at_discovery": "5931.7197035048"
+ },
+ {
+  "pool": "BkNVgKKezCsDZD5hyhVADdgr3CvdnvYaNeJ8p9M6bnso",
+  "name": "BITCOINER / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "4V9YtKD95fDRvMiQwPcBCuttokALoihmKM3MYYo556AC",
+  "created_at": "2026-12-07T01:24:21Z",
+  "reserve_usd_at_discovery": "0.0000008488824545",
+  "fdv_usd_at_discovery": "5507.2799944064"
+ }
+]

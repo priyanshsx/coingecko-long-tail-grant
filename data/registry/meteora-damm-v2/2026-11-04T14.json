@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "4dMehFzJHxt11wn6HQh6BNx9dCnDb7RYXq7LzgM5SStr",
+  "name": "S.A.N / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "G2dA7uxuBjCDfnxat9dMnBVpAsdGpjUB4uVjfKitqMxx",
+  "created_at": "2026-11-04T14:58:21Z",
+  "reserve_usd_at_discovery": "0.5057",
+  "fdv_usd_at_discovery": "0.280402469"
+ },
+ {
+  "pool": "4WswbjAXtEQjbfzVw35DeF6wz6ZKThFDkK7CsnV3YAqf",
+  "name": "OPP / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "oppVJLf5VEevoDHLGuHdyhb5iiNM6tiRXUYuZ7ygqNA",
+  "created_at": "2026-11-04T14:27:12Z",
+  "reserve_usd_at_discovery": "115.5827",
+  "fdv_usd_at_discovery": "2436.978881"
+ },
+ {
+  "pool": "DPbhpagSXPqWeNyUaz5bHUWp66e1g3uBZRGCPKCQe9Ur",
+  "name": "PIRATE / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "yg6SqHMwGKpFmJUe1QsAA8J8nHjcagbxPDX7pXpkMa5",
+  "created_at": "2026-11-04T14:22:58Z",
+  "reserve_usd_at_discovery": "0.5678",
+  "fdv_usd_at_discovery": "0.3104939413"
+ },
+ {
+  "pool": "HkyYxpgdreUp1gWsMW4RPgFbj29yBaPvoEchFZXcwYuT",
+  "name": "SIC / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "EXBUJbRvwjGcPp84QEAsJ7zzL91WY38dikg6kuCEC2nc",
+  "created_at": "2026-11-04T14:22:40Z",
+  "reserve_usd_at_discovery": "0.3853",
+  "fdv_usd_at_discovery": "0.1983068312"
+ },
+ {
+  "pool": "DRPh9QmuvQfoQsYCg2hPdbELnkZkho93PBqP4sDGmnDv",
+  "name": "MURICA / JUP",
+  "venue": "meteora-damm-v2",
+  "base_token": "USAn1tX6F7s46JLzeSs1x6FL1eo9h6P4KcJYY49Utbf",
+  "created_at": "2026-11-04T14:05:37Z",
+  "reserve_usd_at_discovery": "18.0899",
+  "fdv_usd_at_discovery": "832.8649433"
+ }
+]

@@ -24,7 +24,8 @@ from datetime import datetime, timezone
 import pandas as pd
 
 from config import (VENUES, COHORT_DAYS, POOLS_PER_DAY, CHECKPOINTS,
-                    PULL_WINDOWS_MIN, OUTPUT_DIR, DECIMALS, NETWORK)
+                    PULL_WINDOWS_MIN, OUTPUT_DIR, DECIMALS, NETWORK,
+                    ACTIVE_DAY_VOLUME_USD, ACTIVE_SENSITIVITY_USD)
 from coingecko import CoinGecko
 from discover import launch_days, discover_day, parse_ts
 from inspector import candles_to_frame, inspect
@@ -77,10 +78,17 @@ def summarise(group):
     out = {"pools": len(group), "excluded": len(group) - len(included)}
 
     for n in CHECKPOINTS:
-        col = included.get(f"trading_d{n}", pd.Series(dtype=object))
+        col = included.get(f"active_d{n}", pd.Series(dtype=object))
+        volume = pd.to_numeric(included.get(f"volume_d{n}", pd.Series(dtype=float)), errors="coerce").dropna()
         out[f"eligible_d{n}"] = int(col.notna().sum())
-        out[f"share_trading_d{n}"] = share(col)
+        out[f"share_active_d{n}"] = share(col)
         out[f"median_return_d{n}"] = median(included.get(f"return_d{n}", pd.Series(dtype=float)))
+
+        # The same share at other volume thresholds, to show how much the line matters
+        out[f"share_active_d{n}_by_threshold"] = {
+            str(usd): (float((volume >= usd).mean()) if len(volume) else None)
+            for usd in ACTIVE_SENSITIVITY_USD
+        }
 
     for label in PULL_WINDOWS_MIN:
         out[f"share_pulled_within_{label}"] = share(tracked.get(f"pulled_within_{label}", pd.Series(dtype=object)))
@@ -159,6 +167,7 @@ def main():
     for (venue, day), group in pools.groupby(["venue", "launch_date"]):
         cohort_rows.append({"venue": venue, "launch_date": day, **summarise(group)})
     cohorts = pd.DataFrame(cohort_rows)
+    cohorts = cohorts[[c for c in cohorts.columns if not c.endswith("_by_threshold")]]
 
     summary = {
         "network": NETWORK,
@@ -183,7 +192,8 @@ def main():
     manifest = {
         "generated_at": summary["generated_at"],
         "settings": {"days": args.days, "per_day": args.per_day, "venues": list(VENUES),
-                     "checkpoints": CHECKPOINTS, "decimals": DECIMALS},
+                     "checkpoints": CHECKPOINTS, "decimals": DECIMALS,
+                     "active_day_volume_usd": ACTIVE_DAY_VOLUME_USD},
         "api": {"plan": cg.plan, "calls": cg.calls, "cache_hits": cg.cache_hits,
                 "errors": len(cg.errors), "first_errors": cg.errors[:10]},
         "sha256": {name: sha256(path) for name, path in files.items()},
@@ -195,7 +205,7 @@ def main():
     for v in VENUES:
         s = summary["venues"][v]
         print(f"  {VENUES[v]['display']}: {s['pools']} pools, {s['excluded']} excluded | "
-              f"trading at day 7: {s['share_trading_d7']} | pulled within 24h: {s['share_pulled_within_24h']}")
+              f"active at day 7: {s['share_active_d7']} | pulled within 24h: {s['share_pulled_within_24h']}")
     print(f"Outputs written to {OUTPUT_DIR}")
 
 

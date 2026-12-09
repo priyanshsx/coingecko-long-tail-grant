@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "BqKXfD6nWzZKhPz6pRQcShyW2SGMBctxyTCYHEK3MnKH",
+  "name": "Milo / SOL",
+  "venue": "pumpswap",
+  "base_token": "Cz1bmoA8PW2p8iS5ugxYzhAM1QQg6bRyNp6CmrKui2hL",
+  "created_at": "2026-11-23T06:15:30Z",
+  "reserve_usd_at_discovery": "1403.4829",
+  "fdv_usd_at_discovery": "1326.007451"
+ },
+ {
+  "pool": "DyN6hYS8o2RrwvhXM29SiSHpqdM58CshmdbvuFfftwBT",
+  "name": "SOLAI / SOL",
+  "venue": "pumpswap",
+  "base_token": "SoL6dMHSn8Aa5YrrJaHdcuXnb4ZPvzniLUeqDn6oRai",
+  "created_at": "2026-11-23T06:08:53Z",
+  "reserve_usd_at_discovery": "1235.5515",
+  "fdv_usd_at_discovery": "1151.2027148536"
+ },
+ {
+  "pool": "Heg41n79DMeye3os5PQ6a2WjcFc79GvfXEKw21sEbP22",
+  "name": "latecoin / SOL",
+  "venue": "pumpswap",
+  "base_token": "DeDV6mJTGyukQwxKhLeTuj67nyJxi8WwNpA5zRSjpump",
+  "created_at": "2026-11-23T06:07:21Z",
+  "reserve_usd_at_discovery": "1623.5192",
+  "fdv_usd_at_discovery": "1557.088083"
+ },
+ {
+  "pool": "EH1v24tp5jt1PvvU8VLRYZYr8ry1m4ZKuQWuJqVXtrv6",
+  "name": "SI / SOL",
+  "venue": "pumpswap",
+  "base_token": "54VRJPUBK7Paza2WnRirUJm5ZwSyaDkDQjD2LkJwccGE",
+  "created_at": "2026-11-23T06:01:16Z",
+  "reserve_usd_at_discovery": "1381.7702",
+  "fdv_usd_at_discovery": "1341.346565054"
+ }
+]

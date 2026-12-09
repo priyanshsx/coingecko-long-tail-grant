@@ -1,0 +1,83 @@
+[
+ {
+  "pool": "6SombgX8d8eceE6fjfpDzBnzgdtYfqhfT1etCp4TQLTA",
+  "name": "Tetsuo / SOL",
+  "venue": "pumpswap",
+  "base_token": "5Kd2ae1YpWVLAnM2tjwvQfVmtHcK7ww3x2ysuUZ8pump",
+  "created_at": "2026-12-01T13:08:24Z",
+  "reserve_usd_at_discovery": "1026.9183",
+  "fdv_usd_at_discovery": "1159.9723284076"
+ },
+ {
+  "pool": "A7KwW45ZpmYdNKQWNmS2HXkrvXgCwsQsNJdqVG7SZD7g",
+  "name": "fomo / SOL",
+  "venue": "pumpswap",
+  "base_token": "SvH2iviHGsYP7r3csHS9eiC5hTSghziuyNZxTzFpump",
+  "created_at": "2026-12-01T13:07:25Z",
+  "reserve_usd_at_discovery": "1295.0409",
+  "fdv_usd_at_discovery": "1417.695409"
+ },
+ {
+  "pool": "DxddnAnrB3xsJHRuZv2PPWQoxHyDRFRcNmY2cuvR4XMp",
+  "name": "NVIDIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "FBisTdQ31hdzTXJ5urJWMY41UrNMLdHhnNRrMYyRpump",
+  "created_at": "2026-12-01T13:07:12Z",
+  "reserve_usd_at_discovery": "1127.4361",
+  "fdv_usd_at_discovery": "1281.500335803"
+ },
+ {
+  "pool": "GpijaLpjhjEB1KH6o8adJffJa6QqzNsPRRPCC6UhVGaj",
+  "name": "Coin / SOL",
+  "venue": "pumpswap",
+  "base_token": "2J4TtGDKScEFF8rY2wpbZDaSTLLLMmrDj1J7Y9bmyoPg",
+  "created_at": "2026-12-01T13:06:44Z",
+  "reserve_usd_at_discovery": "0.001450101989",
+  "fdv_usd_at_discovery": "28.3176101"
+ },
+ {
+  "pool": "3c4zoov86e3gD8XxSMVG2tURncxvLn2byPRYM5wFdZ7Q",
+  "name": "1 / BULLCAT",
+  "venue": "pumpswap",
+  "base_token": "2bCCHQadi4QeHWPKG3w13siCyWWQPgkFtniouTqVpump",
+  "created_at": "2026-12-01T13:05:01Z",
+  "reserve_usd_at_discovery": "0.00000000514405325760329",
+  "fdv_usd_at_discovery": "99283.6968956194"
+ },
+ {
+  "pool": "Bvy14vhBtNEhzrrsJZy1vUkwpJm9GbKoi2gH4nD1HjGe",
+  "name": "BAG / SOL",
+  "venue": "pumpswap",
+  "base_token": "7j6FALym1ishXWiqqRgT3xoAkjTvVKizae9Ze2Shpump",
+  "created_at": "2026-12-01T13:04:17Z",
+  "reserve_usd_at_discovery": "1928.5567",
+  "fdv_usd_at_discovery": "1853.0200862148"
+ },
+ {
+  "pool": "BqKBwq75gj29SkKKBqKFozp9RkhUserB32JLwCAouag6",
+  "name": "DOGE / SOL",
+  "venue": "pumpswap",
+  "base_token": "9maU4zo5AFvXNf4yEBvJRt1omPecq7tK3F2KB2otpump",
+  "created_at": "2026-12-01T13:03:30Z",
+  "reserve_usd_at_discovery": "9.6789",
+  "fdv_usd_at_discovery": "6.198107736"
+ },
+ {
+  "pool": "E23LD8iX667u39ZPobx9PMYVh6AkVs1DNL9U3ydRa9J",
+  "name": "astroid / SOL",
+  "venue": "pumpswap",
+  "base_token": "7j2WNBc1xgKfVke9UzkRDHpxR7cAQ6qHo44LtRdNpump",
+  "created_at": "2026-12-01T13:03:10Z",
+  "reserve_usd_at_discovery": "0.8319",
+  "fdv_usd_at_discovery": "0.4797487014"
+ },
+ {
+  "pool": "7jL5GBvYPnYPw9iY2Tg3frr8T9K3r2iURNT64mEfaHhd",
+  "name": "BAG / SOL",
+  "venue": "pumpswap",
+  "base_token": "4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4",
+  "created_at": "2026-12-01T13:02:45Z",
+  "reserve_usd_at_discovery": "5946.5703",
+  "fdv_usd_at_discovery": "8417.9259274898"
+ }
+]

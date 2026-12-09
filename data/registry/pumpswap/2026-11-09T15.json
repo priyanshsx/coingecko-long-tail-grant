@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "7NyUECC9qih4bHsHQneuZPjTiJWpGnit5pnQK8p82RNM",
+  "name": "SpongeBob / SOL",
+  "venue": "pumpswap",
+  "base_token": "7gK4Y64iCSaW8qyKZep2kaUwGeXBkHQQrANxuw1Ypump",
+  "created_at": "2026-11-09T15:29:20Z",
+  "reserve_usd_at_discovery": "1443.3724",
+  "fdv_usd_at_discovery": "1357.187302"
+ },
+ {
+  "pool": "723Hi42zhg8ypDpupFSCBnVPxUbGUVGrss7NR6nfxaZX",
+  "name": "Max / SPCX",
+  "venue": "pumpswap",
+  "base_token": "HPSpaNgQxqZRwzoW8E9hecgMq4cDoV1CMCfteyu5h53z",
+  "created_at": "2026-11-09T15:17:39Z",
+  "reserve_usd_at_discovery": "7595.7084",
+  "fdv_usd_at_discovery": "6350.6684985541"
+ }
+]

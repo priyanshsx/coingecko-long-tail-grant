@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "47YA7s9qfx915ibmhSKatt5JVLSR9pEc69CEY2ACaggb",
+  "name": "Pumpswap / bracket",
+  "venue": "pumpswap",
+  "base_token": "GMk6j2defJhS7F194toqmJNFNhAkbDXhYJo5oR3Rpump",
+  "created_at": "2026-11-06T16:19:59Z",
+  "reserve_usd_at_discovery": "2.2828",
+  "fdv_usd_at_discovery": "79661.4773246712"
+ },
+ {
+  "pool": "CtYHkAi1KSkeU3r1ZjhA26LiVgaWfzDjbvsreSuMryTP",
+  "name": "CHICXU / SOL",
+  "venue": "pumpswap",
+  "base_token": "2emGeezZ7qZVxYkTQVwTZG1jZPFfZRgdoARD9bdxpump",
+  "created_at": "2026-11-06T16:00:54Z",
+  "reserve_usd_at_discovery": "1714.7666",
+  "fdv_usd_at_discovery": "1585.2827341468"
+ }
+]

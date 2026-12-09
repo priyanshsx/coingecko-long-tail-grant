@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6Dpc5ztNCgrjSReWHTLsmZTgrgoNitsWELf5pTPodLA4",
+  "name": "BREAD / SOL",
+  "venue": "pumpswap",
+  "base_token": "DQPf7iyK3NoejBKkrXUvzqAeyodRdNtHNx9HByKFpump",
+  "created_at": "2026-11-13T23:28:07Z",
+  "reserve_usd_at_discovery": "1310.7181",
+  "fdv_usd_at_discovery": "1208.3602192019"
+ },
+ {
+  "pool": "J3bq8i2Uq6MssXe9wE25Hrx8e6VdejoJDAj8gSFjmntV",
+  "name": "CYBERFINE / PLTRx",
+  "venue": "pumpswap",
+  "base_token": "847WX2V6HVA5tzoEYXUvvaHYi2ieBxhYVqpEkYHipump",
+  "created_at": "2026-11-13T23:25:37Z",
+  "reserve_usd_at_discovery": "2595.5594",
+  "fdv_usd_at_discovery": "3466.233838"
+ },
+ {
+  "pool": "CLpbpnsUP5hJ5LXHYMdTaBBxXQ4yTtS8Qh3EpM4kF9sm",
+  "name": "BLACKOUT / SOL",
+  "venue": "pumpswap",
+  "base_token": "HJWMayjf5H6EzuNTbpk4uq9Dfp4P5CLnjZCpZvKHpump",
+  "created_at": "2026-11-13T23:21:48Z",
+  "reserve_usd_at_discovery": "1336.0307",
+  "fdv_usd_at_discovery": "1247.0433873474"
+ },
+ {
+  "pool": "frHp3MHokg6q3qTuQG1KaBezkZaCYtLfaHHirKpdzPD",
+  "name": "descend / SOL",
+  "venue": "pumpswap",
+  "base_token": "DcjQG6tceT5PSVbDggAj1ev6E4SYdGyNPppCggxqpump",
+  "created_at": "2026-11-13T23:17:29Z",
+  "reserve_usd_at_discovery": "1871.6718",
+  "fdv_usd_at_discovery": "1652.594622423"
+ }
+]

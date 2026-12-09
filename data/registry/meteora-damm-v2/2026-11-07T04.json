@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "Feck5vZ5BaAsjyRjY5ELuUgqzF18n3x3k9nGS8gkbgMU",
+  "name": "UDTF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "J3GMYHLqXPN3ow9jsn2NntBJXPrQwNSU4Lmutebbs4bc",
+  "created_at": "2026-11-07T04:08:55Z",
+  "reserve_usd_at_discovery": "78.3127",
+  "fdv_usd_at_discovery": "74.68752214"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "5zM7W6M2jLyeLaGMJJVRJG5J937mzRpQz8saBScbJid1",
+  "name": "SHIPPY / SOL",
+  "venue": "pumpswap",
+  "base_token": "AvCMtcs4hHmm3AAAgKjAXf8iK6YuQCJPfFUuJjAEpump",
+  "created_at": "2026-11-06T20:18:10Z",
+  "reserve_usd_at_discovery": "1450.2644",
+  "fdv_usd_at_discovery": "1341.4409657666"
+ },
+ {
+  "pool": "7jQtLmFcXJs9FgiAJYegBCEycsdzUor4GTs5DJJbNK7y",
+  "name": "MMC / SOL",
+  "venue": "pumpswap",
+  "base_token": "ADJr5wxxQFG1VWwxFVXEHjoZkJAk56rDZXX1Jkuhpump",
+  "created_at": "2026-11-06T20:04:54Z",
+  "reserve_usd_at_discovery": "1364.3674",
+  "fdv_usd_at_discovery": "1180.2108237958"
+ }
+]

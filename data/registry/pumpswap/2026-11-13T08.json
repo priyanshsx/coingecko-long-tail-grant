@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "7B8ypesj7gEkNK9JkjWXuVM5CpY11kwQRpMQuqCr6SHn",
+  "name": "UDTF / SOL",
+  "venue": "pumpswap",
+  "base_token": "3YtneRez2igbaS2bD8CdVF36Y822tUaMs4d842dhpump",
+  "created_at": "2026-11-13T08:21:43Z",
+  "reserve_usd_at_discovery": "1119.9702",
+  "fdv_usd_at_discovery": "1094.7996266401"
+ },
+ {
+  "pool": "FbR7WmU8WAAzSLsgwthiqAivzifdsW381FW3p4Vkmiru",
+  "name": "Sakura / SOL",
+  "venue": "pumpswap",
+  "base_token": "9sFGCTjEsBk78uC2bCdxtwuUM1aartbBhe8WQXwRpump",
+  "created_at": "2026-11-13T08:10:37Z",
+  "reserve_usd_at_discovery": "5573.6249",
+  "fdv_usd_at_discovery": "6158.7283807942"
+ },
+ {
+  "pool": "3W8Xi6gXEL8fHiFFHMGqJ3fUiqRXSXH4vXRVJ6sXB2WK",
+  "name": "SQUISHY / SOL",
+  "venue": "pumpswap",
+  "base_token": "7VQrzR5aKWqVwJsRNFHEBvLNKZR7Z5cv8m16ktxLpump",
+  "created_at": "2026-11-13T08:09:07Z",
+  "reserve_usd_at_discovery": "1231.7904",
+  "fdv_usd_at_discovery": "1158.774136"
+ }
+]

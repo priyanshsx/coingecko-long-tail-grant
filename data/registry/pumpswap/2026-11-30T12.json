@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "FsMh1f2LJJ8sNTtXyvbjMFcxY3MzzLsV2SWwuQpPZdiE",
+  "name": "ANXTY / SOL",
+  "venue": "pumpswap",
+  "base_token": "3keQZwQjnrzS4zN4MJYpqRZSwtk3Aj8abkKt5FnTpump",
+  "created_at": "2026-11-30T12:05:55Z",
+  "reserve_usd_at_discovery": "47.2679",
+  "fdv_usd_at_discovery": "207.1211416"
+ },
+ {
+  "pool": "n3Woka6XsoStzkkrBKqkkQTBChEYoiFjj4KgvTHZsk2",
+  "name": "Grok AI / SOL",
+  "venue": "pumpswap",
+  "base_token": "8B4h8591WZs2pCUwTqJ1v1c357fQnWDjGuk3BpPBpump",
+  "created_at": "2026-11-30T12:05:00Z",
+  "reserve_usd_at_discovery": "1392.1023",
+  "fdv_usd_at_discovery": "1357.588953"
+ },
+ {
+  "pool": "BheXXh4RjA7D9o3e6H7QVKEccX7wgSiRC9SPDvPHKW4",
+  "name": "lutra / USDC",
+  "venue": "pumpswap",
+  "base_token": "E3sQ29Xm7CUzR4mEbuLm9gX4P6zvKLvycNgdAnsopump",
+  "created_at": "2026-11-30T12:03:38Z",
+  "reserve_usd_at_discovery": "7.1397",
+  "fdv_usd_at_discovery": "7.156349878"
+ },
+ {
+  "pool": "HXCSTgGWpyxtdq2PxBYcQvr8uRKRHHenvMQqWYhFTgfN",
+  "name": "GTAVI / SOL",
+  "venue": "pumpswap",
+  "base_token": "Gad29BjQmGvL3Ve6cd7YzJkxCgh7Vu6kV46rVw63pump",
+  "created_at": "2026-11-30T12:02:31Z",
+  "reserve_usd_at_discovery": "1282.968",
+  "fdv_usd_at_discovery": "1356.769045743"
+ }
+]

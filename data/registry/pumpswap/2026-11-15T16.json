@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "2PZFuFae5LhPrRnLHgesioVDVBuCKfia54NrYtsuQmMi",
+  "name": "VTC6 / SOL",
+  "venue": "pumpswap",
+  "base_token": "S2uBAPcu8yQ1iaFj9grMvuSvqGySg3uHFXLUKvspump",
+  "created_at": "2026-11-15T16:25:35Z",
+  "reserve_usd_at_discovery": "1589.7933",
+  "fdv_usd_at_discovery": "1913.1011352489"
+ },
+ {
+  "pool": "Bqp7Ts7CpTbPyiPTVHWbFHiVrnSnPrCjmHrng1DDPPgN",
+  "name": "57651 / VINE",
+  "venue": "pumpswap",
+  "base_token": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+  "created_at": "2026-11-15T16:23:26Z",
+  "reserve_usd_at_discovery": "1.8242",
+  "fdv_usd_at_discovery": "4659926.15221075"
+ },
+ {
+  "pool": "EsqrPfouk4Ks5nzX6nH2k32QvBo7FBrFKmFwP3uBdCMh",
+  "name": "GUNNY / SOL",
+  "venue": "pumpswap",
+  "base_token": "AAHgkWjzJS6B82bCeJ8dJ2p5fjxPMauqcfbmtbSfpump",
+  "created_at": "2026-11-15T16:22:37Z",
+  "reserve_usd_at_discovery": "3703.9795",
+  "fdv_usd_at_discovery": "4945.479657"
+ },
+ {
+  "pool": "4mqtC5cHGXFjmTYfUEwWoKUvyjduBjAU1QdtM4zh49E7",
+  "name": "USAR / SOL",
+  "venue": "pumpswap",
+  "base_token": "PLRkGLLtt8QcvnGq3nxzBCq9YzTXYWcCLpNG8D5pump",
+  "created_at": "2026-11-15T16:18:46Z",
+  "reserve_usd_at_discovery": "1266.797",
+  "fdv_usd_at_discovery": "1405.0556702503"
+ },
+ {
+  "pool": "6d1ZrzfhCC66of147zRKQzNFdgEXaxMNxPC9PEuoyKKd",
+  "name": "GTA6 / SOL",
+  "venue": "pumpswap",
+  "base_token": "ukWSz1Bx9ZPeQCU5UcFmP1nuVuDw1YRXNkxEphRmHj4",
+  "created_at": "2026-11-15T16:18:24Z",
+  "reserve_usd_at_discovery": "1750.0709",
+  "fdv_usd_at_discovery": "1650.2191424131"
+ },
+ {
+  "pool": "4eYpTkcRZ6fSvxggvFZTG4CNQrjbiBojtUyyLD5Gv7ov",
+  "name": "TOYCOIN / SOL",
+  "venue": "pumpswap",
+  "base_token": "6bYndfKKu7FKho8WEuQKjoByhJAqdVYMXNTouUFgpump",
+  "created_at": "2026-11-15T16:02:52Z",
+  "reserve_usd_at_discovery": "1641.8197",
+  "fdv_usd_at_discovery": "1538.78386"
+ }
+]

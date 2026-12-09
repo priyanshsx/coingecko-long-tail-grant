@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "Dagau7G32pmkjf8ng2372xo2hyGfgenx5Yn7mWMkHfGF",
+  "name": "NOBUSHIBA / SOL",
+  "venue": "pumpswap",
+  "base_token": "8AAVuQpJcqpvCuutxyBTVvgBEXZJSkZoNv1sExpBpump",
+  "created_at": "2026-11-11T01:26:40Z",
+  "reserve_usd_at_discovery": "1769.0526",
+  "fdv_usd_at_discovery": "1313.8495080709"
+ },
+ {
+  "pool": "Ey4kgDzVirAei4Qx3L8GMxqVJwx6KdxjMSkL7u6UQQ22",
+  "name": "\ud83d\udc8e / SOL",
+  "venue": "pumpswap",
+  "base_token": "Hy2TgNJJTpWUVfFMYryCjgAF3rkDyG4KPm11B8Pqpump",
+  "created_at": "2026-11-11T01:20:51Z",
+  "reserve_usd_at_discovery": "1591.9811",
+  "fdv_usd_at_discovery": "1552.4052642035"
+ }
+]

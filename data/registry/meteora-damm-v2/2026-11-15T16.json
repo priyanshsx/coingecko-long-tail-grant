@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "2WMBc4CegQKscsbhbXzojBCmjFBWAJ7egPsATdpBmDgH",
+  "name": "$TIME / CRCLx",
+  "venue": "meteora-damm-v2",
+  "base_token": "ED5wbeyAYtLM4WRGnohPxJEwniaikEFioVmJyZH6K31m",
+  "created_at": "2026-11-15T16:46:36Z",
+  "reserve_usd_at_discovery": "3.2862",
+  "fdv_usd_at_discovery": "54978.4450616835"
+ },
+ {
+  "pool": "9dRNVwYDFwHMLnGSZ3BCqySd8nTMwH8fRvENFEcGM4ex",
+  "name": "HIKIKOMORI / STJUDE",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-15T16:13:00Z",
+  "reserve_usd_at_discovery": "216.9535",
+  "fdv_usd_at_discovery": "158534.597556694"
+ },
+ {
+  "pool": "GU1GaEGpBsLmJBx8TescTqewFEZ8eP19Cq5xrkw3iYH8",
+  "name": "HIKIKOMORI / TROLL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-15T16:04:34Z",
+  "reserve_usd_at_discovery": "239.9295",
+  "fdv_usd_at_discovery": "156516.534270396"
+ },
+ {
+  "pool": "HGGFgGKyFZdKezNMtk5cxWCpKckMti2cfHybCzQZK4Kd",
+  "name": "HIKIKOMORI / jobcoin",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-15T16:00:58Z",
+  "reserve_usd_at_discovery": "291.2843",
+  "fdv_usd_at_discovery": "155673.255554206"
+ }
+]

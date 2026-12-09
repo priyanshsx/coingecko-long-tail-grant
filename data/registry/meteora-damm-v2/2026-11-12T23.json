@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "HVuDDND7EG2GLtKCj77e5rYdGDNSJ4tEHZD51e9aR5mR",
+  "name": "DOPE / OTC",
+  "venue": "meteora-damm-v2",
+  "base_token": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+  "created_at": "2026-11-12T23:31:06Z",
+  "reserve_usd_at_discovery": "1.0587",
+  "fdv_usd_at_discovery": "665636.965333229"
+ },
+ {
+  "pool": "87295BG2SuWQzQzb4F4MYSfJJHaGWRMVPVM1RKHShwd",
+  "name": "Empire / RYC",
+  "venue": "meteora-damm-v2",
+  "base_token": "EmpirdtfUMfBQXEjnNmTngeimjfizfuSBD3TN9zqzydj",
+  "created_at": "2026-11-12T23:10:58Z",
+  "reserve_usd_at_discovery": "1261.2104",
+  "fdv_usd_at_discovery": "47594.3565455454"
+ },
+ {
+  "pool": "9A3sXwT6CzCXSjn2FAJcsZDnu7Rbomm3FxQvFvou8QTA",
+  "name": "ARMY / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh",
+  "created_at": "2026-11-12T23:04:54Z",
+  "reserve_usd_at_discovery": "14891.8915",
+  "fdv_usd_at_discovery": "24090.4775578844"
+ }
+]

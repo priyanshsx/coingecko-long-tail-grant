@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "BQ5eSt5VPCfLesD8JL7Hvj4Qcw67C24MHDXK2pRzGkMg",
+  "name": "Gemma / SOL",
+  "venue": "pumpswap",
+  "base_token": "C8CZZnPJzPaWhB82EmpKMZc5PEqNnQ46n43j5Fj9pump",
+  "created_at": "2026-11-26T23:03:35Z",
+  "reserve_usd_at_discovery": "6286.046",
+  "fdv_usd_at_discovery": "11257.7053604799"
+ },
+ {
+  "pool": "BvqMth2e32Uc77gpwww14verUqgrd98gGouGPDoyqVCB",
+  "name": "JUBAO / SOL",
+  "venue": "pumpswap",
+  "base_token": "H9KwqmtXgPx1HSaMiaBxiheeg2ozYsuYNk92MGuCpump",
+  "created_at": "2026-11-26T23:01:46Z",
+  "reserve_usd_at_discovery": "1303.5941",
+  "fdv_usd_at_discovery": "1157.1559405755"
+ }
+]

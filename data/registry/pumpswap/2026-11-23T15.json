@@ -1,0 +1,56 @@
+[
+ {
+  "pool": "65aAxZjeEqULmcXjv7inGs44WYs2i2TPqvfjcmjsZLxF",
+  "name": "JENSEN / SOL",
+  "venue": "pumpswap",
+  "base_token": "AUKAH9aUzjsUEwnuUrPdsoKctJ6ZifKjmENcFNi1pump",
+  "created_at": "2026-11-23T15:16:23Z",
+  "reserve_usd_at_discovery": "1116.9198",
+  "fdv_usd_at_discovery": "1284.4104296542"
+ },
+ {
+  "pool": "HVxuCEKS8GL6YGCuZtP5fKKdjuKR37K4upfsjXoa5vgz",
+  "name": "NINO / NVDAx",
+  "venue": "pumpswap",
+  "base_token": "BqekG1RSPUthaKfStu7Uvyvr1eR6TchrQMp1M5r5pump",
+  "created_at": "2026-11-23T15:13:16Z",
+  "reserve_usd_at_discovery": "3843.3856",
+  "fdv_usd_at_discovery": "3532.2951663611"
+ },
+ {
+  "pool": "GhAGzXnPyzmQMAJhz6zBZpAZko4LMmhPSgVd79XV2WKy",
+  "name": "JENSENG / SOL",
+  "venue": "pumpswap",
+  "base_token": "GQfkSHHYUTs8xnRCtwoyvXmVXghY6sBaS8NSqVdepump",
+  "created_at": "2026-11-23T15:11:19Z",
+  "reserve_usd_at_discovery": "1560.5298",
+  "fdv_usd_at_discovery": "1236.0451540046"
+ },
+ {
+  "pool": "8wwVY98RUZa4x5YQmfbA7xyPN3kopjYH3YTBA9z3ucJV",
+  "name": "NVIDIA / SOL",
+  "venue": "pumpswap",
+  "base_token": "38beQUMbckDvmP3fAipiC67NKhvjS473gVSXkbkfpump",
+  "created_at": "2026-11-23T15:03:31Z",
+  "reserve_usd_at_discovery": "1213.5946",
+  "fdv_usd_at_discovery": "1163.990419091"
+ },
+ {
+  "pool": "7SMQGzNsjKeNFNk81Rk9CGyWkY9QC2UjSX5cwTfo1X8v",
+  "name": "RIZZMAS / WBTC",
+  "venue": "pumpswap",
+  "base_token": "dffDkjX5byharCLVw3rjJ9PkLSPeGuiLUqhfr3Mpump",
+  "created_at": "2026-11-23T15:01:27Z",
+  "reserve_usd_at_discovery": "90436.7765",
+  "fdv_usd_at_discovery": "1449803.82103024"
+ },
+ {
+  "pool": "Gps2EAMbVpULewgzRjG8WCwoKVujahqZSX5jsLeinvWH",
+  "name": "SANTACAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "6jrb9NxTa7PHv6PWHaF5mo3ETgeFNJj7oLKzA4jFpump",
+  "created_at": "2026-11-23T15:00:51Z",
+  "reserve_usd_at_discovery": "1511.867",
+  "fdv_usd_at_discovery": "1503.774264599"
+ }
+]

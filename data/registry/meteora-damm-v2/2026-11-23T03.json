@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "KQSjxJYZdNYzgWJYHGwCqjR2antrnJP3GcUG9CdkHdf",
+  "name": "GOTF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "Gotf2jpHtEEZ98sA8VhZV58wLRr9b4fJ7kEMBNFRBCb1",
+  "created_at": "2026-11-23T03:36:21Z",
+  "reserve_usd_at_discovery": "492.9823",
+  "fdv_usd_at_discovery": "877.520531"
+ },
+ {
+  "pool": "GHygHsYRqD7srqsuZ262Q1iTXWJUyoW4HiqKy3CZRirP",
+  "name": "mihoe / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "FhCi1iWfdQyw5YhBXg4er9M2azPk7yWUPsXZoShXpump",
+  "created_at": "2026-11-23T03:35:50Z",
+  "reserve_usd_at_discovery": "28.8215",
+  "fdv_usd_at_discovery": "162.6398741772"
+ },
+ {
+  "pool": "6V3DKh28uBUHfPuzjjBpQEW6YRSifhhTDU9qHPSFGheg",
+  "name": "DUSD / Rings",
+  "venue": "meteora-damm-v2",
+  "base_token": "B8RHrVBxSjBGKqAbn1tXo6CWjvt5jFkkqjbCZtuDpump",
+  "created_at": "2026-11-23T03:22:59Z",
+  "reserve_usd_at_discovery": "64.6841",
+  "fdv_usd_at_discovery": "109118.728429848"
+ }
+]

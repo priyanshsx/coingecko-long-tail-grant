@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6U3A2wsLRMggECsRBf5ANpFTMk9YrNQAFmeyG3M25hWG",
+  "name": "Wolf / SOL",
+  "venue": "pumpswap",
+  "base_token": "6GnUH7g2nDJeKieaMdWqb2iaaVptJ3k8E5VpWA9pump",
+  "created_at": "2026-11-09T18:28:23Z",
+  "reserve_usd_at_discovery": "2916.1308",
+  "fdv_usd_at_discovery": "3170.2424379953"
+ },
+ {
+  "pool": "EHPH1ia5jFFhvDWWUpSSjcNXBFGxiXHN98hHAbirp6Ad",
+  "name": "TREMP / SOL",
+  "venue": "pumpswap",
+  "base_token": "6C5USgghERG9Rwhr2D1Ny9wTb62HdHhAt5QQ7qgZZZTe",
+  "created_at": "2026-11-09T18:14:21Z",
+  "reserve_usd_at_discovery": "1892.3535",
+  "fdv_usd_at_discovery": "1827.3959202269"
+ },
+ {
+  "pool": "4wvUXcNTvaQSnNQ4kMHN48pD1Bi4xhBcseFUpNTRAGXv",
+  "name": "BEAUTY / SOL",
+  "venue": "pumpswap",
+  "base_token": "FjNotAgWAD3UPQRXvzjSsjPC4JuFQkqLJvfj68a1pump",
+  "created_at": "2026-11-09T18:11:32Z",
+  "reserve_usd_at_discovery": "2223.6934",
+  "fdv_usd_at_discovery": "1579.6208013449"
+ },
+ {
+  "pool": "Ad4W8sH4AMHfS24KnC1ZRoZpzxxspd21nutpVKm7ve8W",
+  "name": "SI / SOL",
+  "venue": "pumpswap",
+  "base_token": "A5oX91q9LdyJpzRvLH7xdMPCxw6qMPkLu9hd58tVpump",
+  "created_at": "2026-11-09T18:02:10Z",
+  "reserve_usd_at_discovery": "1284.2131",
+  "fdv_usd_at_discovery": "1346.6880451475"
+ }
+]

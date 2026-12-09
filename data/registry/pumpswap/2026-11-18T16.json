@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "8QBCCM557DavgeiUeVV8cGSoMMCEmmNnxe6frUJNGguj",
+  "name": "VTC / SOL",
+  "venue": "pumpswap",
+  "base_token": "5YGqgSMgdCA2jeZ59dcWo7bciXtNngT3SGGqVJ7Lpump",
+  "created_at": "2026-11-18T16:22:54Z",
+  "reserve_usd_at_discovery": "1198.8728",
+  "fdv_usd_at_discovery": "1293.5004457793"
+ },
+ {
+  "pool": "BLGh28rvDy8ttgWTqQ4hZJ8Ct8uSpeUguh9C6XLnfoZ6",
+  "name": "DCTY / SOL",
+  "venue": "pumpswap",
+  "base_token": "13ZN5Dg8Pbf9PsYddocMrxkNHJeHCjGqpY56p76Tpump",
+  "created_at": "2026-11-18T16:18:29Z",
+  "reserve_usd_at_discovery": "1217.8103",
+  "fdv_usd_at_discovery": "1134.2913915366"
+ },
+ {
+  "pool": "DQus7CQUV1t8NxgEZ4Bqg8fGiX915M4XFdkr2hwUuhZ2",
+  "name": "Founder / TTWO",
+  "venue": "pumpswap",
+  "base_token": "B2qjRYNwgJzWy9TiHSw37J84cUBDCNcj6RdWcf55pump",
+  "created_at": "2026-11-18T16:09:38Z",
+  "reserve_usd_at_discovery": "4760.9276",
+  "fdv_usd_at_discovery": "3751.9239833075"
+ }
+]

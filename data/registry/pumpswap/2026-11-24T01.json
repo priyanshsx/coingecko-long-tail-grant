@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6ehFM53MuxcNzWwkHQaU5TS21m4CPPtRWu5HxLhUd3B4",
+  "name": "USAR / SOL",
+  "venue": "pumpswap",
+  "base_token": "Xda6wmu3eLeeY2Ta6ge3WdQwpxSe1fsTKbay9Dopump",
+  "created_at": "2026-11-24T01:16:59Z",
+  "reserve_usd_at_discovery": "1086.4716",
+  "fdv_usd_at_discovery": "1095.99009334"
+ },
+ {
+  "pool": "2j8X8dGDtm5cVNZsJNi5T3fMtamPrDQtQPDpcTfWSmfq",
+  "name": "CHIBI / SOL",
+  "venue": "pumpswap",
+  "base_token": "4ZgqnNi53sRKKegFpYefFjsFE6zQ3T64Xkavcoh7pump",
+  "created_at": "2026-11-24T01:11:11Z",
+  "reserve_usd_at_discovery": "2478.4763",
+  "fdv_usd_at_discovery": "2254.8356268966"
+ },
+ {
+  "pool": "AN8Ey6yjSH788jmfjFYBNp74STyvjtfJLNiBdbpaVdPF",
+  "name": "STACK / SOL",
+  "venue": "pumpswap",
+  "base_token": "gzYHA8qjtFd76w58fEyn7knMdhedzdQuzmmAruwpump",
+  "created_at": "2026-11-24T01:05:24Z",
+  "reserve_usd_at_discovery": "1493.9877",
+  "fdv_usd_at_discovery": "1372.706067"
+ },
+ {
+  "pool": "2dpVXsJU9Ys46pUeYDDLpGbwdrimxnLsPiso1yL1HKmQ",
+  "name": "Chinensis / SOL",
+  "venue": "pumpswap",
+  "base_token": "xhsx9H3TVxgffxMuwz6i16pV3LniGrKDJ7913Zwpump",
+  "created_at": "2026-11-24T01:01:01Z",
+  "reserve_usd_at_discovery": "1223.4944",
+  "fdv_usd_at_discovery": "1205.4853411498"
+ }
+]

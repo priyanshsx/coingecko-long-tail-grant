@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "3NojBkGcbYxYY7YZexxSPPcd3cYTNamQ4pjKsTVQk8sZ",
+  "name": "PCB / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "PpYYE5KdVWc2r5W7RsvVA3Lcs4PLBkASxGVZGbmNX6r",
+  "created_at": "2026-11-26T05:35:28Z",
+  "reserve_usd_at_discovery": "162.4394",
+  "fdv_usd_at_discovery": "219.7935708958"
+ },
+ {
+  "pool": "CxCSkQ95suprPdu1BiSK7d9xCQyiBbjs82Vj251svEnw",
+  "name": "WBRT / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "CZ29uHa8qLjQgrZQB4JE6FPGbC4QBQYYngA4YAYXVdxP",
+  "created_at": "2026-11-26T05:21:57Z",
+  "reserve_usd_at_discovery": "0.0003438123779",
+  "fdv_usd_at_discovery": "103.0718032"
+ },
+ {
+  "pool": "2r5EuMSE2bp5szCjwuyRyC2gkkdRWzcjXcqzEDcXrssh",
+  "name": "PUMPGIVING / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5od9A9iZe7xWCJv5heZ8DCPwaKzTsKKyxpxBBEyN7oWk",
+  "created_at": "2026-11-26T05:05:59Z",
+  "reserve_usd_at_discovery": "0.0121",
+  "fdv_usd_at_discovery": "136.4026572882"
+ },
+ {
+  "pool": "3sXSJddp7aMamQvhwaqkm2RahDxwwzRmFTJ2GDvV2GXx",
+  "name": "ELONMAS / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "RxMU24RFJGmFodwuN2W7M8JeZ3mrtV6FmNfmNvVRGb7",
+  "created_at": "2026-11-26T05:03:37Z",
+  "reserve_usd_at_discovery": "0.00202548737",
+  "fdv_usd_at_discovery": "242.2716937861"
+ }
+]

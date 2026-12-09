@@ -1,0 +1,65 @@
+[
+ {
+  "pool": "4DEtjTot1rhe24ikc6XynjXLu9CZ7EoMGkDBgZiLky6U",
+  "name": "BEAR / USDC",
+  "venue": "pumpswap",
+  "base_token": "3GN46GsmAUQSpHXtY3oasJFYAbp9RBzVoR7X8ar1pump",
+  "created_at": "2026-11-15T17:26:25Z",
+  "reserve_usd_at_discovery": "3075.6243",
+  "fdv_usd_at_discovery": "2816.3973130704"
+ },
+ {
+  "pool": "5oUNnyX6cfzSV6j3RQRsURnJnqg4ZHd5ftYEDWZh5k6f",
+  "name": "Pterodactyl / SOL",
+  "venue": "pumpswap",
+  "base_token": "8BMqmEFXDU6dWzU4we9Py5wRi8KpFQZSRPThQqLapump",
+  "created_at": "2026-11-15T17:24:38Z",
+  "reserve_usd_at_discovery": "2263.2615",
+  "fdv_usd_at_discovery": "2156.7332426645"
+ },
+ {
+  "pool": "2ihcb8R9JVXoX93Fz2oZWhTxeLtLPbQkWhMBmTNuyaVd",
+  "name": "EXEN / SOL",
+  "venue": "pumpswap",
+  "base_token": "9zvUonuDE2mqUX2XGDgJbBzzvpqPu7MG56p47mupump",
+  "created_at": "2026-11-15T17:22:29Z",
+  "reserve_usd_at_discovery": "1524.5014",
+  "fdv_usd_at_discovery": "1374.7012149511"
+ },
+ {
+  "pool": "8gHmeX6fk2pmp7ecJLcQDo2p4Yaaeg2eMSqLyxv17exk",
+  "name": "57651 / GTA6",
+  "venue": "pumpswap",
+  "base_token": "57651PAVutNCTppbhuS35BQJzBBM4LqG1PxB9XDDNzS7",
+  "created_at": "2026-11-15T17:21:13Z",
+  "reserve_usd_at_discovery": "0.7143",
+  "fdv_usd_at_discovery": "4515243.74091"
+ },
+ {
+  "pool": "E64a8pfn8SYeKLJfoAoJcQm5h1oHCNzcJrx11AMaVqeB",
+  "name": "Dawkins / SOL",
+  "venue": "pumpswap",
+  "base_token": "7t1q6pyKFB7dypq6zsgVQ2tSuGg2ADL5k59rWXZrRhhn",
+  "created_at": "2026-11-15T17:16:21Z",
+  "reserve_usd_at_discovery": "1240.6688",
+  "fdv_usd_at_discovery": "1135.737228"
+ },
+ {
+  "pool": "ATqYNyNsbP3jvTqjgFRWugzGwyifgDyEfq4NdeA9226h",
+  "name": "Bottom / SOL",
+  "venue": "pumpswap",
+  "base_token": "DqYRxLot453B12UUnGLm2zeSWsTzj2p2rFZdS482pump",
+  "created_at": "2026-11-15T17:06:21Z",
+  "reserve_usd_at_discovery": "1324.4858",
+  "fdv_usd_at_discovery": "1452.7804139972"
+ },
+ {
+  "pool": "2J7SGpx3ZG8wW2nYgWiaUExJ1Ad4EmU1HLBBszv4GLCP",
+  "name": "DAWKOIN / SOL",
+  "venue": "pumpswap",
+  "base_token": "o3i8CojrRfZ8cydpagWZPSgoqzB3FicQE5JxjZvQvcQ",
+  "created_at": "2026-11-15T17:05:04Z",
+  "reserve_usd_at_discovery": "1625.5203",
+  "fdv_usd_at_discovery": "1665.317086"
+ }
+]

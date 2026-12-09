@@ -1,0 +1,47 @@
+[
+ {
+  "pool": "B8WJAgmSFqHMuXpdirtbxR3bxx1YCtWKVb4kQvKAx8By",
+  "name": "Emojis / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "5yXxVaEA4mE9Xi5qJJwBqPNj192S2xaHrQBo3R3Xpump",
+  "created_at": "2026-11-15T21:46:34Z",
+  "reserve_usd_at_discovery": "232.9307",
+  "fdv_usd_at_discovery": "25546.1307117521"
+ },
+ {
+  "pool": "Gv5cEKjhzPuVcNnNHRuhAkfmoJCKEt1h95Gfg1zz2jPg",
+  "name": "MANLETS / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "HXEqrru4qXsqxg6piQpq3zb3tRbezCraHqsTbAG7imWx",
+  "created_at": "2026-11-15T21:44:33Z",
+  "reserve_usd_at_discovery": "2455.2613",
+  "fdv_usd_at_discovery": "1483.6979031537"
+ },
+ {
+  "pool": "E71TRuEx8z4XcmKJ2FRPWheVfXgNnRZR4wHjkkVv281s",
+  "name": "HIKIKOMORI / SI",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-15T21:07:32Z",
+  "reserve_usd_at_discovery": "378.6995",
+  "fdv_usd_at_discovery": "157599.692400076"
+ },
+ {
+  "pool": "3o84aCjXvUHP3pdrMtpGVnKgvuKmsr9bZ4Z2WybES1Yf",
+  "name": "HIKIKOMORI / PURR",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-15T21:05:56Z",
+  "reserve_usd_at_discovery": "125.8575",
+  "fdv_usd_at_discovery": "156778.412087874"
+ },
+ {
+  "pool": "DZDcRmhbB6L9qquRhmGvkBSCwbUGLNZ1FHq5cWZaVREe",
+  "name": "HIKIKOMORI / MASK",
+  "venue": "meteora-damm-v2",
+  "base_token": "HyUkgbA8Ke3jMfdxHy72T5mPCMXaoM1G3QETtU8p5vYx",
+  "created_at": "2026-11-15T21:05:06Z",
+  "reserve_usd_at_discovery": "450.0688",
+  "fdv_usd_at_discovery": "156749.25560162"
+ }
+]

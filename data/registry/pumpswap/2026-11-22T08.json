@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "EzhDNmUF4vSbE7obG9gzQdjxDQy3Ja1PhCu65jrAmMoc",
+  "name": "MGOAT / USDC",
+  "venue": "pumpswap",
+  "base_token": "ScP9hdRxJVouCbfyaJT3eHuq5BRQNercLDRbuDtpump",
+  "created_at": "2026-11-22T08:06:45Z",
+  "reserve_usd_at_discovery": "116.7902",
+  "fdv_usd_at_discovery": "1470.171469615"
+ },
+ {
+  "pool": "8qydhK9EhcsbubQEVYhmpQUPCjCskHBof5Mexf59mTGQ",
+  "name": "Early / SOL",
+  "venue": "pumpswap",
+  "base_token": "2uc6Xycxn3U9BHkdiTeiH19kEVHoFYNV8zvkczeCFQNN",
+  "created_at": "2026-11-22T08:05:02Z",
+  "reserve_usd_at_discovery": "1177.5462",
+  "fdv_usd_at_discovery": "1365.320349"
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "6YqsQ2HFdLiQacC178xm57YwakQrF8JDUywyYrAAnYiE",
+  "name": "LEAP / SOL",
+  "venue": "pumpswap",
+  "base_token": "2t7rqwEhzFWVKv1fUkt3R9onE2aNywrssdLprWrfpump",
+  "created_at": "2026-11-06T04:32:21Z",
+  "reserve_usd_at_discovery": "1211.1017",
+  "fdv_usd_at_discovery": "1431.400632"
+ },
+ {
+  "pool": "5wDfxkkVaXL6rN9JcfzdgtGiBSZDB7QGZWQqytBc3srk",
+  "name": "bracket / PUMP",
+  "venue": "pumpswap",
+  "base_token": "EFWotn2UtV2c5QXMMHbSzmyrkU7wnfj7VpkNQGr1wk1z",
+  "created_at": "2026-11-06T04:30:00Z",
+  "reserve_usd_at_discovery": "2374.6623",
+  "fdv_usd_at_discovery": "2120.4288050236"
+ },
+ {
+  "pool": "8ro6WxGZyFY2NdbP685hBTcxL5k5EzQdfQW3HJrnEhKQ",
+  "name": "Bill / SOL",
+  "venue": "pumpswap",
+  "base_token": "6RDff7NwDJFX9zLg53RJNPsWpdfRs1xxDxivhL3Ypump",
+  "created_at": "2026-11-06T04:20:31Z",
+  "reserve_usd_at_discovery": "1756.2407",
+  "fdv_usd_at_discovery": "1507.2153508441"
+ },
+ {
+  "pool": "679RBLVGSHMSqbAz9WBUgA6TqXiuBwBWoemvaobCPf9A",
+  "name": "token / SOL",
+  "venue": "pumpswap",
+  "base_token": "FzTKun7HZds4mnx1sgayLNjnTyM9AjG6X16KGNZepump",
+  "created_at": "2026-11-06T04:17:46Z",
+  "reserve_usd_at_discovery": "1283.0304",
+  "fdv_usd_at_discovery": "1450.122826"
+ }
+]

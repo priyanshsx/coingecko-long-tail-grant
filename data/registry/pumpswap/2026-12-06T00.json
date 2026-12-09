@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "Ant3X3c4T1EkX2CbPnjJfPN3SFcLG3Sudvoc3YjRKryM",
+  "name": "EET / SOL",
+  "venue": "pumpswap",
+  "base_token": "M95fUZUhoyE2LUDRsNa4pzWLofDJqqXS731t6k2rfH9",
+  "created_at": "2026-12-06T00:01:50Z",
+  "reserve_usd_at_discovery": "0.0000000742213765375184",
+  "fdv_usd_at_discovery": "44235.79279"
+ },
+ {
+  "pool": "4VPkr1BzFYsh9dXTyPeAF2CMpvdhafBLCJev6oUa2Ep8",
+  "name": "EET / SOL",
+  "venue": "pumpswap",
+  "base_token": "AABwTGYviJQYzj6XszWPAqTwzfHn46mf9CqjRSctWdzC",
+  "created_at": "2026-12-06T00:01:05Z",
+  "reserve_usd_at_discovery": "0.0059",
+  "fdv_usd_at_discovery": "286679.6646"
+ }
+]

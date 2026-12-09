@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "2TVAA3SfrXwd4dKwzciAZR8HAEJVVrH6K1yxM3aYmXik",
+  "name": "GRAVY / SOL",
+  "venue": "pumpswap",
+  "base_token": "9yAXzLrFQvHJYZt3ndL4kdcgNkrQuPguRgs45PbqezaM",
+  "created_at": "2026-11-25T19:11:52Z",
+  "reserve_usd_at_discovery": "1577.2404",
+  "fdv_usd_at_discovery": "1492.8046767118"
+ },
+ {
+  "pool": "3SUx1QKakzMJVs7S2toUCfHrNw5Zz2BxzFXwXSRKSGPz",
+  "name": "BTC2 / SOL",
+  "venue": "pumpswap",
+  "base_token": "28B7EfTA2epmB2XVXHeBeRSL8cBEe9H3ua6GKeWypump",
+  "created_at": "2026-11-25T19:05:43Z",
+  "reserve_usd_at_discovery": "1378.1145",
+  "fdv_usd_at_discovery": "1488.381426"
+ },
+ {
+  "pool": "CQorNfSZNSpbjk1Q4oL3edTHYEHVPDtQ6kXoSvoBVQra",
+  "name": "Rocketman / SOL",
+  "venue": "pumpswap",
+  "base_token": "DXB4jg8UMSYj7bTVzDYzALWWgubpftC8mj8M5tt9pump",
+  "created_at": "2026-11-25T19:00:29Z",
+  "reserve_usd_at_discovery": "1386.8871",
+  "fdv_usd_at_discovery": "1428.0872890075"
+ }
+]

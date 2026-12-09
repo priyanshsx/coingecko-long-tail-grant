@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "5Ay7YSgzT66KqWMmgKWpRd3qh2CH5Q3AVtGH14YviWXb",
+  "name": "AURA / WBTC",
+  "venue": "pumpswap",
+  "base_token": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+  "created_at": "2026-11-29T20:11:17Z",
+  "reserve_usd_at_discovery": "21408.0812",
+  "fdv_usd_at_discovery": "92651.5902451261"
+ },
+ {
+  "pool": "4KtezjL7pNSxuGG8BzKSKmQYRp8uJRSm7xXPLLbzLYxg",
+  "name": "SLASH / SOL",
+  "venue": "pumpswap",
+  "base_token": "4G6xvNVsY2NwHjDNR3GNg55ca3osQMiEq1Punzfmpump",
+  "created_at": "2026-11-29T20:03:38Z",
+  "reserve_usd_at_discovery": "11234.945",
+  "fdv_usd_at_discovery": "36383.68232"
+ },
+ {
+  "pool": "FuNJgv1W1Jug3wJiR5oF7JbrESiait5ZJhoGNjHBWCTc",
+  "name": "aura / SOL",
+  "venue": "pumpswap",
+  "base_token": "EpDr5PWKM14k9BJdgcFs4bAdSMWej7kjCki4RpoYYcbB",
+  "created_at": "2026-11-29T20:02:19Z",
+  "reserve_usd_at_discovery": "1255.8994",
+  "fdv_usd_at_discovery": "1249.420972"
+ },
+ {
+  "pool": "ArddoFbJ7zAd29SsXzyJmBWwRpX9LfYqebLeGR4jF8FE",
+  "name": "RUSCAT / SOL",
+  "venue": "pumpswap",
+  "base_token": "H8YLqLr6dVADBaLGxnRcd3PZdvZb1czFHVFTZaNcpump",
+  "created_at": "2026-11-29T20:02:19Z",
+  "reserve_usd_at_discovery": "261.5906",
+  "fdv_usd_at_discovery": "4591.1566953681"
+ }
+]

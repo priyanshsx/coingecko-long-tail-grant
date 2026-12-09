@@ -1,0 +1,38 @@
+[
+ {
+  "pool": "5F4r1RmB89dRBrbZTMXaonShz31gKF72GFNEJvkTK8uD",
+  "name": "$PCLAUSE / SOL",
+  "venue": "pumpswap",
+  "base_token": "9GP6oq2BieYqHVKrbCJypbuPPbeewEAYJooGd8rMpump",
+  "created_at": "2026-11-19T02:05:46Z",
+  "reserve_usd_at_discovery": "3687.4375",
+  "fdv_usd_at_discovery": "1091.350648"
+ },
+ {
+  "pool": "48euipd4Qfw31cYadQkAZNYVDfiWyVUpr1hwziYuStjs",
+  "name": "trench / SOL",
+  "venue": "pumpswap",
+  "base_token": "8jYbuWeiMkhhSXzMiWGUf4yFCXD3fzPjfQ7p6YaDpump",
+  "created_at": "2026-11-19T02:02:19Z",
+  "reserve_usd_at_discovery": "8.3878",
+  "fdv_usd_at_discovery": "4.1446829582"
+ },
+ {
+  "pool": "HaDzaM25VmxFPyKQuGoLz9r8vnLiieXnuLcc7TC7Z83x",
+  "name": "MAGACITY / DJT",
+  "venue": "pumpswap",
+  "base_token": "8zHjeXjf5zs3v9cQ116GGfbTqAP6BYkkucNF1f8Hpump",
+  "created_at": "2026-11-19T02:01:59Z",
+  "reserve_usd_at_discovery": "2670.974",
+  "fdv_usd_at_discovery": "2341.8576326488"
+ },
+ {
+  "pool": "FKKSHxRzi5RxyShHSzLiZ8Dm9Y6GPn1pxJUAVtzhzJcy",
+  "name": "SYRUP / SOL",
+  "venue": "pumpswap",
+  "base_token": "2XjNoVMEhKYzen9Ut6bm6w6SxHCWieozgK4DB6Mrpump",
+  "created_at": "2026-11-19T02:00:17Z",
+  "reserve_usd_at_discovery": "3876.4913",
+  "fdv_usd_at_discovery": "5406.3045550978"
+ }
+]

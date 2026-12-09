@@ -7,10 +7,12 @@
 #--------------------------------------------------------------#
 
 # Imports libraries
+import hashlib
+import json
 import math
 from datetime import datetime, timedelta, timezone
 
-from config import DAY_SLICES, POOLS_PER_DAY, NETWORK
+from config import DAY_SLICES, POOLS_PER_DAY, NETWORK, REGISTRY_DIR
 #--------------------------------------------------------------#
 
 # Parses CoinGecko timestamps into timezone-aware UTC datetimes
@@ -50,51 +52,79 @@ def to_record(pool, venue):
         "venue": venue,
         "base_token": strip_network(base),
         "created_at": a.get("pool_created_at"),
-        "reserve_now_usd": a.get("reserve_in_usd"),
-        "fdv_now_usd": a.get("fdv_usd"),
+        "reserve_usd_at_discovery": a.get("reserve_in_usd"),
+        "fdv_usd_at_discovery": a.get("fdv_usd"),
     }
 #--------------------------------------------------------------#
 
-# Samples one venue's pools for one launch day.
-# The day is split into slices so the sample covers all hours evenly.
+# Orders pools by a hash of their address: a fixed, reproducible order
+# that has nothing to do with when they were created or how they did
+def sample_order(record):
+    return hashlib.sha256(record["pool"].encode()).hexdigest()
+#--------------------------------------------------------------#
+
+# Every pool found for one venue and one launch hour is saved under that
+# date and hour. Later runs read the saved list instead of asking again,
+# so every run measures exactly the same pools.
+def registry_file(venue, start):
+    return REGISTRY_DIR / venue / f"{start:%Y-%m-%dT%H}.json"
+#--------------------------------------------------------------#
+
+# Samples one venue's pools for one launch day, hour by hour.
+#
+# The megafilter filters by pool age in whole hours and returns the
+# newest pools first. On a busy venue one page covers only minutes,
+# so each request is aligned to end exactly at the end of its slice,
+# and the pools kept are picked from the page in a fixed hashed order.
 def discover_day(cg, venue, day, now, per_day=POOLS_PER_DAY):
     day_start = datetime(day.year, day.month, day.day, tzinfo=timezone.utc)
     slice_h = 24 // DAY_SLICES
     per_slice = math.ceil(per_day / DAY_SLICES)
 
+    # With fewer pools than slices, use slices spread evenly across the day
+    if per_day >= DAY_SLICES:
+        slices = range(DAY_SLICES)
+    else:
+        slices = sorted({int(i * DAY_SLICES / per_day) for i in range(per_day)})
+
     found, seen = [], set()
 
-    for k in range(DAY_SLICES):
+    for k in slices:
         start = day_start + timedelta(hours=k * slice_h)
         end = start + timedelta(hours=slice_h)
 
-        # The megafilter takes pool age in whole hours, measured from now
-        hour_min = math.floor((now - end).total_seconds() / 3600)
-        hour_max = math.ceil((now - start).total_seconds() / 3600)
+        file = registry_file(venue, start)
 
-        kept = []
-        for page in (1, 2, 3):
-            status, body = cg.pools_by_age(venue, hour_min, hour_max, page)
-            rows = (body or {}).get("data") or []
+        if file.exists():
+            in_slice = json.loads(file.read_text())
+        else:
+            # Rounding the minimum age up means no returned pool is newer than the slice end
+            hour_min = math.ceil((now - end).total_seconds() / 3600)
+            hour_max = math.ceil((now - start).total_seconds() / 3600)
 
-            for pool in rows:
+            status, body = cg.pools_by_age(venue, hour_min, hour_max, page=1)
+            if body is None:
+                continue        # failed request: not saved, so the next run tries again
+
+            in_slice = []
+            for pool in body.get("data") or []:
                 record = to_record(pool, venue)
                 created = parse_ts(record["created_at"])
 
-                # Age windows are rounded to whole hours, so trim to the exact slice
+                # Age windows are whole hours, so trim to the exact slice
                 if created is None or not (start <= created < end):
                     continue
-                if record["pool"] in seen:
-                    continue
+                in_slice.append(record)
 
-                seen.add(record["pool"])
-                record["launch_date"] = day.isoformat()
-                kept.append(record)
+            file.parent.mkdir(parents=True, exist_ok=True)
+            file.write_text(json.dumps(in_slice, indent=1))
 
-            if len(kept) >= per_slice or len(rows) < 20:
-                break
+        in_slice = [r for r in in_slice if r["pool"] not in seen]
 
-        found.extend(kept[:per_slice])
+        for record in sorted(in_slice, key=sample_order)[:per_slice]:
+            seen.add(record["pool"])
+            record["launch_date"] = day.isoformat()
+            found.append(record)
 
     return found[:per_day]
 #--------------------------------------------------------------#

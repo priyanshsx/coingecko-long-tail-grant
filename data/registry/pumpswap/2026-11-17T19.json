@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "xCZAFaen5sP4S5L8T68pDePhT2eGUL5kYugqdcim6cq",
+  "name": "CALLING / SOL",
+  "venue": "pumpswap",
+  "base_token": "iycsJkPmt2SeL9gvEwddxPBKJ9RMZyGNQrUR3Vrpump",
+  "created_at": "2026-11-17T19:15:31Z",
+  "reserve_usd_at_discovery": "1237.3475",
+  "fdv_usd_at_discovery": "1406.531776358"
+ },
+ {
+  "pool": "9YbrZx4ytWsuhsbfM75r4RfPW25MGaos4CVcuXM6qBNY",
+  "name": "GTAVI / GTA6",
+  "venue": "pumpswap",
+  "base_token": "ERiM8NiCanarGEnWMnURAoxTuTvUXZbtJsPTirnHpump",
+  "created_at": "2026-11-17T19:13:55Z",
+  "reserve_usd_at_discovery": "7390.1488",
+  "fdv_usd_at_discovery": "7431.8836765069"
+ },
+ {
+  "pool": "5MwVMojdTAPR58NYspC3ysxAadN98nogeDrHwM7xMumi",
+  "name": "UDTF / SOL",
+  "venue": "pumpswap",
+  "base_token": "hPQpJNrG4XGiFr2SgzCy1EMbUdgdgwj78a6tmhHpump",
+  "created_at": "2026-11-17T19:03:24Z",
+  "reserve_usd_at_discovery": "1345.4416",
+  "fdv_usd_at_discovery": "1277.8255075869"
+ }
+]

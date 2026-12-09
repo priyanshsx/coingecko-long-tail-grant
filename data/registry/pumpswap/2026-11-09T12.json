@@ -1,0 +1,20 @@
+[
+ {
+  "pool": "6hhcqmuj5juxkJWfP3BzDvumYPUT81ALe8A129T6BKEY",
+  "name": "4chan / SOL",
+  "venue": "pumpswap",
+  "base_token": "9sFFVXwK47uahG1EZUDQzGD3kQAFBRiwxMrdizvMpump",
+  "created_at": "2026-11-09T12:30:30Z",
+  "reserve_usd_at_discovery": "1380.1311",
+  "fdv_usd_at_discovery": "1314.4584668424"
+ },
+ {
+  "pool": "5qX2T4ZyVDyd6LePFCNZACbixpbwyYK8aEBeQT5zSusG",
+  "name": "shiken / SOL",
+  "venue": "pumpswap",
+  "base_token": "BEd8GoJccoDA9gpfYdxqGupVFZwKrMWWMHnJYqnrpump",
+  "created_at": "2026-11-09T12:14:03Z",
+  "reserve_usd_at_discovery": "1258.9187",
+  "fdv_usd_at_discovery": "1457.22557"
+ }
+]

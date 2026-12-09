@@ -1,0 +1,29 @@
+[
+ {
+  "pool": "81ef4XJQAAjw4gnhZUiJmQPnqrcWhAXoHq5hSBcgZEMe",
+  "name": "win / SOL",
+  "venue": "meteora-damm-v2",
+  "base_token": "6jE7uegLTKdySDpm4du2B4B75zp63kkAodsw3opCak8y",
+  "created_at": "2026-11-21T09:10:40Z",
+  "reserve_usd_at_discovery": "1.5049",
+  "fdv_usd_at_discovery": "0.8480637786"
+ },
+ {
+  "pool": "7Uq29r4b72wu9tR4yKao9NTkfXifbsfg9k1ecEYWwtaC",
+  "name": "WSF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "WSFjjVaaBLK9DP6o8SDaJNpS23DQszU15d8diYd7eLp",
+  "created_at": "2026-11-21T09:10:14Z",
+  "reserve_usd_at_discovery": "226.9286",
+  "fdv_usd_at_discovery": "122.88745186"
+ },
+ {
+  "pool": "8nKcTjqmHEuLK2tW8JYLf17YCFD7rHLNaQAW7WGe2Ymt",
+  "name": "VICI6 / REI",
+  "venue": "meteora-damm-v2",
+  "base_token": "5NJfQ6UQ1LJTxtKLrsZQcbiSUWequSD6aZLNJaN7Zviv",
+  "created_at": "2026-11-21T09:06:58Z",
+  "reserve_usd_at_discovery": "2.5786",
+  "fdv_usd_at_discovery": "3204.9772134468"
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "pool": "3NK58VUutou15yXJSLGDvjz4oBsL6eULhGGCnEDTVXEZ",
+  "name": "ROTF / USDC",
+  "venue": "meteora-damm-v2",
+  "base_token": "A7bZqfutUH7SGHcDQEinFr7uSVA281MiH9tAVtmVZh6d",
+  "created_at": "2026-11-23T14:39:27Z",
+  "reserve_usd_at_discovery": "28.0955",
+  "fdv_usd_at_discovery": "26.52461451"
+ }
+]
