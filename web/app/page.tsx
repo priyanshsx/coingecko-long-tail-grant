@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ConnectWallet } from "@/components/ConnectWallet";
 import { SearchBox } from "@/components/SearchBox";
 import { STUDY } from "@/lib/study";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
@@ -21,6 +22,7 @@ export default function Home() {
 
       <section className="max-w-2xl rounded-lg border border-stone-200 bg-white p-5">
         <SearchBox autoFocus />
+        <div className="mt-3"><ConnectWallet /></div>
         <p className="mt-3 text-xs text-stone-500">
           A token mint gets a card comparing it with graduates at the same age. A wallet gets a card
           for each of its largest holdings. Reading a wallet never asks for a signature.
