@@ -1,18 +1,12 @@
 # Launch Lab: peer review guide
 
-For Priyansh. This guide covers:
+For Peer. This guide covers:
 
 - how to run the project on your machine
 - what was built and how it works
 - a list of manual checks
 - a place for your review comments
-
-Write your comments at the bottom of this file, in [Review comments](#5-review-comments), and open a PR with them.
-
-State of `main` when this was written (2026-12-10):
-- PRs #1–#7 merged.
-- Study hash `9336325b…`: launch days 2026-11-09 to 12-08, 2,880 graduates.
-- Tests: pytest 125, vitest 3,048.
+- Make sure to view this file in preview mode (if viewing in local)
 
 ---
 
@@ -21,8 +15,7 @@ State of `main` when this was written (2026-12-10):
 ### What you need
 
 - Python 3.12, Node 24, and pnpm.
-- A **CoinGecko API key**, Analyst plan or above. Yours works.
-- A **Helius API key**. The free plan is enough: https://dashboard.helius.dev
+- Use .env file shared privately 
 
 ### Steps
 
@@ -69,7 +62,7 @@ git checkout -- data/processed data/registry data/reference web/data web/tests/f
 
 ---
 
-## 2. What was built, in plain words
+## 2. What was built
 
 **The question:** when a token "graduates" from a launchpad (pump.fun → PumpSwap, or Meteora's launchpad → DAMM v2), what usually happens to it next? And for any new token, is it doing better or worse than other graduates of the same age?
 
@@ -296,4 +289,3 @@ Filled in after the review. Each item becomes a PR.
 - [ ] Method decisions reviewed
 - [ ] OK to freeze on 2026-12-14 00:00 UTC
 
-Reviewer: Priyansh · Date: ____
