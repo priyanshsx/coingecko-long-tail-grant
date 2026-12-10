@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server";
 import { lookup } from "@/lib/server/lookup";
 import { allow, clientIp } from "@/lib/server/ratelimit";
-import { UpstreamBusy } from "@/lib/server/upstream";
+import { failure } from "@/lib/server/upstream";
 
 // GET /api/lookup?mint=<base58> (spec 05)
 export async function GET(req: NextRequest) {
@@ -16,10 +16,6 @@ export async function GET(req: NextRequest) {
       headers: http === 200 ? { "Cache-Control": "public, s-maxage=600" } : {},
     });
   } catch (e) {
-    if (e instanceof UpstreamBusy) {
-      return Response.json({ error: "busy, try again" }, { status: 503 });
-    }
-    console.error("lookup failed", e);
-    return Response.json({ error: "lookup failed, try again" }, { status: 503 });
+    return failure(e, "lookup");
   }
 }

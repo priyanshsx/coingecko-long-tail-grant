@@ -36,7 +36,8 @@ python3.12 -m venv .venv
 # 3. Web app
 cd web
 pnpm install
-cp ../.env .env.local                          # the app reads the same two keys
+cp ../.env .env.local                          # the app reads its keys ONLY from web/.env.local
+pnpm check-env                                 # expect: both keys OK (never prints them)
 pnpm test                                      # expect: 3048 passed
 pnpm build && pnpm start                       # open http://localhost:3000
 ```
@@ -57,6 +58,19 @@ After a rehearsal, put the files back with:
 ```bash
 git checkout -- data/processed data/registry data/reference web/data web/tests/fixtures/parity
 ```
+
+### If a lookup says "busy, try again" or "Server not configured"
+
+Almost always a key problem, not load:
+
+1. Run `pnpm check-env` in `web/`. It says which key is missing, still the placeholder, or rejected.
+   - CoinGecko needs a **paid-plan key**, Analyst or above. A Demo key is rejected.
+   - Helius: a free key from https://dashboard.helius.dev works.
+2. The keys must be in **`web/.env.local`**. The root `.env` is for the Python pipeline only.
+3. **Restart** `pnpm start` / `pnpm dev` after editing `.env.local`. Keys are read only at startup.
+4. The server terminal logs the real cause, for example `resolve failed: HELIUS_API_KEY was rejected by Helius (401)`.
+
+A true "busy, try again" means CoinGecko or Helius rate-limited the request. Wait a minute and try again.
 
 > **You don't need to rebuild the dataset to review the app.** The finished study is committed in `data/processed/` and `web/data/`. Rebuilding (`launchlab/build_dataset.py`) takes about 25 minutes with a warm cache and uses a lot of the Helius key.
 

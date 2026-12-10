@@ -1,6 +1,6 @@
 import type { NextRequest } from "next/server";
 import { allow, clientIp } from "@/lib/server/ratelimit";
-import { UpstreamBusy } from "@/lib/server/upstream";
+import { failure } from "@/lib/server/upstream";
 import { wallet } from "@/lib/server/wallet";
 
 export const maxDuration = 300;
@@ -13,7 +13,6 @@ export async function GET(req: NextRequest) {
     const { http, body } = await wallet(address);
     return Response.json(body, { status: http, headers: http === 200 ? { "Cache-Control": "public, s-maxage=600" } : {} });
   } catch (e) {
-    if (!(e instanceof UpstreamBusy)) console.error("wallet failed", e);
-    return Response.json({ error: "busy, try again" }, { status: 503 });
+    return failure(e, "wallet");
   }
 }

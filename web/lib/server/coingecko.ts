@@ -1,5 +1,5 @@
 import "server-only";
-import { env, UpstreamBusy, UpstreamError } from "./upstream";
+import { env, UpstreamBusy, UpstreamConfig, UpstreamError } from "./upstream";
 
 // The only module that calls CoinGecko from the web app. The key is sent
 // as a header, never in a URL, and never reaches the browser.
@@ -12,6 +12,9 @@ async function get(path: string, params: Record<string, string | number> = {}, r
   const r = await fetch(url, { headers: { "x-cg-pro-api-key": env("COINGECKO_API_KEY"), accept: "application/json" } });
   if (r.status === 404) return null;
   if (r.status === 429) throw new UpstreamBusy("CoinGecko rate limit");
+  if (r.status === 401 || r.status === 403) {
+    throw new UpstreamConfig(`COINGECKO_API_KEY was rejected by CoinGecko (${r.status}; a paid plan key is needed)`);
+  }
   if (!r.ok) throw new UpstreamError(`CoinGecko ${r.status}`);
   return r.json();
 }

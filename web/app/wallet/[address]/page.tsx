@@ -4,7 +4,7 @@ import { connection } from "next/server";
 import { BackLink, Measuring, Notice } from "@/components/States";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, ordinal, short, usd } from "@/lib/format";
-import { UpstreamBusy } from "@/lib/server/upstream";
+import { UpstreamBusy, UpstreamConfig } from "@/lib/server/upstream";
 import { wallet } from "@/lib/server/wallet";
 
 export const maxDuration = 300;
@@ -28,6 +28,10 @@ async function Cards({ params }: { params: PageProps<"/wallet/[address]">["param
     error = e;
   }
   if (!res) {
+    if (error instanceof UpstreamConfig) {
+      console.error("%s failed:", "wallet", error.message);
+      return <Notice tone="red" title="The server is not configured.">{error.message}</Notice>;
+    }
     return error instanceof UpstreamBusy
       ? <Notice title="The data providers are busy.">Try again in a minute.</Notice>
       : <Notice tone="red" title="The lookup failed.">Try again, or check the address.</Notice>;
