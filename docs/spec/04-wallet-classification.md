@@ -17,9 +17,11 @@ ADR 0010 item 6. Only wallets behind **≥50% pulls in 3 or more sampled pools**
 
 `wallets.csv`: wallet, label, the rule that matched, number of pools pulled, total USD pulled, first and last pull time, and example pool addresses.
 
-## To build
+## Router list (reviewed 2026-12-10)
 
-- **The router program list.** It has to be built from programs actually seen in the sampled removal transactions, each one confirmed. No program IDs are assumed here.
+`data/reference/routers.json` holds the confirmed router programs. It's built from programs actually seen in the sampled removal transactions (`router_candidates.json`, written by the pipeline), and each one is confirmed by hand. No program IDs are assumed.
+
+In the 2026-11-09 to 12-08 study, the only candidate was `dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN`, Meteora's launchpad (DBC) program. It's the venue itself, not a router, so it was rejected. **No router is confirmed, and no wallet is labelled `router`.** Result: 42 `deployer`, 5 `unclassified`. Check the candidates again after the freeze rebuild.
 
 ## Unverified
 

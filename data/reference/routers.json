@@ -1,0 +1,8 @@
+{
+  "reviewed": "2026-12-10",
+  "note": "Confirmed router or aggregator programs for the wallet label rule (spec 04). The only candidate found in the 2026-11-09 to 12-08 repeat-pull removals was dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN, Meteora's launchpad (DBC) program, which is the venue itself and not a router. No program is confirmed, so no wallet is labelled router.",
+  "rejected": [
+    {"program": "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN", "name": "Meteora Dynamic Bonding Curve", "reason": "launchpad program, part of the venue"}
+  ],
+  "routers": []
+}

@@ -24,6 +24,15 @@ Every figure describes the past. Nothing here predicts anything or recommends a 
 | **Wallet** (`/wallet/<address>`) | Connect or paste a wallet: a card for each of its 25 largest holdings |
 | **Blink** | Share a token card as a Solana Action; anyone can stamp the report's hash onchain with a Memo they sign |
 
+### Screenshots
+
+<!-- Taken from the deployed app after the freeze. Files live in docs/screenshots/; see the README there. -->
+
+| | |
+|---|---|
+| ![The study page: findings by venue and graduations per day](docs/screenshots/1-study.png) | ![A compared token card: percentiles among graduates at the same age](docs/screenshots/2-token-compared.png) |
+| ![Wallet cards, compared and not covered](docs/screenshots/3-wallet.png) | ![The Blink unfolded, stamping a report's hash with a Memo](docs/screenshots/4-blink.png) |
+
 ---
 
 ## How CoinGecko API is used
@@ -87,6 +96,7 @@ A pool counts toward a day only once it is old enough to have reached it.
 **Known limits**
 
 - Only cohorts launched at least 30 days before the freeze reach day 30, so day-30 figures rest on fewer graduates.
+- No router or aggregator program was found in the repeat-pull removals, so no wallet carries the `router` label (`data/reference/routers.json`).
 - On Meteora, only part of the liquidity a migration creates is locked (at least 10% at day 1, per Meteora's docs); the rest can be withdrawn by its owner. Pulls there partly reflect that design.
 - Holder counts come from CoinGecko's holders chart, which is labelled Beta.
 - A token's creator is read as the fee payer of the mint's first transaction. On launchpads that pay for creation, that is the platform's wallet.
