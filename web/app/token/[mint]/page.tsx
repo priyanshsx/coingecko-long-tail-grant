@@ -4,7 +4,7 @@ import { connection } from "next/server";
 import { BackLink, Measuring, Notice } from "@/components/States";
 import { TokenCard } from "@/components/TokenCard";
 import { lookup } from "@/lib/server/lookup";
-import { UpstreamBusy } from "@/lib/server/upstream";
+import { UpstreamBusy, UpstreamConfig } from "@/lib/server/upstream";
 
 export async function generateMetadata({ params }: PageProps<"/token/[mint]">): Promise<Metadata> {
   const { mint } = await params;
@@ -22,6 +22,10 @@ async function Card({ params }: { params: PageProps<"/token/[mint]">["params"] }
     error = e;
   }
   if (error || !body) {
+    if (error instanceof UpstreamConfig) {
+      console.error("%s failed:", "lookup", error.message);
+      return <Notice tone="red" title="The server is not configured.">{error.message}</Notice>;
+    }
     return error instanceof UpstreamBusy
       ? <Notice title="The data providers are busy.">Try again in a minute.</Notice>
       : <Notice tone="red" title="The lookup failed.">Try again, or check the address.</Notice>;

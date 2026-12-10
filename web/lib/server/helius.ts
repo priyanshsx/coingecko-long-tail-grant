@@ -1,5 +1,5 @@
 import "server-only";
-import { env, UpstreamBusy, UpstreamError } from "./upstream";
+import { env, UpstreamBusy, UpstreamConfig, UpstreamError } from "./upstream";
 
 // The only module that calls Helius from the web app (ADR 0009).
 // A rate-limited call is retried twice (0.5 s, then 1.5 s) before the
@@ -23,6 +23,7 @@ async function rpcOnce(method: string, params: unknown[]): Promise<any> {
     body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }),
   });
   if (r.status === 429) throw new UpstreamBusy("Helius rate limit");
+  if (r.status === 401 || r.status === 403) throw new UpstreamConfig(`HELIUS_API_KEY was rejected by Helius (${r.status})`);
   if (!r.ok) throw new UpstreamError(`Helius ${r.status}`);
   const body = await r.json();
   if (body.error) {
