@@ -40,6 +40,13 @@ DAY_SLICES = 24           # the day is sampled hour by hour, so the sample
                           # covers every hour, not one busy stretch
 #--------------------------------------------------------------#
 
+# Non-graduate group (ADR 0011): pools must be captured while young,
+# because the megafilter drops quiet pools within about a week
+YOUNG_VENUE = "pumpswap"
+YOUNG_CAPTURE_MAX_H = 48          # only pools captured within 48h of creation count
+YOUNG_MAX_PAGES_PER_HOUR = 50     # 20 pools a page, so up to 1,000 pools per one-hour window
+#--------------------------------------------------------------#
+
 # Measurement
 CHECKPOINTS = [1, 7, 15, 30]          # days after launch we report on
 HORIZON_DAYS = 30                     # nothing is measured beyond day 30
