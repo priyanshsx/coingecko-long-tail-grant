@@ -45,7 +45,7 @@ from discover import parse_ts
 from inspector import candles_to_frame, inspect
 from metrics import (price_metrics, liquidity_metrics, holder_metrics,
                      age_figures, candle_list, holder_list)
-from pulls import removal_shares, pull_metrics
+from pulls import in_horizon, removal_shares, pull_metrics
 from verify import is_pumpswap_graduate
 from graduates import address_hash, write_counts
 #--------------------------------------------------------------#
@@ -121,6 +121,7 @@ def measure_pool(cg, rpc, record, now):
     row.update(holder_metrics(holders, created))
 
     _, events = cg.liquidity_events(record["pool"])
+    events = in_horizon(events, created)
     row.update(liquidity_metrics(events, created, now))
     removals = []
     if events is not None:
@@ -169,8 +170,8 @@ def summarise(group):
             str(usd): (float((volume >= usd).mean()) if len(volume) else None)
             for usd in ACTIVE_SENSITIVITY_USD}
 
-    # Pulls (ADR 0004): any removal is secondary; pulls at 25/50/90%
-    out["share_any_removal"] = share(col(tracked, "removals_any", float) > 0) if len(tracked) else None
+    # Pulls (ADR 0004): any removal (at least 1% of the SOL) is secondary; pulls at 25/50/90%
+    out["share_any_removal"] = share(col(tracked, "removals_material", float) > 0) if len(tracked) else None
     for t in PULL_SHARE_SENSITIVITY:
         out[f"share_pull_{int(t * 100)}"] = share(col(tracked, f"pull_{int(t * 100)}"))
     for label in PULL_WINDOWS_MIN:

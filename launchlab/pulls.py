@@ -19,8 +19,10 @@
 import pandas as pd
 from solders.pubkey import Pubkey
 
+from datetime import timedelta
+
 from config import (WSOL, DAMM_V2_PROGRAM, PULL_SHARE, PULL_SHARE_SENSITIVITY,
-                    PULL_WINDOWS_MIN)
+                    PULL_WINDOWS_MIN, HORIZON_DAYS, ANY_REMOVAL_MIN_SHARE)
 from discover import parse_ts
 #--------------------------------------------------------------#
 
@@ -77,6 +79,22 @@ def pull_share(tx, vault):
     return max(0.0, (pre - post) / pre), None
 #--------------------------------------------------------------#
 
+# Liquidity events inside the study horizon: from graduation up to (not
+# including) day HORIZON_DAYS. Removals after day 30 are outside the study,
+# like every other figure (decided 2026-12-10, after a sweep of dust removals
+# from 49 long-dead pools on 2026-12-09). Events without a time are dropped.
+def in_horizon(events, created):
+    if events is None:
+        return None
+    end = created + timedelta(days=HORIZON_DAYS)
+    out = []
+    for e in events:
+        t = parse_ts(e.get("attributes", e).get("block_timestamp"))
+        if t is not None and t < end:
+            out.append(e)
+    return out
+#--------------------------------------------------------------#
+
 # Shares for every removal transaction of one pool.
 # Several remove events in one transaction give one share.
 def removal_shares(rpc, venue, pool, events):
@@ -114,6 +132,10 @@ def pull_metrics(shares, created, now):
 
     out = {
         "removals_any": len(shares),
+        # Removals of at least 1% of the SOL, plus any whose share is unknown
+        # (they can't be ruled out). This drives the study's "any removal".
+        "removals_material": sum(s["pull_share"] is None or s["pull_share"] >= ANY_REMOVAL_MIN_SHARE
+                                 for s in shares),
         "pull_shares_unknown": len(shares) - len(known),
         "max_pull_share": max((s["pull_share"] for s in known), default=None),
     }

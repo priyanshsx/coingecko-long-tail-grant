@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { DAY_S, HORIZON_DAYS, MAX_PRICED_REMOVALS, type Venue } from "../constants";
 import { compare, type Figure, type Reference } from "../compare";
 import {
-  ageFigures, candlesFromResponse, completeDays, holdersFromResponse, inspect, pullMetrics, pullShare,
+  ageFigures, candlesFromResponse, completeDays, holdersFromResponse, inHorizon, inspect, pullMetrics, pullShare,
   type Removal,
 } from "../measure";
 import { dammV2CandidatePools, isAddress, pumpswapExpectedPool, solVault } from "../solana";
@@ -161,7 +161,8 @@ async function measure(mint: string, nowS: number) {
   // Pulls (spec 03), at most 25 removals priced
   let pull: Record<string, unknown> = { tracked: false };
   if (events) {
-    const { removals, total, priced } = await measureRemovals(venue, pool, events);
+    // Lookups stop at day 30, so this only matters at the edge; kept identical to the study
+    const { removals, total, priced } = await measureRemovals(venue, pool, inHorizon(events, createdS));
     const m = pullMetrics(removals, createdS, nowS);
     const wallets = ((await study().catch(() => null))?.wallets ?? []) as any[];
     const w = wallets.find((x) => x.wallet === m.first_pull_wallet);

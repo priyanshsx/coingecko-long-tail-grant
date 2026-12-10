@@ -25,6 +25,7 @@ Events cover Solana PumpSwap and Meteora DAMM v2 only, from May 2026 onward. An 
 | Field | Meaning |
 |---|---|
 | `removals_any` | Number of removal transactions |
+| `removals_material` | Removal transactions that took at least 1% of the pool's SOL, plus any whose share is unknown. The study's "any removal" figure is the share of pools with at least one. |
 | `pull_50`, `pull_25`, `pull_90` | Whether any removal transaction reached that share |
 | `pulled_within_1h`, `pulled_within_24h` | A ≥50% pull within that time of pool creation |
 | `first_pull_min` | Minutes from pool creation to the first ≥50% pull |
@@ -33,6 +34,14 @@ Events cover Solana PumpSwap and Meteora DAMM v2 only, from May 2026 onward. An 
 | `pull_shares_unknown` | Removals with `pull_share = null` |
 
 A pool only counts toward a window once it is old enough to have lived through it, as in the existing `metrics.py`.
+
+**Horizon (decided 2026-12-10):** only liquidity events in the pool's first 30 days count, from graduation up to (not including) day 30. This applies to every removal and pull figure, to `removals.csv`, and to the events behind the wallet labels. Events with no time are dropped. It is `pulls.in_horizon` in Python and `inHorizon` in `web/lib/measure.ts`.
+
+Why: the study follows each graduate for up to 30 days, and every other figure stops there, so removals should too.
+
+**Dust floor for "any removal" (decided 2026-12-10).** "Any removal" counts only removals that took at least 1% of the pool's SOL (`ANY_REMOVAL_MIN_SHARE`). A removal whose share is unknown still counts, because it can't be ruled out. Every removal is still listed in `removals.csv` with its share.
+
+Why: on 2026-12-09 at about 20:05 UTC, 26 wallets removed about $1 each from 48 sampled PumpSwap graduates aged 3.7 to 29.4 days, all within 3 minutes. Every one took 0% of the pool's SOL. Most were inside the horizon, so without the floor PumpSwap "any removal" went from 0.7% to 4.0% on dust alone. A pool drained in several smaller steps still counts, because each step is well above 1%. The pull figures (25/50/90%) were never affected.
 
 ## Unverified
 

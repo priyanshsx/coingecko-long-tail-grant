@@ -48,7 +48,7 @@ export default function StudyPage() {
     ...[1, 7, 30].map((n): [string, (x: any) => ReactNode, string?] => [`Median return at day ${n}`, (x) => signedPct(x[`median_return_d${n}`]), n === 1 ? "Returns" : undefined]),
     ["Median max loss (first 30 days)", (x) => signedPct(x.median_max_loss_from_launch)],
     ["Median holders on day 7", (x) => int(x.median_holders_d7), "Holders"],
-    ["Any liquidity removal", (x) => <>{pct(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>, "Liquidity pulls"],
+    ["Any removal (≥ 1% of the pool's SOL)", (x) => <>{pct(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>, "Liquidity pulls"],
     ["Pulled ≥ 25% in one transaction", (x) => pct(x.share_pull_25)],
     ["Pulled ≥ 50% (a pull)", (x) => <span className="font-semibold">{pct(x.share_pull_50)}</span>],
     ["Pulled ≥ 90%", (x) => pct(x.share_pull_90)],
@@ -195,7 +195,7 @@ export default function StudyPage() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Tile k="Pools measured" v={int(young.pools)} />
             <Tile k="Active on day 1" v={pct(young.share_active_d1)} sub={`of ${int(young.eligible_d1)}`} />
-            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)} sub={`any removal ${pct(young.share_any_removal)}`} />
+            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)} sub={`any removal (≥ 1%) ${pct(young.share_any_removal)}`} />
             <Tile k="Pulled within 1h / 24h" v={`${pct(young.share_pulled_within_1h)} / ${pct(young.share_pulled_within_24h)}`} />
           </div>
         ) : <p className="text-sm text-zinc-500">Not measured in this build.</p>}
@@ -259,7 +259,7 @@ export default function StudyPage() {
                 the close of the first traded hour.</Li>
               <Li><b className="font-medium text-white">A pull</b> is one transaction removing at least half of the SOL in the pool, read from the transaction&rsquo;s
                 balances onchain. Separate transactions are never added together.</Li>
-              <Li>A pool counts toward a day only once it is old enough to have reached it.</Li>
+              <Li>A pool counts toward a day only once it is old enough to have reached it. Removals and pulls count only in a pool&rsquo;s first 30 days.</Li>
             </ul>
           </div>
           <div className="card p-6">
