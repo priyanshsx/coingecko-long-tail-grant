@@ -1,6 +1,6 @@
 {
- "study_hash": "bfdbdcedfb794ba1ba1b624a52f5c11ec65f11229d766ba305981d44be57fe9c",
- "generated_at": "2026-12-10T06:31:35Z",
+ "study_hash": "9336325b039855d5c810485a124672a35dd0043de327e56243792f6e0d6ebb0a",
+ "generated_at": "2026-12-10T06:37:52Z",
  "freeze": "2026-12-14T00:00:00Z",
  "launch_days": [
   "2026-11-09",
@@ -37,7 +37,7 @@
     "500": 0.0191,
     "1000": 0.017735
    },
-   "eligible_d30": 13,
+   "eligible_d30": 14,
    "share_active_d30": 0.0,
    "median_return_d30": -0.838329,
    "share_active_d30_by_threshold": {
@@ -45,7 +45,7 @@
     "500": 0.0,
     "1000": 0.0
    },
-   "share_any_removal": 0.040278,
+   "share_any_removal": 0.003472,
    "share_pull_25": 0.001389,
    "share_pull_50": 0.000694,
    "share_pull_90": 0.0,
@@ -92,13 +92,13 @@
    },
    "eligible_d30": 13,
    "share_active_d30": 0.0,
-   "median_return_d30": -0.677679,
+   "median_return_d30": -0.674423,
    "share_active_d30_by_threshold": {
     "100": 0.0,
     "500": 0.0,
     "1000": 0.0
    },
-   "share_any_removal": 0.991667,
+   "share_any_removal": 0.990278,
    "share_pull_25": 0.98125,
    "share_pull_50": 0.979861,
    "share_pull_90": 0.090278,
@@ -690,9 +690,9 @@
    },
    {
     "age": 2,
-    "n": 1356,
-    "share_active": 0.079646,
-    "median_return": -0.313715,
+    "n": 1357,
+    "share_active": 0.079587,
+    "median_return": -0.31519,
     "median_holders": 13.0
    },
    {
@@ -746,9 +746,9 @@
    },
    {
     "age": 10,
-    "n": 973,
-    "share_active": 0.018499,
-    "median_return": -0.434078,
+    "n": 974,
+    "share_active": 0.019507,
+    "median_return": -0.434457,
     "median_holders": 10.0
    },
    {
@@ -760,16 +760,16 @@
    },
    {
     "age": 12,
-    "n": 876,
-    "share_active": 0.018265,
-    "median_return": -0.437465,
+    "n": 877,
+    "share_active": 0.018244,
+    "median_return": -0.439159,
     "median_holders": 9.0
    },
    {
     "age": 13,
-    "n": 828,
-    "share_active": 0.021739,
-    "median_return": -0.447183,
+    "n": 829,
+    "share_active": 0.021713,
+    "median_return": -0.445561,
     "median_holders": 8.0
    },
    {
@@ -788,9 +788,9 @@
    },
    {
     "age": 16,
-    "n": 685,
-    "share_active": 0.021898,
-    "median_return": -0.46803,
+    "n": 686,
+    "share_active": 0.021866,
+    "median_return": -0.465649,
     "median_holders": 7.0
    },
    {
@@ -816,9 +816,9 @@
    },
    {
     "age": 20,
-    "n": 493,
-    "share_active": 0.014199,
-    "median_return": -0.558344,
+    "n": 494,
+    "share_active": 0.01417,
+    "median_return": -0.554255,
     "median_holders": 8.0
    },
    {
@@ -830,9 +830,9 @@
    },
    {
     "age": 22,
-    "n": 397,
-    "share_active": 0.015113,
-    "median_return": -0.580004,
+    "n": 398,
+    "share_active": 0.015075,
+    "median_return": -0.579442,
     "median_holders": 9.0
    },
    {
@@ -886,10 +886,10 @@
    },
    {
     "age": 30,
-    "n": 13,
+    "n": 14,
     "share_active": 0.0,
-    "median_return": -0.983241,
-    "median_holders": 19.5
+    "median_return": -0.964434,
+    "median_holders": 18.0
    }
   ],
   "meteora-damm-v2": [
@@ -909,9 +909,9 @@
    },
    {
     "age": 2,
-    "n": 1357,
-    "share_active": 0.000737,
-    "median_return": -0.181905,
+    "n": 1358,
+    "share_active": 0.000736,
+    "median_return": -0.179629,
     "median_holders": 20.0
    },
    {
@@ -1035,16 +1035,16 @@
    },
    {
     "age": 20,
-    "n": 492,
+    "n": 493,
     "share_active": 0.0,
-    "median_return": -0.296389,
+    "median_return": -0.296338,
     "median_holders": 12.0
    },
    {
     "age": 21,
-    "n": 444,
+    "n": 445,
     "share_active": 0.0,
-    "median_return": -0.309713,
+    "median_return": -0.308286,
     "median_holders": 11.0
    },
    {
@@ -1063,9 +1063,9 @@
    },
    {
     "age": 24,
-    "n": 300,
+    "n": 301,
     "share_active": 0.0,
-    "median_return": -0.370841,
+    "median_return": -0.366464,
     "median_holders": 11.0
    },
    {
@@ -1098,9 +1098,9 @@
    },
    {
     "age": 29,
-    "n": 60,
+    "n": 61,
     "share_active": 0.0,
-    "median_return": -0.677679,
+    "median_return": -0.674423,
     "median_holders": 11.0
    },
    {

@@ -170,8 +170,8 @@ def summarise(group):
             str(usd): (float((volume >= usd).mean()) if len(volume) else None)
             for usd in ACTIVE_SENSITIVITY_USD}
 
-    # Pulls (ADR 0004): any removal is secondary; pulls at 25/50/90%
-    out["share_any_removal"] = share(col(tracked, "removals_any", float) > 0) if len(tracked) else None
+    # Pulls (ADR 0004): any removal (at least 1% of the SOL) is secondary; pulls at 25/50/90%
+    out["share_any_removal"] = share(col(tracked, "removals_material", float) > 0) if len(tracked) else None
     for t in PULL_SHARE_SENSITIVITY:
         out[f"share_pull_{int(t * 100)}"] = share(col(tracked, f"pull_{int(t * 100)}"))
     for label in PULL_WINDOWS_MIN:

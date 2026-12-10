@@ -1,6 +1,6 @@
 {
   "network": "solana",
-  "generated_at": "2026-12-10T06:31:35Z",
+  "generated_at": "2026-12-10T06:37:52Z",
   "freeze": "2026-12-14T00:00:00Z",
   "launch_days": [
     "2026-11-09",
@@ -38,7 +38,7 @@
         "500": 0.0191,
         "1000": 0.017735
       },
-      "eligible_d30": 13,
+      "eligible_d30": 14,
       "share_active_d30": 0.0,
       "median_return_d30": -0.838329,
       "share_active_d30_by_threshold": {
@@ -46,7 +46,7 @@
         "500": 0.0,
         "1000": 0.0
       },
-      "share_any_removal": 0.040278,
+      "share_any_removal": 0.003472,
       "share_pull_25": 0.001389,
       "share_pull_50": 0.000694,
       "share_pull_90": 0.0,
@@ -93,13 +93,13 @@
       },
       "eligible_d30": 13,
       "share_active_d30": 0.0,
-      "median_return_d30": -0.677679,
+      "median_return_d30": -0.674423,
       "share_active_d30_by_threshold": {
         "100": 0.0,
         "500": 0.0,
         "1000": 0.0
       },
-      "share_any_removal": 0.991667,
+      "share_any_removal": 0.990278,
       "share_pull_25": 0.98125,
       "share_pull_50": 0.979861,
       "share_pull_90": 0.090278,

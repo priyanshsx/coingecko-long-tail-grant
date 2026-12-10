@@ -22,7 +22,7 @@ from solders.pubkey import Pubkey
 from datetime import timedelta
 
 from config import (WSOL, DAMM_V2_PROGRAM, PULL_SHARE, PULL_SHARE_SENSITIVITY,
-                    PULL_WINDOWS_MIN, HORIZON_DAYS)
+                    PULL_WINDOWS_MIN, HORIZON_DAYS, ANY_REMOVAL_MIN_SHARE)
 from discover import parse_ts
 #--------------------------------------------------------------#
 
@@ -132,6 +132,10 @@ def pull_metrics(shares, created, now):
 
     out = {
         "removals_any": len(shares),
+        # Removals of at least 1% of the SOL, plus any whose share is unknown
+        # (they can't be ruled out). This drives the study's "any removal".
+        "removals_material": sum(s["pull_share"] is None or s["pull_share"] >= ANY_REMOVAL_MIN_SHARE
+                                 for s in shares),
         "pull_shares_unknown": len(shares) - len(known),
         "max_pull_share": max((s["pull_share"] for s in known), default=None),
     }

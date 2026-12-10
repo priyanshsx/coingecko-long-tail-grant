@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:31:35Z",
+  "generated_at": "2026-12-10T06:37:52Z",
   "settings": {
     "venues": [
       "pumpswap",
@@ -20,21 +20,21 @@
   },
   "api": {
     "coingecko_plan": "pro",
-    "coingecko_calls": 254,
-    "coingecko_cache_hits": 8987,
+    "coingecko_calls": 5,
+    "coingecko_cache_hits": 9235,
     "coingecko_errors": 0,
     "first_errors": [],
-    "rpc_calls": 313,
-    "rpc_cache_hits": 2878
+    "rpc_calls": 306,
+    "rpc_cache_hits": 2885
   },
   "sha256": {
-    "pools.csv": "55dcbe3fe1b98da55840e5fa727fc0444edfabd9f17bbfdd293a01c898d94228",
-    "ages.csv": "65b15743462d2da37ea2e7b0e7273313eb29cd1bc12daff8038ef9188cfd5fe5",
-    "young_pools.csv": "c4e0d436010976788dc0f5820ba44f40211076dae98299160792eae10791b5a8",
-    "cohorts.csv": "c994b216ebd04e04939271dbb0b8acbf420c122233abd19254488da0454bfbf8",
-    "removals.csv": "846c1bde7b23f9f72db52f589bb02503ccb1f3b403812cc11c4c6e8af7dfd7f3",
+    "pools.csv": "a6dd1fe976d931bbe5cbb8cd95dc4fe94f8a5578904fe665ddc9d8b73b5c238e",
+    "ages.csv": "2b4bed0ff85dfa36db22ad7fcdfdaf31883e3c900e2fd43ca65cbc74e759238c",
+    "young_pools.csv": "678dff995110ee6677aed3096e73f58b12266f8ba9c86e95bbc564f5ce62ca5f",
+    "cohorts.csv": "e38a45a52d9a8b93240a3908540c62f16d1a99de77830fea11683c913bed9222",
+    "removals.csv": "4117194d20cb878dc1a3212a526d5264bd59feaa827d123e791570ee110fb28e",
     "wallets.csv": "7e86988c6fdfcaff7c781649c72df18302522e83ba6bc3c00c9d54ec1d6d6c73",
     "graduations_per_day.csv": "4f2da2970be91f72509eca7defec18ba4002b40ea65815baf74f675f92bb1079",
-    "summary.json": "59cce6a0cbba57414278185342ff289181442d2d01abb7d352161f1ae236b96b"
+    "summary.json": "ab8029a8bba8f00ee442d4c0ccf05c27240879f9360d4887e34061a715f81bea"
   }
 }

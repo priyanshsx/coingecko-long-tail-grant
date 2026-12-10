@@ -6,7 +6,7 @@
 // Python outputs to 6 decimals. Change both sides in the same PR.
 
 import {
-  ACTIVE_DAY_VOLUME_USD, CREATION_TOLERANCE_H, DAY_S, HORIZON_DAYS, PULL_SHARE,
+  ACTIVE_DAY_VOLUME_USD, ANY_REMOVAL_MIN_SHARE, CREATION_TOLERANCE_H, DAY_S, HORIZON_DAYS, PULL_SHARE,
   PULL_SHARE_SENSITIVITY, SPIKE_MULTIPLE, WSOL,
 } from "./constants";
 
@@ -164,6 +164,7 @@ export function pullMetrics(removals: Removal[], createdS: number, nowS: number)
   const known = removals.filter((r) => r.pull_share !== null);
   const out: Record<string, unknown> = {
     removals_any: removals.length,
+    removals_material: removals.filter((r) => r.pull_share === null || r.pull_share >= ANY_REMOVAL_MIN_SHARE).length,
     pull_shares_unknown: removals.length - known.length,
     max_pull_share: known.length ? Math.max(...known.map((r) => r.pull_share as number)) : null,
   };

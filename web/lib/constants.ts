@@ -36,5 +36,6 @@ export const MIN_BUCKET = 30;
 export const MAX_WIDEN = 3;
 export const PULL_SHARE = 0.5;
 export const PULL_SHARE_SENSITIVITY = [0.25, 0.5, 0.9];
+export const ANY_REMOVAL_MIN_SHARE = 0.01;
 export const MAX_PRICED_REMOVALS = 25;
 export const DECIMALS = 6;

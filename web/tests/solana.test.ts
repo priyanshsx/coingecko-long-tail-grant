@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { WSOL } from "../lib/constants";
 import { dammV2CandidatePools, dammV2Pool, isAddress, pumpswapExpectedPool, solVault } from "../lib/solana";
-import { inHorizon, pullShare } from "../lib/measure";
+import { inHorizon, pullMetrics, pullShare } from "../lib/measure";
 
 const fx = (n: string) => JSON.parse(readFileSync(join(__dirname, "../../tests/fixtures", n), "utf8"));
 type Obj = Record<string, any>;
@@ -69,5 +69,21 @@ describe("30-day horizon (same cases as tests/test_pulls.py)", () => {
     ], created);
     expect(kept.map((e) => e.attributes.block_timestamp)).toEqual(["2026-11-09T12:05:00Z", "2026-12-09T11:59:59Z"]);
     expect(inHorizon([], created)).toEqual([]);
+  });
+});
+
+describe("any removal ignores dust (same cases as tests/test_pulls.py)", () => {
+  const created = Date.parse("2026-12-01T00:00:00Z") / 1000;
+  const now = Date.parse("2026-12-03T00:00:00Z") / 1000;
+  const s = (min: number, share: number | null) => ({
+    tx_hash: `t${min}`, block_timestamp: new Date((created + min * 60) * 1000).toISOString().replace(".000", ""),
+    wallet: "W", volume_in_usd: 1, pull_share: share, reason: share === null ? "vault_not_found" : null,
+  });
+  it("counts at least 1% of the SOL, and unknown shares", () => {
+    let m = pullMetrics([s(10, 0), s(20, 0.0099)], created, now);
+    expect([m.removals_any, m.removals_material]).toEqual([2, 0]);
+    m = pullMetrics([s(10, 0), s(20, 0.01), s(30, null)], created, now);
+    expect([m.removals_any, m.removals_material]).toEqual([3, 2]);
+    expect(pullMetrics([], created, now).removals_material).toBe(0);
   });
 });

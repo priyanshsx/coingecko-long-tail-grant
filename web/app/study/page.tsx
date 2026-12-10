@@ -49,7 +49,7 @@ export default function StudyPage() {
                 ...[1, 7, 30].map((n) => [`Median return at day ${n}`, (x: any) => signedPct(x[`median_return_d${n}`])]),
                 ["Median max loss (first 30 days)", (x: any) => signedPct(x.median_max_loss_from_launch)],
                 ["Median holders on day 7", (x: any) => int(x.median_holders_d7)],
-                ["Any liquidity removal", (x: any) => `${pct(x.share_any_removal)} of ${int(x.liquidity_tracked)}`],
+                ["Any removal (≥ 1% of the pool's SOL)", (x: any) => `${pct(x.share_any_removal)} of ${int(x.liquidity_tracked)}`],
                 ["Pulled ≥ 25% of the pool's SOL in one transaction", (x: any) => pct(x.share_pull_25)],
                 ["Pulled ≥ 50% (a pull)", (x: any) => pct(x.share_pull_50)],
                 ["Pulled ≥ 90%", (x: any) => pct(x.share_pull_90)],
@@ -98,7 +98,7 @@ export default function StudyPage() {
         {young.pools ? (
           <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
             <li>{int(young.pools)} pools measured; active on day 1: {pct(young.share_active_d1)} of {int(young.eligible_d1)}</li>
-            <li>Any removal: {pct(young.share_any_removal)}; a pull (≥ 50%): {pct(young.share_pull_50)}</li>
+            <li>Any removal (≥ 1%): {pct(young.share_any_removal)}; a pull (≥ 50%): {pct(young.share_pull_50)}</li>
             <li>Pulled within 1 hour / 24 hours: {pct(young.share_pulled_within_1h)} / {pct(young.share_pulled_within_24h)}</li>
           </ul>
         ) : <p className="mt-3 text-sm text-stone-500">Not measured in this build.</p>}
