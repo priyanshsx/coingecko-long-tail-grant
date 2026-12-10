@@ -13,7 +13,11 @@ export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     const q = value.trim();
-    if (!q) return;
+    if (!q) {
+      setState("error");
+      setMessage("Paste a token mint or wallet address first.");
+      return;
+    }
     setState("busy");
     setMessage("");
     const r = await fetch(`/api/resolve?q=${encodeURIComponent(q)}`).catch(() => null);
@@ -60,7 +64,7 @@ export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
             }`}
           />
         </div>
-        <button type="submit" disabled={state === "busy" || !value.trim()} className="btn btn-primary h-11 px-5">
+        <button type="submit" disabled={state === "busy"} className="btn btn-primary h-11 px-5">
           {state === "busy" ? (
             <>
               <span aria-hidden className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-zinc-950/30 border-t-zinc-950" />

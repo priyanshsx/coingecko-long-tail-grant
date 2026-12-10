@@ -94,13 +94,13 @@ export default function StudyPage() {
           {venues.map((v) => {
             const x = s.venues[v];
             return (
-              <div key={v} className="card p-6">
-                <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+              <div key={v} className="card p-5 sm:p-6">
+                <div className="space-y-1">
                   <h3 className="flex items-center gap-2 font-semibold whitespace-nowrap text-white">
                     <span className={`h-2.5 w-2.5 rounded-full ${v === "pumpswap" ? "bg-emerald-400" : "bg-zinc-500"}`} />
                     {VENUE_NAMES[v]}
                   </h3>
-                  <span className="text-xs text-zinc-500">{x.source}</span>
+                  <p className="text-xs text-zinc-500">{x.source}</p>
                 </div>
                 <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5">
                   <Mini k="Active on day 7" v={pct(x.share_active_d7)} sub={`of ${int(x.eligible_d7)}`} />
@@ -113,7 +113,26 @@ export default function StudyPage() {
           })}
         </div>
 
-        <div className="card overflow-hidden">
+        <div className="card divide-y divide-white/5 overflow-hidden sm:hidden">
+          {rows.map(([label, f, group]) => (
+            <div key={label}>
+              {group && <p className="bg-white/[0.03] px-4 py-2 text-[11px] font-medium tracking-[0.1em] text-zinc-500 uppercase">{group}</p>}
+              <div className="px-4 py-3">
+                <p className="text-sm text-zinc-300">{label}</p>
+                <dl className="mt-1.5 grid grid-cols-2 gap-3">
+                  {venues.map((v) => (
+                    <div key={v}>
+                      <dt className="text-[11px] text-zinc-500">{VENUE_NAMES[v]}</dt>
+                      <dd className="text-sm font-medium text-white tabular-nums">{f(s.venues[v])}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="card hidden overflow-hidden sm:block">
           <div className="overflow-x-auto">
             <table className="data-table">
               <thead>
@@ -196,7 +215,7 @@ export default function StudyPage() {
               <table className="data-table">
                 <thead>
                   <tr>
-                    <th>Wallet</th><th>Label</th><th className="text-right">Pools pulled</th><th className="text-right">USD removed</th>
+                    <th>Wallet</th><th className="hidden sm:table-cell">Label</th><th className="text-right">Pools<span className="hidden sm:inline"> pulled</span></th><th className="text-right">USD<span className="hidden sm:inline"> removed</span></th>
                   </tr>
                 </thead>
                 <tbody>
@@ -205,8 +224,9 @@ export default function StudyPage() {
                       <td className="font-mono text-[13px]">
                         <a className="text-zinc-100 underline decoration-white/20 underline-offset-2 hover:decoration-white/60"
                           href={`https://solscan.io/account/${w.wallet}`} target="_blank" rel="noopener noreferrer">{short(w.wallet)}</a>
+                        <span className={`mt-1.5 flex w-fit rounded-full px-2 py-0.5 font-sans text-xs font-medium ring-1 ring-inset sm:hidden ${LABEL_STYLES[w.label] ?? LABEL_STYLES.unclassified}`}>{w.label}</span>
                       </td>
-                      <td title={w.rule}>
+                      <td title={w.rule} className="hidden sm:table-cell">
                         <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${LABEL_STYLES[w.label] ?? LABEL_STYLES.unclassified}`}>
                           {w.label}
                         </span>
@@ -317,7 +337,7 @@ function Tile({ k, v, sub }: { k: string; v: string; sub?: string }) {
 
 function ChartCard({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
   return (
-    <figure className="card p-5 sm:p-6">
+    <figure className="card min-w-0 p-4 sm:p-6">
       <figcaption className="mb-4">
         <h3 className="font-semibold text-white">{title}</h3>
         {note && <p className="mt-0.5 text-xs text-zinc-500">{note}</p>}

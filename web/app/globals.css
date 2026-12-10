@@ -78,10 +78,10 @@ html {
     @apply w-full text-sm;
   }
   .data-table thead th {
-    @apply border-b border-white/[0.08] bg-white/[0.02] px-4 py-3 text-left text-[11px] font-medium tracking-[0.1em] text-zinc-500 uppercase;
+    @apply border-b border-white/[0.08] bg-white/[0.02] px-3 py-3 sm:px-4 text-left text-[11px] font-medium tracking-[0.1em] text-zinc-500 uppercase;
   }
   .data-table tbody td {
-    @apply border-t border-white/[0.05] px-4 py-3 align-top;
+    @apply border-t border-white/[0.05] px-3 py-3 align-top sm:px-4;
   }
   .data-table tbody tr {
     @apply transition-colors hover:bg-white/[0.025];

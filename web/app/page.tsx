@@ -40,29 +40,29 @@ export default function Home() {
   const totalGrads = Object.values(grads).reduce((a, g) => a + (g.graduations ?? 0), 0);
 
   return (
-    <div className="space-y-20 sm:space-y-24">
+    <div className="space-y-16 sm:space-y-24">
       {/* Hero */}
-      <section className="grid items-start gap-10 lg:grid-cols-[1.15fr_1fr] lg:gap-14">
+      <section className="grid items-start gap-8 sm:gap-10 lg:-mt-6 lg:min-h-[min(calc(100svh-8rem),48rem)] lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-14">
         <div className="space-y-6 pt-2">
           <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            pump.fun and Meteora graduates · {STUDY.launch_days[0]} to {STUDY.launch_days[1]}
+            <span>pump.fun and Meteora graduates<span className="hidden sm:inline"> · {STUDY.launch_days[0]} to {STUDY.launch_days[1]}</span></span>
           </p>
-          <h1 className="text-4xl leading-[1.08] font-semibold tracking-tight text-balance text-white sm:text-5xl">
+          <h1 className="text-[2.15rem] leading-[1.08] font-semibold tracking-tight text-balance text-white sm:text-5xl">
             What really happens to Solana tokens{" "}
             <span className="text-gradient">after they graduate.</span>
           </h1>
-          <p className="max-w-xl text-lg leading-relaxed text-pretty text-zinc-400">
+          <p className="max-w-xl text-base leading-relaxed text-pretty text-zinc-400 sm:text-lg">
             Launch Lab follows every token that graduated from pump.fun or Meteora&rsquo;s launchpad, read onchain,
             and shows where any new token stands against every graduate at the same age.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/study" className="btn btn-secondary">Read the study</Link>
-            <a href="#lookup" className="btn text-zinc-400 hover:text-white">How the lookup works ↓</a>
+            <a href="#lookup" className="btn hidden text-zinc-400 hover:text-white lg:inline-flex">How the lookup works ↓</a>
           </div>
         </div>
 
-        <div id="lookup" className="card relative overflow-hidden p-6 sm:p-7">
+        <div id="lookup" className="card relative overflow-hidden p-5 sm:p-7">
           <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400" />
           <h2 className="text-base font-semibold text-white">Look up a token or wallet</h2>
           <p className="mt-1 text-sm text-zinc-500">Paste any Solana address. The chain tells us which one it is.</p>

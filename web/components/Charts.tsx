@@ -15,7 +15,7 @@ const TIP = { fill: "#0c0f10", stroke: "rgba(255,255,255,0.12)" };
 
 // Charts take the width of their container, at least `min` px (narrower screens
 // scroll), and redraw when the container is resized
-function usePlot(make: (width: number) => (HTMLElement | SVGSVGElement), deps: unknown[], min = 320) {
+function usePlot(make: (width: number) => (HTMLElement | SVGSVGElement), deps: unknown[], min = 260) {
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const node = ref.current;
@@ -42,7 +42,7 @@ export type CurvePoint = { venue: string; age: number; value: number | null; n: 
 export function AgeCurve({ data, y, percent = true }: { data: CurvePoint[]; y: string; percent?: boolean }) {
   const ref = usePlot((width) => Plot.plot({
     width,
-    height: 280,
+    height: width < 420 ? 220 : 280,
     marginLeft: 44,
     marginTop: 24,
     style: STYLE,
@@ -62,14 +62,17 @@ export function AgeCurve({ data, y, percent = true }: { data: CurvePoint[]; y: s
 export type DayCount = { venue: string; launch_date: string; graduations: number };
 
 export function DailyGraduations({ data }: { data: DayCount[] }) {
+  // Every launch day gets a bar; narrow screens label every 2nd or 5th day
+  const days = [...new Set(data.map((d) => d.launch_date))].sort();
   const ref = usePlot((width) => Plot.plot({
     width,
-    height: 300,
+    height: width < 420 ? 240 : 300,
     marginLeft: 52,
     marginTop: 24,
     marginBottom: 56,
     style: STYLE,
     x: { label: "Launch day (UTC)", labelAnchor: "center", labelOffset: 50, type: "band", padding: 0.18, tickSize: 0, tickPadding: 8,
+      ticks: days.filter((_, i) => i % (width < 480 ? 5 : width < 820 ? 2 : 1) === 0),
       tickFormat: (d: string) => d.slice(5), tickRotate: -45 },
     y: { label: "↑ Graduations", ...GRID },
     color: { ...COLORS, legend: true },
@@ -77,6 +80,6 @@ export function DailyGraduations({ data }: { data: DayCount[] }) {
       Plot.barY(data, { x: "launch_date", y: "graduations", fill: "venue", tip: TIP }),
       Plot.ruleY([0], { stroke: "#3f3f46" }),
     ],
-  }), [data], 560);
+  }), [data], 300);
   return <div ref={ref} className="plot-frame overflow-x-auto" />;
 }

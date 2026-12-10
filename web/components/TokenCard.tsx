@@ -26,13 +26,13 @@ export function TokenCard({ r }: { r: any }) {
   return (
     <article className="card overflow-hidden">
       {/* Identity */}
-      <header className="flex flex-wrap items-start justify-between gap-4 border-b border-white/5 p-6 sm:p-8">
+      <header className="flex flex-col gap-4 border-b border-white/5 p-5 sm:p-8 md:flex-row md:items-start md:justify-between">
         <div className="flex min-w-0 items-start gap-4">
-          <span aria-hidden className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-400/10 text-lg font-semibold text-emerald-400 ring-1 ring-emerald-400/20 ring-inset">
+          <span aria-hidden className="flex h-11 w-11 shrink-0 sm:h-12 sm:w-12 items-center justify-center rounded-xl bg-emerald-400/10 text-lg font-semibold text-emerald-400 ring-1 ring-emerald-400/20 ring-inset">
             {name.replace(/[^A-Za-z0-9]/g, "").slice(0, 1).toUpperCase() || "?"}
           </span>
           <div className="min-w-0">
-            <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">{name}</h1>
+            <h1 className="text-2xl font-semibold tracking-tight break-words text-white sm:text-3xl">{name}</h1>
             <p className="mt-1 font-mono text-xs break-all text-zinc-500">{r.mint}</p>
           </div>
         </div>
@@ -43,7 +43,7 @@ export function TokenCard({ r }: { r: any }) {
         </div>
       </header>
 
-      <div className="space-y-8 p-6 sm:p-8">
+      <div className="space-y-8 p-5 sm:p-8">
         {covered ? (
           <Compared r={r} />
         ) : (
@@ -68,7 +68,7 @@ export function TokenCard({ r }: { r: any }) {
         {r.mint && covered && <ShareLinks mint={r.mint} />}
       </div>
 
-      <footer className="space-y-1.5 border-t border-white/5 bg-white/[0.03] px-6 py-4 text-xs text-zinc-500 sm:px-8">
+      <footer className="space-y-1.5 border-t border-white/5 bg-white/[0.03] px-5 py-4 text-xs text-zinc-500 sm:px-8">
         <p>Past data only, not financial advice. Measured {r.measured_at}.</p>
         <p className="break-all">Study hash <span className="font-mono">{r.study_hash ?? "—"}</span></p>
         <p className="flex flex-wrap gap-x-3 gap-y-1">
@@ -105,12 +105,12 @@ function PercentileBar({ p }: { p: number | null | undefined }) {
   const x = Math.max(0, Math.min(100, p * 100));
   return (
     <div className="flex items-center gap-3">
-      <div className="relative h-1.5 w-full min-w-24 rounded-full bg-white/[0.06]" role="img" aria-label={ordinal(p)}>
+      <div className="relative h-1.5 min-w-0 flex-1 rounded-full bg-white/[0.06]" role="img" aria-label={ordinal(p)}>
         <div className="absolute inset-y-0 left-1/2 w-px bg-white/25" />
         <div className="absolute inset-y-0 left-0 rounded-full bg-emerald-400/25" style={{ width: `${x}%` }} />
         <div className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-zinc-950 bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.8)]" style={{ left: `${x}%` }} />
       </div>
-      <span className="w-28 shrink-0 text-right text-zinc-300 tabular-nums">{ordinal(p)}</span>
+      <span className="shrink-0 text-right text-xs text-zinc-300 tabular-nums sm:w-28 sm:text-sm">{ordinal(p)}</span>
     </div>
   );
 }
@@ -132,25 +132,19 @@ function Compared({ r }: { r: any }) {
       </p>
 
       <section>
-        <div className="overflow-hidden rounded-lg border border-white/10">
-          <table className="data-table">
-            <thead>
-              <tr>
-                <th>Figure</th>
-                <th className="text-right">Value</th>
-                <th className="w-1/2 text-right sm:text-left">Among graduates at the same age</th>
-              </tr>
-            </thead>
-            <tbody>
-              {FIG_LABELS.map(([k, label, fmt]) => (
-                <tr key={k}>
-                  <td className="text-zinc-300">{label}</td>
-                  <td className="text-right font-semibold text-white tabular-nums">{fmt(r.figures?.[k] ?? null)}</td>
-                  <td><PercentileBar p={r.percentiles?.[k]} /></td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <div className="overflow-hidden rounded-xl border border-white/10">
+          <div className="hidden grid-cols-[minmax(0,1fr)_6.5rem_minmax(0,1.6fr)] gap-6 border-b border-white/[0.08] bg-white/[0.02] px-4 py-3 text-[11px] font-medium tracking-[0.1em] text-zinc-500 uppercase sm:grid">
+            <span>Figure</span><span className="text-right">Value</span><span>Among graduates at the same age</span>
+          </div>
+          <ul className="divide-y divide-white/[0.05]">
+            {FIG_LABELS.map(([k, label, fmt]) => (
+              <li key={k} className="grid grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2.5 px-4 py-3.5 text-sm sm:grid-cols-[minmax(0,1fr)_6.5rem_minmax(0,1.6fr)]">
+                <span className="text-zinc-300">{label}</span>
+                <span className="text-right font-semibold text-white tabular-nums">{fmt(r.figures?.[k] ?? null)}</span>
+                <div className="col-span-2 sm:col-span-1"><PercentileBar p={r.percentiles?.[k]} /></div>
+              </li>
+            ))}
+          </ul>
         </div>
         <p className="mt-2 text-xs text-zinc-500">The marker shows where this token sits; the centre line is the median graduate.</p>
       </section>
