@@ -1,0 +1,40 @@
+# 03. Pull measurement
+
+Definition: ADR 0004 and `GLOSSARY.md`.
+
+## Input
+
+CoinGecko `liquidity_events` for the pool, every page, using `meta.next_cursor`. Each event has:
+- `kind`: `add` or `remove`
+- `tx_hash`, `tx_from_address`, `block_timestamp`
+- `base_token_amount` and `quote_token_amount`: strings, always positive
+- `volume_in_usd`
+
+Events cover Solana PumpSwap and Meteora DAMM v2 only, from May 2026 onward. An invalid cursor returns `400`, and the fetch then restarts without a cursor.
+
+## Pull share for one removal transaction
+
+1. `getTransaction(tx_hash, maxSupportedTransactionVersion=0)` through `solana_rpc.py`, cached on disk.
+2. In `meta.preTokenBalances` and `meta.postTokenBalances`, find the pool's **SOL account**: the token account holding wSOL (`So11111111111111111111111111111111111111112`) that belongs to the pool.
+3. `pull_share = (pre − post) ÷ pre` for that account.
+4. Several `remove` events in one transaction give **one** share, from the account's balances before and after the whole transaction.
+5. If `pre` is 0, or the SOL account can't be found, set `pull_share = null`, reason `vault_not_found`. Such a removal never counts as a pull and is counted in the summary.
+
+## Figures for each pool
+
+| Field | Meaning |
+|---|---|
+| `removals_any` | Number of removal transactions |
+| `pull_50`, `pull_25`, `pull_90` | Whether any removal transaction reached that share |
+| `pulled_within_1h`, `pulled_within_24h` | A ≥50% pull within that time of pool creation |
+| `first_pull_min` | Minutes from pool creation to the first ≥50% pull |
+| `first_pull_wallet` | `tx_from_address` of that pull |
+| `max_pull_share` | Largest single-transaction share |
+| `pull_shares_unknown` | Removals with `pull_share = null` |
+
+A pool only counts toward a window once it is old enough to have lived through it, as in the existing `metrics.py`.
+
+## Unverified
+
+- **How to identify the pool's SOL account.** The likely way is: owner == pool address, mint == wSOL. Confirm it on 5 PumpSwap and 5 DAMM v2 removal transactions and save them as fixtures before coding against it. If the owner isn't the pool, read the vault address from the decoded pool account instead.
+- Whether `tx_from_address` is always the wallet that received the liquidity. It's the transaction sender, which may be a bot acting for someone else.
