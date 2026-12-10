@@ -34,7 +34,12 @@ async function Cards({ params }: { params: PageProps<"/wallet/[address]">["param
   return (
     <div className="space-y-10">
       <p className="text-sm text-stone-600">
-        {int(b.counts.holdings)} tokens held. The {int(b.counts.looked_up)} largest by USD value were looked up
+        <span className="block font-mono text-xs text-stone-500 break-all">{b.address}</span>
+        {b.counts.holdings === 0
+          ? "No tokens held"
+          : b.counts.looked_up === b.counts.holdings
+            ? `${int(b.counts.holdings)} ${b.counts.holdings === 1 ? "token" : "tokens"} held, all looked up`
+            : `${int(b.counts.holdings)} tokens held. The ${int(b.counts.looked_up)} largest by USD value were looked up`}
         {b.counts.too_many_to_compare ? `; ${int(b.counts.too_many_to_compare)} smaller holdings are not covered (too many to compare)` : ""}.
       </p>
       <section>

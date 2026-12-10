@@ -1,5 +1,6 @@
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, ordinal, pct, short, signedPct, usd } from "@/lib/format";
+import { ShareLinks } from "./ShareLinks";
 
 const REASONS: Record<string, string> = {
   invalid_input: "That is not a valid Solana address.",
@@ -51,6 +52,8 @@ export function TokenCard({ r }: { r: any }) {
         </dl>
       )}
 
+      {r.mint && r.status !== "not_covered" && <ShareLinks mint={r.mint} />}
+
       <footer className="space-y-1 border-t border-stone-100 pt-4 text-xs text-stone-500">
         <p>Past data only, not financial advice. Measured {r.measured_at}.</p>
         <p className="break-all">Study hash {r.study_hash ?? "—"}</p>
@@ -86,7 +89,7 @@ function Compared({ r }: { r: any }) {
           ? "Less than a day old: figures so far, too new to compare."
           : insufficient
             ? `Not enough graduates at age ${r.compared_age} yet to compare (fewer than 30, even at ±3 days).`
-            : `Compared on day ${r.compared_age}, its last complete day, with ${r.bucket.n} sampled graduates aged ${r.bucket.ages[0]}${r.bucket.ages[1] !== r.bucket.ages[0] ? `–${r.bucket.ages[1]}` : ""} days.`}
+            : `Compared on day ${r.compared_age}, its last complete day, with ${int(r.bucket.n)} sampled graduates ${r.bucket.ages[1] !== r.bucket.ages[0] ? `aged ${r.bucket.ages[0]}–${r.bucket.ages[1]} days` : `aged ${r.bucket.ages[0]} ${r.bucket.ages[0] === 1 ? "day" : "days"}`}.`}
       </p>
       <table className="w-full text-sm">
         <thead className="text-left text-stone-500">
