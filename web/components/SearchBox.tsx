@@ -36,10 +36,10 @@ export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
 
   return (
     <form onSubmit={submit} className="w-full">
-      <label htmlFor="q" className="mb-2 block text-sm font-medium text-stone-700">Token mint or wallet address</label>
+      <label htmlFor="q" className="mb-2 block text-sm font-medium text-zinc-300">Token mint or wallet address</label>
       <div className="flex flex-col gap-2 sm:flex-row">
         <div className="relative min-w-0 flex-1">
-          <svg aria-hidden viewBox="0 0 20 20" className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-stone-400">
+          <svg aria-hidden viewBox="0 0 20 20" className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-zinc-600">
             <circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
             <path d="m13.2 13.2 3.3 3.3" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
           </svg>
@@ -53,17 +53,17 @@ export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
             autoComplete="off"
             aria-invalid={state === "error"}
             aria-describedby={message ? "q-error" : undefined}
-            className={`h-11 w-full rounded-lg border bg-white pr-3 pl-9 font-mono text-sm text-stone-900 shadow-sm transition outline-none placeholder:font-sans placeholder:text-stone-400 focus:ring-4 ${
+            className={`h-11 w-full rounded-lg border bg-zinc-950 pr-3 pl-9 font-mono text-sm text-white shadow-sm transition outline-none placeholder:font-sans placeholder:text-zinc-600 focus:ring-4 ${
               state === "error"
-                ? "border-red-300 focus:border-red-500 focus:ring-red-100"
-                : "border-stone-300 focus:border-emerald-700 focus:ring-emerald-700/10"
+                ? "border-red-500/40 focus:border-red-400 focus:ring-red-500/15"
+                : "border-white/15 focus:border-emerald-400 focus:ring-emerald-400/10"
             }`}
           />
         </div>
         <button type="submit" disabled={state === "busy" || !value.trim()} className="btn btn-primary h-11 px-5">
           {state === "busy" ? (
             <>
-              <span aria-hidden className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-white/40 border-t-white" />
+              <span aria-hidden className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-zinc-950/30 border-t-zinc-950" />
               Checking
             </>
           ) : (
@@ -71,7 +71,7 @@ export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
           )}
         </button>
       </div>
-      {message && <p id="q-error" role="alert" className="mt-2 text-sm text-red-700">{message}</p>}
+      {message && <p id="q-error" role="alert" className="mt-2 text-sm text-red-400">{message}</p>}
     </form>
   );
 }

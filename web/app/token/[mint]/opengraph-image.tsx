@@ -27,20 +27,20 @@ export default async function Image({ params }: { params: Promise<{ mint: string
     : [["Status", r ? `not covered (${String(r.reason).replaceAll("_", " ")})` : "open the card"]];
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, background: "#fafaf9", color: "#1c1917", fontSize: 36 }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, background: "radial-gradient(900px 420px at 50% -120px, rgba(16,185,129,0.28), #050607 70%)", color: "#fafafa", fontSize: 36 }}>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 28, color: "#065f46" }}>Launch Lab</div>
+          <div style={{ fontSize: 28, color: "#34d399" }}>Launch Lab</div>
           <div style={{ fontSize: 60, fontWeight: 600, marginTop: 12 }}>{r?.basic?.name ?? `${mint.slice(0, 6)}…${mint.slice(-6)}`}</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           {lines.map(([k, v]) => (
             <div key={k} style={{ display: "flex", marginTop: 12 }}>
-              <div style={{ width: 300, color: "#78716c" }}>{k}</div>
+              <div style={{ width: 300, color: "#a1a1aa" }}>{k}</div>
               <div>{v}</div>
             </div>
           ))}
         </div>
-        <div style={{ fontSize: 22, color: "#78716c" }}>Past data only, not financial advice · Data provided by CoinGecko</div>
+        <div style={{ fontSize: 22, color: "#71717a" }}>Past data only, not financial advice · Data provided by CoinGecko</div>
       </div>
     ),
     size,

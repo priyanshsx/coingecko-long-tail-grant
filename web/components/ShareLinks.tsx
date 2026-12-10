@@ -18,10 +18,10 @@ export function ShareLinks({ mint }: { mint: string }) {
   const blink = `https://dial.to/?action=${encodeURIComponent(`solana-action:${origin}/api/actions/token/${mint}`)}`;
 
   return (
-    <div className="flex flex-col gap-3 rounded-lg border border-stone-200 bg-stone-50/60 p-4 sm:flex-row sm:items-center sm:justify-between">
+    <div className="flex flex-col gap-3 rounded-lg border border-white/10 bg-white/[0.03] p-4 sm:flex-row sm:items-center sm:justify-between">
       <div>
-        <p className="text-sm font-medium text-stone-900">Share this card</p>
-        <p className="mt-0.5 text-xs text-stone-500">The Blink lets anyone sign a Memo with this report&apos;s hash.</p>
+        <p className="text-sm font-medium text-white">Share this card</p>
+        <p className="mt-0.5 text-xs text-zinc-500">The Blink lets anyone sign a Memo with this report&apos;s hash.</p>
       </div>
       <div className="flex flex-wrap gap-2">
         <button

@@ -8,8 +8,8 @@ import { STUDY } from "@/lib/study";
 export const metadata: Metadata = { title: "Launch Lab · Study" };
 
 const Attribution = ({ extra = "graduations read onchain" }: { extra?: string }) => (
-  <p className="mt-3 text-xs text-stone-500">
-    <a href="https://www.coingecko.com/en/api" className="underline hover:text-stone-700">Data provided by CoinGecko</a>; {extra}.
+  <p className="mt-3 text-xs text-zinc-500">
+    <a href="https://www.coingecko.com/en/api" className="underline hover:text-zinc-300">Data provided by CoinGecko</a>; {extra}.
   </p>
 );
 
@@ -23,10 +23,10 @@ const SECTIONS = [
 ] as const;
 
 const LABEL_STYLES: Record<string, string> = {
-  deployer: "bg-amber-50 text-amber-900 ring-amber-200",
-  router: "bg-sky-50 text-sky-900 ring-sky-200",
-  lp_bot: "bg-violet-50 text-violet-900 ring-violet-200",
-  unclassified: "bg-stone-100 text-stone-700 ring-stone-200",
+  deployer: "bg-amber-400/10 text-amber-200 ring-amber-400/25",
+  router: "bg-sky-400/10 text-sky-300 ring-sky-400/25",
+  lp_bot: "bg-violet-400/10 text-violet-300 ring-violet-400/25",
+  unclassified: "bg-white/[0.06] text-zinc-300 ring-white/10",
 };
 
 export default function StudyPage() {
@@ -62,16 +62,16 @@ export default function StudyPage() {
       <header className="space-y-6">
         <div className="max-w-3xl space-y-4">
           <p className="eyebrow">The study</p>
-          <h1 className="text-4xl font-semibold tracking-tight text-balance text-stone-900 sm:text-5xl">
+          <h1 className="text-4xl font-semibold tracking-tight text-balance text-white sm:text-5xl">
             30 days after graduation
           </h1>
-          <p className="text-lg leading-relaxed text-pretty text-stone-600">
+          <p className="text-lg leading-relaxed text-pretty text-zinc-400">
             Every token that graduated from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
             each UTC day from {s.launch_days[0]} to {s.launch_days[1]}, read from the chain. From each day we measured
             2 graduates per hour, picked by a hash of the pool address, and followed them for up to 30 days.
           </p>
         </div>
-        <dl className="grid gap-px overflow-hidden rounded-xl border border-stone-200 bg-stone-200 sm:grid-cols-4">
+        <dl className="grid gap-px overflow-hidden rounded-xl border border-white/10 bg-white/[0.08] sm:grid-cols-4">
           <Meta k="Graduations counted" v={int(counted)} />
           <Meta k="Graduates measured" v={int(measured)} />
           <Meta k="Launch days" v={`${s.launch_days[0].slice(5)} → ${s.launch_days[1].slice(5)}`} />
@@ -79,7 +79,7 @@ export default function StudyPage() {
         </dl>
         <nav aria-label="On this page" className="flex flex-wrap gap-2 text-sm">
           {SECTIONS.map(([id, label]) => (
-            <a key={id} href={`#${id}`} className="rounded-full border border-stone-200 bg-white px-3 py-1 text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900">
+            <a key={id} href={`#${id}`} className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-zinc-400 transition-colors hover:border-white/15 hover:text-white">
               {label}
             </a>
           ))}
@@ -96,11 +96,11 @@ export default function StudyPage() {
             return (
               <div key={v} className="card p-6">
                 <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
-                  <h3 className="flex items-center gap-2 font-semibold whitespace-nowrap text-stone-900">
-                    <span className={`h-2.5 w-2.5 rounded-full ${v === "pumpswap" ? "bg-emerald-800" : "bg-stone-400"}`} />
+                  <h3 className="flex items-center gap-2 font-semibold whitespace-nowrap text-white">
+                    <span className={`h-2.5 w-2.5 rounded-full ${v === "pumpswap" ? "bg-emerald-400" : "bg-zinc-500"}`} />
                     {VENUE_NAMES[v]}
                   </h3>
-                  <span className="text-xs text-stone-500">{x.source}</span>
+                  <span className="text-xs text-zinc-500">{x.source}</span>
                 </div>
                 <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5">
                   <Mini k="Active on day 7" v={pct(x.share_active_d7)} sub={`of ${int(x.eligible_d7)}`} />
@@ -126,12 +126,12 @@ export default function StudyPage() {
                 {rows.flatMap(([label, f, group]) => [
                   ...(group ? [
                     <tr key={`g-${group}`} className="hover:bg-transparent">
-                      <td colSpan={venues.length + 1} className="!border-t-stone-200 bg-stone-50/60 !py-2 text-xs font-medium tracking-wide text-stone-500 uppercase">{group}</td>
+                      <td colSpan={venues.length + 1} className="!border-t-white/10 bg-white/[0.03] !py-2 text-xs font-medium tracking-wide text-zinc-500 uppercase">{group}</td>
                     </tr>,
                   ] : []),
                   <tr key={label}>
-                    <td className="text-stone-700">{label}</td>
-                    {venues.map((v) => <td key={v} className="text-right font-medium whitespace-nowrap text-stone-900 tabular-nums">{f(s.venues[v])}</td>)}
+                    <td className="text-zinc-300">{label}</td>
+                    {venues.map((v) => <td key={v} className="text-right font-medium whitespace-nowrap text-white tabular-nums">{f(s.venues[v])}</td>)}
                   </tr>,
                 ])}
               </tbody>
@@ -179,17 +179,17 @@ export default function StudyPage() {
             <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)} sub={`any removal ${pct(young.share_any_removal)}`} />
             <Tile k="Pulled within 1h / 24h" v={`${pct(young.share_pulled_within_1h)} / ${pct(young.share_pulled_within_24h)}`} />
           </div>
-        ) : <p className="text-sm text-stone-500">Not measured in this build.</p>}
+        ) : <p className="text-sm text-zinc-500">Not measured in this build.</p>}
       </section>
 
       {/* Wallets */}
       <section id="wallets" className="space-y-6">
         <SectionHead eyebrow="Repeat pullers" title="Wallets behind repeated pulls"
           lead={<>Wallets that pulled half or more of the SOL from 3 or more sampled pools. Each gets one label, from the
-            first rule that matches: <b className="font-medium text-stone-800">deployer</b> (created the token),{" "}
-            <b className="font-medium text-stone-800">router</b> (the removal went through a confirmed aggregator),{" "}
-            <b className="font-medium text-stone-800">lp_bot</b> (3+ add-then-remove cycles in one pool, median ≤ 60 minutes),
-            else <b className="font-medium text-stone-800">unclassified</b>. Labels describe behaviour only.</>} />
+            first rule that matches: <b className="font-medium text-zinc-100">deployer</b> (created the token),{" "}
+            <b className="font-medium text-zinc-100">router</b> (the removal went through a confirmed aggregator),{" "}
+            <b className="font-medium text-zinc-100">lp_bot</b> (3+ add-then-remove cycles in one pool, median ≤ 60 minutes),
+            else <b className="font-medium text-zinc-100">unclassified</b>. Labels describe behaviour only.</>} />
         {s.wallets?.length ? (
           <div className="card overflow-hidden">
             <div className="overflow-x-auto">
@@ -203,7 +203,7 @@ export default function StudyPage() {
                   {s.wallets.slice(0, 25).map((w: any) => (
                     <tr key={w.wallet}>
                       <td className="font-mono text-[13px]">
-                        <a className="text-stone-800 underline decoration-stone-300 underline-offset-2 hover:decoration-stone-700"
+                        <a className="text-zinc-100 underline decoration-white/20 underline-offset-2 hover:decoration-white/60"
                           href={`https://solscan.io/account/${w.wallet}`} target="_blank" rel="noopener noreferrer">{short(w.wallet)}</a>
                       </td>
                       <td title={w.rule}>
@@ -219,7 +219,7 @@ export default function StudyPage() {
               </table>
             </div>
           </div>
-        ) : <p className="text-sm text-stone-500">None in this build.</p>}
+        ) : <p className="text-sm text-zinc-500">None in this build.</p>}
         <Attribution extra="wallets read from removal transactions onchain" />
       </section>
 
@@ -228,23 +228,23 @@ export default function StudyPage() {
         <SectionHead eyebrow="Method" title="How it was measured" />
         <div className="grid gap-4 lg:grid-cols-2">
           <div className="card p-6">
-            <h3 className="font-semibold text-stone-900">Method</h3>
-            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-stone-700">
-              <Li><b className="font-medium text-stone-900">Graduates</b> come from the chain: every pump.fun migration that created a PumpSwap pool, and every
+            <h3 className="font-semibold text-white">Method</h3>
+            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-zinc-300">
+              <Li><b className="font-medium text-white">Graduates</b> come from the chain: every pump.fun migration that created a PumpSwap pool, and every
                 Meteora DBC migration into DAMM v2. Each pool is confirmed by recomputing its address from the migration&rsquo;s
                 program rules. Only SOL-quoted graduates are studied.</Li>
-              <Li><b className="font-medium text-stone-900">Sample:</b> 2 graduates per UTC hour per venue, the lowest SHA-256 of the pool address, so the pick
+              <Li><b className="font-medium text-white">Sample:</b> 2 graduates per UTC hour per venue, the lowest SHA-256 of the pool address, so the pick
                 has nothing to do with how a token did.</Li>
-              <Li><b className="font-medium text-stone-900">Active</b> on a day means at least $500 traded that day. <b className="font-medium text-stone-900">Return</b> compares the last traded price with
+              <Li><b className="font-medium text-white">Active</b> on a day means at least $500 traded that day. <b className="font-medium text-white">Return</b> compares the last traded price with
                 the close of the first traded hour.</Li>
-              <Li><b className="font-medium text-stone-900">A pull</b> is one transaction removing at least half of the SOL in the pool, read from the transaction&rsquo;s
+              <Li><b className="font-medium text-white">A pull</b> is one transaction removing at least half of the SOL in the pool, read from the transaction&rsquo;s
                 balances onchain. Separate transactions are never added together.</Li>
               <Li>A pool counts toward a day only once it is old enough to have reached it.</Li>
             </ul>
           </div>
           <div className="card p-6">
-            <h3 className="font-semibold text-stone-900">Known limits</h3>
-            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-stone-700">
+            <h3 className="font-semibold text-white">Known limits</h3>
+            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-zinc-300">
               <Li tone="amber">Only cohorts launched at least 30 days before the freeze reach day 30, so day-30 figures rest on fewer graduates.</Li>
               <Li tone="amber">On Meteora, most of the liquidity a migration creates can be withdrawn by its owner; only part of it is locked. Pulls there partly reflect that design.</Li>
               <Li tone="amber">Holder counts come from CoinGecko&rsquo;s holders chart, which is labelled Beta.</Li>
@@ -253,13 +253,13 @@ export default function StudyPage() {
           </div>
         </div>
 
-        <div className="rounded-xl border border-stone-200 bg-stone-100/70 p-5">
+        <div className="rounded-xl border border-white/10 bg-white/[0.06] p-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <p className="eyebrow">Study hash · SHA-256 of manifest.json</p>
-              <p className="mt-1.5 font-mono text-xs break-all text-stone-700">{s.study_hash}</p>
+              <p className="mt-1.5 font-mono text-xs break-all text-zinc-300">{s.study_hash}</p>
             </div>
-            <div className="text-xs text-stone-500">
+            <div className="text-xs text-zinc-500">
               Snapshot frozen {s.freeze}
               {s.memo_signature && <> · <a className="link" href={`https://solscan.io/tx/${s.memo_signature}`} target="_blank" rel="noopener noreferrer">written onchain</a></>}
             </div>
@@ -271,7 +271,7 @@ export default function StudyPage() {
 }
 
 function Sub({ children }: { children: ReactNode }) {
-  return <span className="ml-0.5 text-xs font-normal text-stone-500">{children}</span>;
+  return <span className="ml-0.5 text-xs font-normal text-zinc-500">{children}</span>;
 }
 
 function SectionHead({ eyebrow, title, lead }: { eyebrow: string; title: string; lead?: ReactNode }) {
@@ -286,9 +286,9 @@ function SectionHead({ eyebrow, title, lead }: { eyebrow: string; title: string;
 
 function Meta({ k, v }: { k: string; v: string }) {
   return (
-    <div className="bg-white px-5 py-4">
-      <dt className="text-xs text-stone-500">{k}</dt>
-      <dd className="mt-1 text-lg font-semibold text-stone-900 tabular-nums">{v}</dd>
+    <div className="bg-zinc-950 px-5 py-4">
+      <dt className="text-xs text-zinc-500">{k}</dt>
+      <dd className="mt-1 text-lg font-semibold text-white tabular-nums">{v}</dd>
     </div>
   );
 }
@@ -296,10 +296,10 @@ function Meta({ k, v }: { k: string; v: string }) {
 function Mini({ k, v, sub }: { k: string; v: string; sub?: string }) {
   return (
     <div>
-      <dt className="text-xs text-stone-500">{k}</dt>
+      <dt className="text-xs text-zinc-500">{k}</dt>
       <dd className="mt-1 flex items-baseline gap-1.5">
-        <span className="text-2xl font-semibold tracking-tight text-stone-900 tabular-nums">{v}</span>
-        {sub && <span className="text-xs text-stone-500">{sub}</span>}
+        <span className="text-2xl font-semibold tracking-tight text-white tabular-nums">{v}</span>
+        {sub && <span className="text-xs text-zinc-500">{sub}</span>}
       </dd>
     </div>
   );
@@ -308,9 +308,9 @@ function Mini({ k, v, sub }: { k: string; v: string; sub?: string }) {
 function Tile({ k, v, sub }: { k: string; v: string; sub?: string }) {
   return (
     <div className="card p-5">
-      <p className="text-sm text-stone-500">{k}</p>
-      <p className="mt-2 text-3xl font-semibold tracking-tight text-stone-900 tabular-nums">{v}</p>
-      {sub && <p className="mt-1 text-xs text-stone-500">{sub}</p>}
+      <p className="text-sm text-zinc-500">{k}</p>
+      <p className="mt-2 text-3xl font-semibold tracking-tight text-white tabular-nums">{v}</p>
+      {sub && <p className="mt-1 text-xs text-zinc-500">{sub}</p>}
     </div>
   );
 }
@@ -319,8 +319,8 @@ function ChartCard({ title, note, children }: { title: string; note?: string; ch
   return (
     <figure className="card p-5 sm:p-6">
       <figcaption className="mb-4">
-        <h3 className="font-semibold text-stone-900">{title}</h3>
-        {note && <p className="mt-0.5 text-xs text-stone-500">{note}</p>}
+        <h3 className="font-semibold text-white">{title}</h3>
+        {note && <p className="mt-0.5 text-xs text-zinc-500">{note}</p>}
       </figcaption>
       {children}
       <Attribution />
@@ -331,7 +331,7 @@ function ChartCard({ title, note, children }: { title: string; note?: string; ch
 function Li({ children, tone = "emerald" }: { children: ReactNode; tone?: "emerald" | "amber" }) {
   return (
     <li className="flex gap-3">
-      <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${tone === "amber" ? "bg-amber-500" : "bg-emerald-600"}`} />
+      <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${tone === "amber" ? "bg-amber-400" : "bg-emerald-400"}`} />
       <span>{children}</span>
     </li>
   );

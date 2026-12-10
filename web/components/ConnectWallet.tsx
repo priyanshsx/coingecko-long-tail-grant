@@ -38,15 +38,15 @@ export function ConnectWallet() {
 
   if (wallets.length === 0) {
     return (
-      <p className="text-sm text-stone-500">
-        <span className="font-medium text-stone-700">Or connect a wallet.</span> None detected in this browser, so paste an
+      <p className="text-sm text-zinc-500">
+        <span className="font-medium text-zinc-300">Or connect a wallet.</span> None detected in this browser, so paste an
         address instead.
       </p>
     );
   }
   return (
     <div className="space-y-2.5 text-sm">
-      <p className="font-medium text-stone-700">Or connect a wallet</p>
+      <p className="font-medium text-zinc-300">Or connect a wallet</p>
       <div className="flex flex-wrap items-center gap-2">
         {wallets.map((w) => (
           <button key={w.name} type="button" onClick={() => connect(w)} className="btn btn-secondary px-3 py-1.5">
@@ -56,7 +56,7 @@ export function ConnectWallet() {
           </button>
         ))}
       </div>
-      {message && <p role="alert" className="text-red-700">{message}</p>}
+      {message && <p role="alert" className="text-red-400">{message}</p>}
     </div>
   );
 }

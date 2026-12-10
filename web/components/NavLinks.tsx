@@ -34,7 +34,7 @@ function Links({ path }: { path: string | null }) {
             href={href}
             aria-current={active ? "page" : undefined}
             className={`rounded-md px-3 py-1.5 font-medium transition-colors ${
-              active ? "bg-stone-100 text-stone-900" : "text-stone-600 hover:bg-stone-50 hover:text-stone-900"
+              active ? "bg-white/[0.06] text-white" : "text-zinc-400 hover:bg-white/[0.03] hover:text-white"
             }`}
           >
             {label}

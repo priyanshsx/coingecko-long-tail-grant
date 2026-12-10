@@ -5,11 +5,13 @@ import { useEffect, useRef } from "react";
 
 // Observable Plot renders into a DOM node, so charts are client components
 // that take plain data. Two colours only: one per venue.
-const COLORS = { domain: ["PumpSwap", "Meteora DAMM v2"], range: ["#065f46", "#a8a29e"] };
+const COLORS = { domain: ["PumpSwap", "Meteora DAMM v2"], range: ["#34d399", "#71717a"] };
 
 // Shared look: quiet axes and grid, the page's font (see .plot-frame in globals.css)
 const STYLE = { background: "transparent", overflow: "visible" };
 const GRID = { grid: true, tickSize: 0, tickPadding: 8 };
+// Tooltips match the dark cards
+const TIP = { fill: "#0c0f10", stroke: "rgba(255,255,255,0.12)" };
 
 // Charts take the width of their container, at least `min` px (narrower screens
 // scroll), and redraw when the container is resized
@@ -48,9 +50,9 @@ export function AgeCurve({ data, y, percent = true }: { data: CurvePoint[]; y: s
     y: { label: `↑ ${y}${percent ? " (%)" : ""}`, percent, ...GRID },
     color: { ...COLORS, legend: true },
     marks: [
-      Plot.ruleY([0], { stroke: "#a8a29e" }),
+      Plot.ruleY([0], { stroke: "#3f3f46" }),
       Plot.line(data.filter((d) => d.value !== null), { x: "age", y: "value", stroke: "venue", strokeWidth: 2.25, curve: "monotone-x" }),
-      Plot.tip(data.filter((d) => d.value !== null), Plot.pointerX({ x: "age", y: "value", stroke: "venue",
+      Plot.tip(data.filter((d) => d.value !== null), Plot.pointerX({ x: "age", y: "value", ...TIP,
         title: (d: CurvePoint) => `${d.venue}, day ${d.age}\n${percent ? `${((d.value ?? 0) * 100).toFixed(1)}%` : d.value?.toFixed(3)} of ${d.n} graduates` })),
     ],
   }), [data, y, percent]);
@@ -72,8 +74,8 @@ export function DailyGraduations({ data }: { data: DayCount[] }) {
     y: { label: "↑ Graduations", ...GRID },
     color: { ...COLORS, legend: true },
     marks: [
-      Plot.barY(data, { x: "launch_date", y: "graduations", fill: "venue", tip: true }),
-      Plot.ruleY([0], { stroke: "#a8a29e" }),
+      Plot.barY(data, { x: "launch_date", y: "graduations", fill: "venue", tip: TIP }),
+      Plot.ruleY([0], { stroke: "#3f3f46" }),
     ],
   }), [data], 560);
   return <div ref={ref} className="plot-frame overflow-x-auto" />;

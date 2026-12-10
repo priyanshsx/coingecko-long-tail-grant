@@ -5,14 +5,14 @@ import type { ReactNode } from "react";
 
 export function BackLink() {
   return (
-    <Link href="/" className="inline-flex items-center gap-1.5 text-sm text-stone-500 transition-colors hover:text-stone-900">
+    <Link href="/" className="inline-flex items-center gap-1.5 text-sm text-zinc-500 transition-colors hover:text-white">
       <span aria-hidden>←</span> New lookup
     </Link>
   );
 }
 
 export function Notice({ tone = "amber", title, children }: { tone?: "amber" | "red"; title: string; children?: ReactNode }) {
-  const cls = tone === "red" ? "border-red-200 bg-red-50 text-red-900" : "border-amber-200 bg-amber-50 text-amber-950";
+  const cls = tone === "red" ? "border-red-500/25 bg-red-500/10 text-red-200" : "border-amber-400/25 bg-amber-400/10 text-amber-200";
   return (
     <div role="alert" className={`rounded-xl border p-5 ${cls}`}>
       <p className="font-medium">{title}</p>
@@ -23,14 +23,14 @@ export function Notice({ tone = "amber", title, children }: { tone?: "amber" | "
 }
 
 function Bone({ className }: { className: string }) {
-  return <div className={`animate-pulse rounded-md bg-stone-200/70 ${className}`} />;
+  return <div className={`animate-pulse rounded-md bg-white/[0.08] ${className}`} />;
 }
 
 export function Measuring({ label, cards = 1 }: { label: string; cards?: number }) {
   return (
     <div aria-busy="true" aria-live="polite" className="space-y-4">
-      <p className="flex items-center gap-2 text-sm text-stone-500">
-        <span aria-hidden className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-stone-300 border-t-emerald-700" />
+      <p className="flex items-center gap-2 text-sm text-zinc-500">
+        <span aria-hidden className="h-3.5 w-3.5 animate-spin rounded-full border-2 border-white/15 border-t-emerald-400" />
         {label}
       </p>
       <div className={cards > 1 ? "grid gap-4 sm:grid-cols-2" : ""}>
