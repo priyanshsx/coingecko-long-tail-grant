@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-12-09T08:17:59Z",
+  "generated_at": "2026-12-09T19:58:03Z",
   "settings": {
-    "days": 35,
-    "per_day": 24,
     "venues": [
       "pumpswap",
       "meteora-damm-v2"
@@ -14,18 +12,29 @@
       30
     ],
     "decimals": 6,
-    "active_day_volume_usd": 500
+    "active_day_volume_usd": 500,
+    "pull_share": 0.5,
+    "graduates_per_hour": 2,
+    "freeze": "2026-12-14T00:00:00Z",
+    "limit": null
   },
   "api": {
-    "plan": "pro",
-    "calls": 1,
-    "cache_hits": 4197,
-    "errors": 0,
-    "first_errors": []
+    "coingecko_plan": "pro",
+    "coingecko_calls": 790,
+    "coingecko_cache_hits": 8468,
+    "coingecko_errors": 0,
+    "first_errors": [],
+    "rpc_calls": 1430,
+    "rpc_cache_hits": 1734
   },
   "sha256": {
-    "pools.csv": "8f3f1961a546a753ea5791feeda6392dd4aa19c4202a80929f76954f7d2e5094",
-    "cohorts.csv": "795535779585544ac5bc916a6bb34fcbbf1a49867e49e12bc864d095f9fca1dc",
-    "summary.json": "a6e9942fc7a05946f7f4aab9e9569702933aedf1cb08524742909411b1c6d408"
+    "pools.csv": "7db69458ab4506f3503d61f8a5e85a0924471b87db17730e7189630a7e3b0ebe",
+    "ages.csv": "75be8e578c7959111a1f249d7a9ddbf198d832fd67b3a9651ca246feb9a7c8a3",
+    "young_pools.csv": "5ef482c2f9de61fc5087ab81212eb0afb6c8fd6cceff8cd64341c3132fc89e9e",
+    "cohorts.csv": "b25762a5e49a4811c60004dadcbf2c3d182ff0e746eaba3406a749ff77950d01",
+    "removals.csv": "076e241f29db3096693df1afc5267a2ec3b0521ad62736fa48c8256a4539b35e",
+    "wallets.csv": "7e86988c6fdfcaff7c781649c72df18302522e83ba6bc3c00c9d54ec1d6d6c73",
+    "graduations_per_day.csv": "4f2da2970be91f72509eca7defec18ba4002b40ea65815baf74f675f92bb1079",
+    "summary.json": "ee6636547192b05a122b305014512ae3ad29c9a2b9f242a8511d370fb7bb010e"
   }
 }

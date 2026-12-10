@@ -1,142 +1,664 @@
 {
- "study_hash": "8131347179435b64543be6d6506a17f13144de32a135ce17510fafa05fce0c4d",
- "generated_at": "2026-12-09T16:02:52Z",
+ "study_hash": "84aaaa0f6a1e66d779ce0954197dab86aceb837b368ff7e82b569e8ff419550d",
+ "generated_at": "2026-12-09T19:58:03Z",
  "freeze": "2026-12-14T00:00:00Z",
  "launch_days": [
-  "2026-12-08",
+  "2026-11-09",
   "2026-12-08"
  ],
  "venues": {
   "pumpswap": {
    "display": "PumpSwap",
    "source": "pump.fun graduates",
-   "pools": 48,
+   "pools": 1440,
    "excluded": 0,
-   "liquidity_tracked": 48,
-   "eligible_d1": 0,
-   "share_active_d1": null,
-   "median_return_d1": -0.27,
+   "liquidity_tracked": 1440,
+   "eligible_d1": 1384,
+   "share_active_d1": 0.107659,
+   "median_return_d1": -0.244713,
    "share_active_d1_by_threshold": {
-    "100": null,
-    "500": null,
-    "1000": null
+    "100": 0.147399,
+    "500": 0.107659,
+    "1000": 0.088873
    },
-   "eligible_d7": 0,
-   "share_active_d7": null,
-   "median_return_d7": null,
+   "eligible_d7": 1096,
+   "share_active_d7": 0.032847,
+   "median_return_d7": -0.388778,
    "share_active_d7_by_threshold": {
-    "100": null,
-    "500": null,
-    "1000": null
+    "100": 0.05292,
+    "500": 0.032847,
+    "1000": 0.028285
    },
-   "eligible_d15": 0,
-   "share_active_d15": null,
-   "median_return_d15": null,
+   "eligible_d15": 712,
+   "share_active_d15": 0.019663,
+   "median_return_d15": -0.464299,
    "share_active_d15_by_threshold": {
-    "100": null,
-    "500": null,
-    "1000": null
+    "100": 0.035112,
+    "500": 0.019663,
+    "1000": 0.018258
    },
    "eligible_d30": 0,
    "share_active_d30": null,
-   "median_return_d30": null,
+   "median_return_d30": -0.934807,
    "share_active_d30_by_threshold": {
     "100": null,
     "500": null,
     "1000": null
    },
-   "share_any_removal": 0.0,
-   "share_pull_25": 0.0,
-   "share_pull_50": 0.0,
+   "share_any_removal": 0.006944,
+   "share_pull_25": 0.001389,
+   "share_pull_50": 0.000694,
    "share_pull_90": 0.0,
-   "share_pulled_within_1h": 0.0,
-   "share_pulled_within_24h": 0.0,
-   "median_first_pull_min": null,
-   "removals_measured": 0,
+   "share_pulled_within_1h": 0.000694,
+   "share_pulled_within_24h": 0.000698,
+   "median_first_pull_min": 50.383333,
+   "removals_measured": 16,
    "removals_share_unknown": 0,
-   "median_max_loss_from_launch": -0.272954,
+   "median_max_loss_from_launch": -0.458598,
    "median_peak_multiple": 1.0,
-   "median_days_underwater": 2.0,
-   "median_holders_d1": null,
-   "median_holders_d7": null
+   "median_days_underwater": 15.0,
+   "median_holders_d1": 11.0,
+   "median_holders_d7": 9.0
   },
   "meteora-damm-v2": {
    "display": "Meteora DAMM v2",
    "source": "Meteora launchpad graduates and direct launches",
-   "pools": 48,
+   "pools": 1440,
    "excluded": 0,
-   "liquidity_tracked": 48,
-   "eligible_d1": 0,
-   "share_active_d1": null,
+   "liquidity_tracked": 1440,
+   "eligible_d1": 1384,
+   "share_active_d1": 0.000723,
    "median_return_d1": 0.0,
    "share_active_d1_by_threshold": {
-    "100": null,
-    "500": null,
-    "1000": null
+    "100": 0.000723,
+    "500": 0.000723,
+    "1000": 0.000723
    },
-   "eligible_d7": 0,
-   "share_active_d7": null,
-   "median_return_d7": null,
+   "eligible_d7": 1096,
+   "share_active_d7": 0.000912,
+   "median_return_d7": -0.224876,
    "share_active_d7_by_threshold": {
-    "100": null,
-    "500": null,
-    "1000": null
+    "100": 0.000912,
+    "500": 0.000912,
+    "1000": 0.000912
    },
-   "eligible_d15": 0,
-   "share_active_d15": null,
-   "median_return_d15": null,
+   "eligible_d15": 712,
+   "share_active_d15": 0.0,
+   "median_return_d15": -0.225663,
    "share_active_d15_by_threshold": {
-    "100": null,
-    "500": null,
-    "1000": null
+    "100": 0.001404,
+    "500": 0.0,
+    "1000": 0.0
    },
    "eligible_d30": 0,
    "share_active_d30": null,
-   "median_return_d30": null,
+   "median_return_d30": -0.692698,
    "share_active_d30_by_threshold": {
     "100": null,
     "500": null,
     "1000": null
    },
-   "share_any_removal": 1.0,
-   "share_pull_25": 1.0,
-   "share_pull_50": 1.0,
-   "share_pull_90": 0.0625,
-   "share_pulled_within_1h": 0.979167,
-   "share_pulled_within_24h": 1.0,
-   "median_first_pull_min": 3.825,
-   "removals_measured": 48,
-   "removals_share_unknown": 0,
-   "median_max_loss_from_launch": -0.019701,
+   "share_any_removal": 0.991667,
+   "share_pull_25": 0.98125,
+   "share_pull_50": 0.979861,
+   "share_pull_90": 0.090278,
+   "share_pulled_within_1h": 0.938889,
+   "share_pulled_within_24h": 0.967877,
+   "median_first_pull_min": 4.416667,
+   "removals_measured": 1541,
+   "removals_share_unknown": 13,
+   "median_max_loss_from_launch": -0.409773,
    "median_peak_multiple": 1.0,
-   "median_days_underwater": 1.0,
-   "median_holders_d1": null,
-   "median_holders_d7": null
+   "median_days_underwater": 8.0,
+   "median_holders_d1": 18.0,
+   "median_holders_d7": 13.0
   }
  },
  "graduations": {
   "pumpswap": {
-   "days": 1,
-   "graduations": 733,
-   "sol_graduates": 594,
-   "excluded_non_sol": 139,
+   "days": 30,
+   "graduations": 24367,
+   "sol_graduates": 19836,
+   "excluded_non_sol": 4531,
    "failed_check": 0
   },
   "meteora-damm-v2": {
-   "days": 1,
-   "graduations": 1777,
-   "sol_graduates": 1771,
-   "excluded_non_sol": 6,
+   "days": 30,
+   "graduations": 51390,
+   "sol_graduates": 51277,
+   "excluded_non_sol": 113,
    "failed_check": 0
   }
  },
  "graduations_per_day": [
   {
    "venue": "pumpswap",
+   "launch_date": "2026-11-09",
+   "graduations": 920,
+   "sol_graduates": 805,
+   "excluded_non_sol": 115,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-10",
+   "graduations": 833,
+   "sol_graduates": 712,
+   "excluded_non_sol": 121,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-11",
+   "graduations": 920,
+   "sol_graduates": 750,
+   "excluded_non_sol": 170,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-12",
+   "graduations": 870,
+   "sol_graduates": 709,
+   "excluded_non_sol": 161,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-13",
+   "graduations": 909,
+   "sol_graduates": 718,
+   "excluded_non_sol": 191,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-14",
+   "graduations": 803,
+   "sol_graduates": 659,
+   "excluded_non_sol": 144,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-15",
+   "graduations": 825,
+   "sol_graduates": 663,
+   "excluded_non_sol": 162,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-16",
+   "graduations": 825,
+   "sol_graduates": 705,
+   "excluded_non_sol": 120,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-17",
+   "graduations": 908,
+   "sol_graduates": 795,
+   "excluded_non_sol": 113,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-18",
+   "graduations": 1043,
+   "sol_graduates": 733,
+   "excluded_non_sol": 310,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-19",
+   "graduations": 844,
+   "sol_graduates": 660,
+   "excluded_non_sol": 184,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-20",
+   "graduations": 727,
+   "sol_graduates": 633,
+   "excluded_non_sol": 94,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-21",
+   "graduations": 619,
+   "sol_graduates": 574,
+   "excluded_non_sol": 45,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-22",
+   "graduations": 578,
+   "sol_graduates": 516,
+   "excluded_non_sol": 62,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-23",
+   "graduations": 739,
+   "sol_graduates": 573,
+   "excluded_non_sol": 166,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-24",
+   "graduations": 866,
+   "sol_graduates": 673,
+   "excluded_non_sol": 193,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-25",
+   "graduations": 934,
+   "sol_graduates": 730,
+   "excluded_non_sol": 204,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-26",
+   "graduations": 806,
+   "sol_graduates": 687,
+   "excluded_non_sol": 119,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-27",
+   "graduations": 755,
+   "sol_graduates": 638,
+   "excluded_non_sol": 117,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-28",
+   "graduations": 812,
+   "sol_graduates": 661,
+   "excluded_non_sol": 151,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-29",
+   "graduations": 764,
+   "sol_graduates": 622,
+   "excluded_non_sol": 142,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-11-30",
+   "graduations": 842,
+   "sol_graduates": 681,
+   "excluded_non_sol": 161,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-01",
+   "graduations": 794,
+   "sol_graduates": 618,
+   "excluded_non_sol": 176,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-02",
+   "graduations": 756,
+   "sol_graduates": 616,
+   "excluded_non_sol": 140,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-03",
+   "graduations": 883,
+   "sol_graduates": 719,
+   "excluded_non_sol": 164,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-04",
+   "graduations": 790,
+   "sol_graduates": 645,
+   "excluded_non_sol": 145,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-05",
+   "graduations": 817,
+   "sol_graduates": 603,
+   "excluded_non_sol": 214,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-06",
+   "graduations": 689,
+   "sol_graduates": 581,
+   "excluded_non_sol": 108,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
+   "launch_date": "2026-12-07",
+   "graduations": 763,
+   "sol_graduates": 563,
+   "excluded_non_sol": 200,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "pumpswap",
    "launch_date": "2026-12-08",
    "graduations": 733,
    "sol_graduates": 594,
    "excluded_non_sol": 139,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-09",
+   "graduations": 1579,
+   "sol_graduates": 1577,
+   "excluded_non_sol": 2,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-10",
+   "graduations": 1450,
+   "sol_graduates": 1446,
+   "excluded_non_sol": 4,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-11",
+   "graduations": 1660,
+   "sol_graduates": 1654,
+   "excluded_non_sol": 6,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-12",
+   "graduations": 2051,
+   "sol_graduates": 2038,
+   "excluded_non_sol": 13,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-13",
+   "graduations": 2228,
+   "sol_graduates": 2223,
+   "excluded_non_sol": 5,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-14",
+   "graduations": 2088,
+   "sol_graduates": 2086,
+   "excluded_non_sol": 2,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-15",
+   "graduations": 2106,
+   "sol_graduates": 2102,
+   "excluded_non_sol": 4,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-16",
+   "graduations": 1898,
+   "sol_graduates": 1893,
+   "excluded_non_sol": 5,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-17",
+   "graduations": 1839,
+   "sol_graduates": 1839,
+   "excluded_non_sol": 0,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-18",
+   "graduations": 2008,
+   "sol_graduates": 2002,
+   "excluded_non_sol": 6,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-19",
+   "graduations": 1901,
+   "sol_graduates": 1896,
+   "excluded_non_sol": 5,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-20",
+   "graduations": 1738,
+   "sol_graduates": 1738,
+   "excluded_non_sol": 0,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-21",
+   "graduations": 1488,
+   "sol_graduates": 1486,
+   "excluded_non_sol": 2,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-22",
+   "graduations": 1754,
+   "sol_graduates": 1749,
+   "excluded_non_sol": 5,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-23",
+   "graduations": 1592,
+   "sol_graduates": 1589,
+   "excluded_non_sol": 3,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-24",
+   "graduations": 1480,
+   "sol_graduates": 1476,
+   "excluded_non_sol": 4,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-25",
+   "graduations": 1587,
+   "sol_graduates": 1587,
+   "excluded_non_sol": 0,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-26",
+   "graduations": 1393,
+   "sol_graduates": 1387,
+   "excluded_non_sol": 6,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-27",
+   "graduations": 1236,
+   "sol_graduates": 1233,
+   "excluded_non_sol": 3,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-28",
+   "graduations": 1465,
+   "sol_graduates": 1463,
+   "excluded_non_sol": 2,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-29",
+   "graduations": 1589,
+   "sol_graduates": 1589,
+   "excluded_non_sol": 0,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-11-30",
+   "graduations": 1692,
+   "sol_graduates": 1690,
+   "excluded_non_sol": 2,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-01",
+   "graduations": 1736,
+   "sol_graduates": 1733,
+   "excluded_non_sol": 3,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-02",
+   "graduations": 1893,
+   "sol_graduates": 1887,
+   "excluded_non_sol": 6,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-03",
+   "graduations": 1647,
+   "sol_graduates": 1641,
+   "excluded_non_sol": 6,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-04",
+   "graduations": 1759,
+   "sol_graduates": 1754,
+   "excluded_non_sol": 5,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-05",
+   "graduations": 1466,
+   "sol_graduates": 1464,
+   "excluded_non_sol": 2,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-06",
+   "graduations": 1574,
+   "sol_graduates": 1574,
+   "excluded_non_sol": 0,
+   "failed_check": 0,
+   "sampled": 48
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "launch_date": "2026-12-07",
+   "graduations": 1716,
+   "sol_graduates": 1710,
+   "excluded_non_sol": 6,
    "failed_check": 0,
    "sampled": 48
   },
@@ -154,62 +676,922 @@
   "pumpswap": [
    {
     "age": 0,
-    "n": 32,
-    "share_active": 0.71875,
-    "median_return": -0.27,
-    "median_holders": 17.0
+    "n": 1432,
+    "share_active": 0.702514,
+    "median_return": -0.244712,
+    "median_holders": 19.0
+   },
+   {
+    "age": 1,
+    "n": 1384,
+    "share_active": 0.107659,
+    "median_return": -0.295691,
+    "median_holders": 16.0
+   },
+   {
+    "age": 2,
+    "n": 1336,
+    "share_active": 0.08009,
+    "median_return": -0.308515,
+    "median_holders": 13.0
+   },
+   {
+    "age": 3,
+    "n": 1288,
+    "share_active": 0.062888,
+    "median_return": -0.330412,
+    "median_holders": 12.0
+   },
+   {
+    "age": 4,
+    "n": 1240,
+    "share_active": 0.046774,
+    "median_return": -0.353178,
+    "median_holders": 12.0
+   },
+   {
+    "age": 5,
+    "n": 1192,
+    "share_active": 0.040268,
+    "median_return": -0.377509,
+    "median_holders": 12.0
+   },
+   {
+    "age": 6,
+    "n": 1144,
+    "share_active": 0.035839,
+    "median_return": -0.388779,
+    "median_holders": 11.0
+   },
+   {
+    "age": 7,
+    "n": 1096,
+    "share_active": 0.032847,
+    "median_return": -0.395098,
+    "median_holders": 10.0
+   },
+   {
+    "age": 8,
+    "n": 1048,
+    "share_active": 0.025763,
+    "median_return": -0.409555,
+    "median_holders": 10.0
+   },
+   {
+    "age": 9,
+    "n": 1000,
+    "share_active": 0.02,
+    "median_return": -0.417466,
+    "median_holders": 10.0
+   },
+   {
+    "age": 10,
+    "n": 951,
+    "share_active": 0.018927,
+    "median_return": -0.43607,
+    "median_holders": 10.0
+   },
+   {
+    "age": 11,
+    "n": 904,
+    "share_active": 0.018805,
+    "median_return": -0.439408,
+    "median_holders": 9.0
+   },
+   {
+    "age": 12,
+    "n": 856,
+    "share_active": 0.018692,
+    "median_return": -0.445149,
+    "median_holders": 9.0
+   },
+   {
+    "age": 13,
+    "n": 808,
+    "share_active": 0.022277,
+    "median_return": -0.45177,
+    "median_holders": 8.0
+   },
+   {
+    "age": 14,
+    "n": 760,
+    "share_active": 0.021053,
+    "median_return": -0.464299,
+    "median_holders": 8.0
+   },
+   {
+    "age": 15,
+    "n": 712,
+    "share_active": 0.019663,
+    "median_return": -0.477801,
+    "median_holders": 8.0
+   },
+   {
+    "age": 16,
+    "n": 664,
+    "share_active": 0.021084,
+    "median_return": -0.477801,
+    "median_holders": 7.0
+   },
+   {
+    "age": 17,
+    "n": 616,
+    "share_active": 0.01461,
+    "median_return": -0.479737,
+    "median_holders": 7.0
+   },
+   {
+    "age": 18,
+    "n": 568,
+    "share_active": 0.012324,
+    "median_return": -0.51267,
+    "median_holders": 7.0
+   },
+   {
+    "age": 19,
+    "n": 520,
+    "share_active": 0.015385,
+    "median_return": -0.546378,
+    "median_holders": 8.0
+   },
+   {
+    "age": 20,
+    "n": 472,
+    "share_active": 0.014831,
+    "median_return": -0.570023,
+    "median_holders": 8.0
+   },
+   {
+    "age": 21,
+    "n": 424,
+    "share_active": 0.016509,
+    "median_return": -0.579442,
+    "median_holders": 9.0
+   },
+   {
+    "age": 22,
+    "n": 376,
+    "share_active": 0.015957,
+    "median_return": -0.604917,
+    "median_holders": 9.0
+   },
+   {
+    "age": 23,
+    "n": 328,
+    "share_active": 0.015244,
+    "median_return": -0.586118,
+    "median_holders": 9.0
+   },
+   {
+    "age": 24,
+    "n": 280,
+    "share_active": 0.021429,
+    "median_return": -0.644058,
+    "median_holders": 9.0
+   },
+   {
+    "age": 25,
+    "n": 232,
+    "share_active": 0.021552,
+    "median_return": -0.715687,
+    "median_holders": 9.0
+   },
+   {
+    "age": 26,
+    "n": 184,
+    "share_active": 0.01087,
+    "median_return": -0.732965,
+    "median_holders": 10.0
+   },
+   {
+    "age": 27,
+    "n": 136,
+    "share_active": 0.022059,
+    "median_return": -0.797933,
+    "median_holders": 10.0
+   },
+   {
+    "age": 28,
+    "n": 88,
+    "share_active": 0.034091,
+    "median_return": -0.806519,
+    "median_holders": 16.0
+   },
+   {
+    "age": 29,
+    "n": 40,
+    "share_active": 0.0,
+    "median_return": -0.934807,
+    "median_holders": 7.0
    }
   ],
   "meteora-damm-v2": [
    {
     "age": 0,
-    "n": 32,
-    "share_active": 0.34375,
+    "n": 1432,
+    "share_active": 0.447626,
     "median_return": 0.0,
-    "median_holders": 20.5
+    "median_holders": 79.0
+   },
+   {
+    "age": 1,
+    "n": 1384,
+    "share_active": 0.000723,
+    "median_return": -0.128473,
+    "median_holders": 21.0
+   },
+   {
+    "age": 2,
+    "n": 1336,
+    "share_active": 0.000749,
+    "median_return": -0.17658,
+    "median_holders": 20.0
+   },
+   {
+    "age": 3,
+    "n": 1288,
+    "share_active": 0.000776,
+    "median_return": -0.205858,
+    "median_holders": 18.0
+   },
+   {
+    "age": 4,
+    "n": 1240,
+    "share_active": 0.000806,
+    "median_return": -0.214694,
+    "median_holders": 17.0
+   },
+   {
+    "age": 5,
+    "n": 1192,
+    "share_active": 0.000839,
+    "median_return": -0.21191,
+    "median_holders": 16.0
+   },
+   {
+    "age": 6,
+    "n": 1144,
+    "share_active": 0.000874,
+    "median_return": -0.224876,
+    "median_holders": 16.0
+   },
+   {
+    "age": 7,
+    "n": 1096,
+    "share_active": 0.000912,
+    "median_return": -0.226683,
+    "median_holders": 15.0
+   },
+   {
+    "age": 8,
+    "n": 1048,
+    "share_active": 0.000954,
+    "median_return": -0.233283,
+    "median_holders": 14.0
+   },
+   {
+    "age": 9,
+    "n": 1000,
+    "share_active": 0.001,
+    "median_return": -0.248607,
+    "median_holders": 14.0
+   },
+   {
+    "age": 10,
+    "n": 952,
+    "share_active": 0.00105,
+    "median_return": -0.240626,
+    "median_holders": 13.0
+   },
+   {
+    "age": 11,
+    "n": 904,
+    "share_active": 0.001106,
+    "median_return": -0.23249,
+    "median_holders": 13.0
+   },
+   {
+    "age": 12,
+    "n": 856,
+    "share_active": 0.0,
+    "median_return": -0.226635,
+    "median_holders": 13.0
+   },
+   {
+    "age": 13,
+    "n": 808,
+    "share_active": 0.0,
+    "median_return": -0.225663,
+    "median_holders": 13.0
+   },
+   {
+    "age": 14,
+    "n": 760,
+    "share_active": 0.001316,
+    "median_return": -0.225663,
+    "median_holders": 13.0
+   },
+   {
+    "age": 15,
+    "n": 712,
+    "share_active": 0.0,
+    "median_return": -0.231017,
+    "median_holders": 13.0
+   },
+   {
+    "age": 16,
+    "n": 664,
+    "share_active": 0.0,
+    "median_return": -0.257158,
+    "median_holders": 13.0
+   },
+   {
+    "age": 17,
+    "n": 615,
+    "share_active": 0.0,
+    "median_return": -0.292235,
+    "median_holders": 13.0
+   },
+   {
+    "age": 18,
+    "n": 568,
+    "share_active": 0.0,
+    "median_return": -0.281709,
+    "median_holders": 13.0
+   },
+   {
+    "age": 19,
+    "n": 520,
+    "share_active": 0.0,
+    "median_return": -0.282861,
+    "median_holders": 13.0
+   },
+   {
+    "age": 20,
+    "n": 472,
+    "share_active": 0.0,
+    "median_return": -0.292428,
+    "median_holders": 12.0
+   },
+   {
+    "age": 21,
+    "n": 424,
+    "share_active": 0.0,
+    "median_return": -0.309713,
+    "median_holders": 11.0
+   },
+   {
+    "age": 22,
+    "n": 376,
+    "share_active": 0.0,
+    "median_return": -0.319931,
+    "median_holders": 11.0
+   },
+   {
+    "age": 23,
+    "n": 328,
+    "share_active": 0.0,
+    "median_return": -0.342562,
+    "median_holders": 11.0
+   },
+   {
+    "age": 24,
+    "n": 280,
+    "share_active": 0.0,
+    "median_return": -0.424222,
+    "median_holders": 11.0
+   },
+   {
+    "age": 25,
+    "n": 232,
+    "share_active": 0.0,
+    "median_return": -0.438937,
+    "median_holders": 11.0
+   },
+   {
+    "age": 26,
+    "n": 184,
+    "share_active": 0.0,
+    "median_return": -0.479302,
+    "median_holders": 10.0
+   },
+   {
+    "age": 27,
+    "n": 136,
+    "share_active": 0.0,
+    "median_return": -0.522714,
+    "median_holders": 10.0
+   },
+   {
+    "age": 28,
+    "n": 88,
+    "share_active": 0.0,
+    "median_return": -0.580633,
+    "median_holders": 10.5
+   },
+   {
+    "age": 29,
+    "n": 40,
+    "share_active": 0.0,
+    "median_return": -0.692698,
+    "median_holders": 10.5
    }
   ]
  },
  "non_graduates": {
   "label": "SOL-quoted PumpSwap pools not created by a pump.fun migration, captured within 48h of creation",
-  "pools": 0,
-  "excluded": null,
-  "liquidity_tracked": null,
-  "eligible_d1": null,
-  "share_active_d1": null,
-  "median_return_d1": null,
-  "share_active_d1_by_threshold": null,
-  "share_any_removal": null,
-  "share_pull_25": null,
-  "share_pull_50": null,
-  "share_pull_90": null,
-  "share_pulled_within_1h": null,
-  "share_pulled_within_24h": null,
-  "median_first_pull_min": null,
-  "removals_measured": null,
-  "removals_share_unknown": null,
-  "median_holders_d1": null
+  "pools": 98,
+  "excluded": 0,
+  "liquidity_tracked": 98,
+  "eligible_d1": 18,
+  "share_active_d1": 0.0,
+  "median_return_d1": 0.0,
+  "share_active_d1_by_threshold": {
+   "100": 0.0,
+   "500": 0.0,
+   "1000": 0.0
+  },
+  "share_any_removal": 1.0,
+  "share_pull_25": 1.0,
+  "share_pull_50": 1.0,
+  "share_pull_90": 1.0,
+  "share_pulled_within_1h": 0.867347,
+  "share_pulled_within_24h": 1.0,
+  "median_first_pull_min": 7.108333,
+  "removals_measured": 120,
+  "removals_share_unknown": 0,
+  "median_holders_d1": 17.0
  },
  "wallets": [
   {
-   "wallet": "4BP4B2xPvrKsfhF6VkFiZerqT6zo6ryUHRCvDtNqBaCS",
+   "wallet": "8TPACXaKotSZ7WXktfmKDRhgoypyGXNzo1ctr2YBzxLc",
+   "label": "unclassified",
+   "rule": "no rule matched",
+   "pools_pulled": 52,
+   "pulled_usd": 150065.907396,
+   "first_pull": "2026-11-09T19:41:32Z",
+   "last_pull": "2026-12-08T11:00:58Z",
+   "example_pools": "2aaqiCeN911ii7RmvtsKRa6Hg7nb7qmJDfp5StrN8vGW;2boKLEwoSodM9iGWbc7PAibXSXcTetM57mvBvBHBqgbU;3MFtbGBUwHzrnQMdhB7xYo7EtDA4kG3xnv97YNrnPwz5"
+  },
+  {
+   "wallet": "Gm8KY4d7iG6oEs2XzKWc3fdaWidNMjk7ZsBrHQzJfw78",
+   "label": "unclassified",
+   "rule": "no rule matched",
+   "pools_pulled": 28,
+   "pulled_usd": 0.145035,
+   "first_pull": "2026-11-09T17:37:54Z",
+   "last_pull": "2026-11-20T07:52:23Z",
+   "example_pools": "2qZ7NjnBZrKkhjr8LcQxKHheKAJn7h6EJqowsDRXR4zt;3XYRZeRD4oEXT1tf7ujnjop5CaLbNbrnq7benTezKrVX;49KFRJruFc13kL3tqRZgKKUT3F1MxuH3iZLQqxZeqJz6"
+  },
+  {
+   "wallet": "CfRtFjKnGrmtE5atfwnk5TwnG1jWsbe2ENXz6YczRJs5",
+   "label": "unclassified",
+   "rule": "no rule matched",
+   "pools_pulled": 15,
+   "pulled_usd": 0.106681,
+   "first_pull": "2026-11-09T03:29:06Z",
+   "last_pull": "2026-11-17T17:38:43Z",
+   "example_pools": "42iCA5ccfzXxt6RCUKC1DDBGw3xxFdAgyjFM5xU6EGqU;5yQVez7msnf7cyydmmRDz38uBL6iPkVecb6UxhBrjwH7;5zCDB872hdb9GdpQNnkkeFVMEW99Ya2VTsmNCQ484ydG"
+  },
+  {
+   "wallet": "EkAtR2UpZwfvMYiSF8oVSCkaj7coum82iGxYSqnTJiRs",
+   "label": "unclassified",
+   "rule": "no rule matched",
+   "pools_pulled": 14,
+   "pulled_usd": 8.095156,
+   "first_pull": "2026-12-08T14:31:06Z",
+   "last_pull": "2026-12-08T14:37:12Z",
+   "example_pools": "4WGqLEiaahqeZW5uguwS7e2TptVm9kAyhXs2wVpDSadh;4vEivYpjhRuVLb76n7ey6sMD4A1m9CtSz4bBnywn7bsJ;58hUfJVRtoq8yD3ZCRJrhSw3eQpVXjVKrMjZ9JftRfkX"
+  },
+  {
+   "wallet": "6QJV79KqdBxntDqmsCHqvZTyENiJjP5iWzhknuabB7Kd",
    "label": "deployer",
    "rule": "created the token of a pool it pulled from",
-   "pools_pulled": 3,
-   "pulled_usd": 2916.331043,
-   "first_pull": "2026-12-08T02:13:20Z",
-   "last_pull": "2026-12-08T13:05:10Z",
-   "example_pools": "2UCaD8uCDGxGUXKVXr33c35zUhAhDsfsFjVaZChWmrBr;7iU9FSFqs5d3xR7gx4RPWmAmmykCwyQ4XH55HynrTVKE;C2dSjDWs3Y46AJj24QUkQWtxU5yVCnERaS4JzC67N9fX"
+   "pools_pulled": 11,
+   "pulled_usd": 138.490659,
+   "first_pull": "2026-12-03T03:38:05Z",
+   "last_pull": "2026-12-07T18:19:47Z",
+   "example_pools": "2EhogD1PP1tKXA8X7ZTabj6m2VS57PmXFvZwgZWTHbod;5m5XHBZJDhFQuNVeNKyQoyebkcK85gssdpVr6svKEV5A;6z8s1H9BjmtiafRJR7zVvt18YirT55qzuSJmTQfgqdw4"
+  },
+  {
+   "wallet": "E7iJUhBEpMqkGxz4A2SHwa1eZEd5vZmq9MToDQdRFGd3",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 10,
+   "pulled_usd": 52584.850961,
+   "first_pull": "2026-11-30T06:11:47Z",
+   "last_pull": "2026-12-08T03:04:47Z",
+   "example_pools": "6qX6q9J7ZVrr7WgGkQ5aPcw7SjfrNmhRjhZS2bRhJWcz;96cmbZyWTv12mhH4fjoTXWAeuwEScRSbPPm4h2m5wp9J;BfjjEoPY3q4LP9VuyMaCuFV54oY1V4XniBVn7NdeJ6RK"
+  },
+  {
+   "wallet": "tHrKD2HCzaME3cWzryczK7sKAsofdQdXd4jmDawbKpx",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 8,
+   "pulled_usd": 0.81623,
+   "first_pull": "2026-11-14T07:12:15Z",
+   "last_pull": "2026-12-04T04:00:35Z",
+   "example_pools": "3DECiRAUVBUWf36LqEP9qaSDH43PLUEA6RCNWFnavk2h;3Qff37CtNuT4xAPqtXycNrJ5sQkcxSS3KbEXYPuuC5w9;4DctT4EPN5pWaxp3uzoJuosSfCtTVWKaBzYy276ZY6E8"
+  },
+  {
+   "wallet": "FWHaego8ZTjam4nHR7mZW3gss84CZSGffopuaU9ovdiN",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 8,
+   "pulled_usd": 12641.985708,
+   "first_pull": "2026-11-11T02:14:30Z",
+   "last_pull": "2026-11-17T06:02:25Z",
+   "example_pools": "4fW2YqixheHyKKuu37jnx8SwrDQ57V8vagAWvrfbq3EB;5X8cUFn2S9ePt9JLpiYbRTiUuW6fJhM9FvAGFxm9XCAc;9xewwwQKzdDWrxhcDwuCUHcLX1tvMaawGeTfPJoBNJg"
+  },
+  {
+   "wallet": "BuF9tYsPstnj9dRUm5v8J55ei2ywibkjJ7MTkNoFJA8",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 8,
+   "pulled_usd": 15291.556301,
+   "first_pull": "2026-11-18T14:42:29Z",
+   "last_pull": "2026-12-01T05:47:47Z",
+   "example_pools": "5UhXhgWYK2U41K3RTqLyRkugMML4qZAMHsBoNsX9fk6Y;7eFtBJ44vn5HaGHZBjRqQgXM1LxfyoVx9LdbMXtuUVuC;7m4w2dAHUdNpyZjVmo6vRfJY5MTi29xwho29FXhqvCC8"
+  },
+  {
+   "wallet": "72LSfA8Sbu4YWp884AJEWLmCA5puYqm4c9xgPrzfJyHE",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 8,
+   "pulled_usd": 9338.166302,
+   "first_pull": "2026-11-10T04:54:24Z",
+   "last_pull": "2026-11-16T08:02:48Z",
+   "example_pools": "3YPMu7qBq5rZpLeRwr76NQuHfQ8tZEonfJcsUs7sLRNP;4aufdLsrNmP6EhPxyj8AtsiomkVuGxGUGbMsQQzeouDJ;6NpaDcEaTz9GzjGaYbAN72F6fSd9ivacghnTVbjT4M7L"
+  },
+  {
+   "wallet": "3pf8HsqbfXGWX9aKVXmLBxXXx9DMn93XfxbpQjS7VV5k",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 8,
+   "pulled_usd": 9150.610613,
+   "first_pull": "2026-12-01T12:52:30Z",
+   "last_pull": "2026-12-07T11:26:00Z",
+   "example_pools": "2SZpK17PSPkAK8eo8KNbtL98pUPGjEKPtiu9effpmyMA;9XaiKURreRXLgiRvYbazB4vn5P8Z1zHytL8XvjBvWKdC;ABpvgM64tEzMsF2nos6HyNz9DRvn9Z9Mt4WUto5YTTV8"
   },
   {
    "wallet": "HNFik7H3GEBeg8kbQSEXZ1eYSsSkcqtG3DVcSgWo5VTB",
    "label": "deployer",
    "rule": "created the token of a pool it pulled from",
-   "pools_pulled": 3,
-   "pulled_usd": 2420.642663,
-   "first_pull": "2026-12-08T12:09:00Z",
+   "pools_pulled": 7,
+   "pulled_usd": 5489.107579,
+   "first_pull": "2026-12-03T10:46:33Z",
    "last_pull": "2026-12-09T00:00:39Z",
-   "example_pools": "35GJ7gdFnawnmEhfHTfr6nnLBbYfM3Z8cu8yWvzpRGcH;4ZPZf7i8WhbLy6ogfFCYddctVudRhUGeM6RhAd7Kp1Tz;7uRYYp2bctnJqN2KdGujrSMJhUVAvZUey2vCLMLRbib1"
+   "example_pools": "35GJ7gdFnawnmEhfHTfr6nnLBbYfM3Z8cu8yWvzpRGcH;4ZPZf7i8WhbLy6ogfFCYddctVudRhUGeM6RhAd7Kp1Tz;5iytd4PuqbaJwmKZJ2pb26CrKcx9LKnzaJYrVcAXF8mr"
+  },
+  {
+   "wallet": "BCMvPgEDDCXK8e4QJM1FeLjd28CPRudqjRGwsmBiRswt",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 7,
+   "pulled_usd": 12393.13019,
+   "first_pull": "2026-11-13T23:08:36Z",
+   "last_pull": "2026-11-19T00:01:27Z",
+   "example_pools": "2szkL8Tqg47QCFzhizC5DPaoedtjBsuxCxR3j7g99yDd;3zdR6Vi1HBQVqfYXfhTrTLRFPNYfLufH5HJQUynnChFr;4gP6DvP7ZBZhDd1W3x2Hx3JZty3af6R6UKF5SyJUec3C"
+  },
+  {
+   "wallet": "AWYFUriRVcaRyoDNRMJzavKeU7HocDRzZ7Kx8fSA4oTP",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 7,
+   "pulled_usd": 10165.11015,
+   "first_pull": "2026-12-04T01:32:05Z",
+   "last_pull": "2026-12-06T23:26:35Z",
+   "example_pools": "2B2wGpKX9oX6AELMMghjY7g44yeXT1Ch92YFPzF8AAUA;2Thgzn8ARi9EPug6YpuyhgVkrPXScmE4e1yvhFFKkVZw;2YCRZGBYMiznhZiQzwsznito5w6vwt9psLwXn3LH92uj"
+  },
+  {
+   "wallet": "4BP4B2xPvrKsfhF6VkFiZerqT6zo6ryUHRCvDtNqBaCS",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 6,
+   "pulled_usd": 5151.691159,
+   "first_pull": "2026-12-04T20:49:34Z",
+   "last_pull": "2026-12-08T13:05:10Z",
+   "example_pools": "2UCaD8uCDGxGUXKVXr33c35zUhAhDsfsFjVaZChWmrBr;5TKLANkuaoWet2DSKjEA5vYdnXmVf3kRqca9sL8asQuE;5uyiyEqKJVkW6u7Y8HYR3THb7yVVMJapgCBLtcLBppyR"
+  },
+  {
+   "wallet": "8fknEDnEmPhvkb9qU3baBRv9owhsymWQvqDeMXi2Mr6w",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 5,
+   "pulled_usd": 19.340905,
+   "first_pull": "2026-12-04T12:41:07Z",
+   "last_pull": "2026-12-05T19:28:50Z",
+   "example_pools": "27YHxfii1ZkNanWwPWcEU7zw63Wjgz13q7u5CYqt8PrE;3b3Pb14RnnJdHyA6b3TFtm14xvSGKnXgS865EcaMMcTw;5z3gAJfh1UkGjAfs11oSuGd8QFeq1zbCeM7moA7igNvJ"
+  },
+  {
+   "wallet": "5gTGEnirHi7WzEvJTaGJzRmL6m5obSr3pgrv9rZ6K1B4",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 5,
+   "pulled_usd": 3699.20963,
+   "first_pull": "2026-11-10T17:08:37Z",
+   "last_pull": "2026-11-11T22:19:42Z",
+   "example_pools": "34zuwhoy3bX7RuhufYzcgqaKzNmS7yAVC9fELn2GYdHn;675o1Gfpw7pvmHZ5yZn8j5PPDbqdbVWAsuRn5mqvswf4;6ueMVHUP5zkCPT2uJXJjAuQN9BYhoepRuAAXrTcXtgaa"
+  },
+  {
+   "wallet": "GhnFzZ53yiDbnS1UQ2vyjuJqVh32MBxrUfCCRx3aeK21",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 5,
+   "pulled_usd": 4452.847213,
+   "first_pull": "2026-11-09T19:55:42Z",
+   "last_pull": "2026-11-15T18:40:14Z",
+   "example_pools": "5YPcyCa8oc2G6cgpuFf8ujYS7BkUYWLb6rr1EBtLRWuS;8AuMsT6pYRTd3XfTGQVGdySHrWR5qw7fKL2VmnoJ4dWJ;BSVSqti5j2eDrVuU44mrrdHSeZuNw4fAE72897SzzS9y"
+  },
+  {
+   "wallet": "HRcgbt89MKZDwn4ETrWbDVYT2dhbKwxKDHwiEU6c7Wgx",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 5,
+   "pulled_usd": 5378.973092,
+   "first_pull": "2026-11-12T15:58:19Z",
+   "last_pull": "2026-11-12T19:21:18Z",
+   "example_pools": "4MnuJyDZSwaBjpGA1KpwcJBqJqmE8SpL4oiQL4J4Fd8x;ARvwpyHHqnifLDjXZjUN4pQXd6iads5FyiyCgEJNEgwj;B975LNKDJiZPsZexu4tMg4SBWEm6mVDeFxSMVQjWjzNM"
+  },
+  {
+   "wallet": "2Mmz1xJc9HpfSfq444dhBuRRWpREc3Vpc9KoeaezBinQ",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 4,
+   "pulled_usd": 4826.094065,
+   "first_pull": "2026-11-10T17:38:20Z",
+   "last_pull": "2026-11-11T21:58:09Z",
+   "example_pools": "2GoQEQ5uHaRg6egPQWgWL4KhN2pQNndkrc7XhcXM5f2C;9AJWiovEavVz5k3SW6Dov2SQFXkgMRtHy4vCc5LBdVyD;9LSe6YGawZhc6ym8JNAxxjSzUJ1jfmN4EU72X1qgYfz8"
+  },
+  {
+   "wallet": "6TTmyYyakNLZ3QeC1iNQHJyHiXS37epd4hr14Pd4nUpK",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 4,
+   "pulled_usd": 5038.787259,
+   "first_pull": "2026-11-09T13:31:34Z",
+   "last_pull": "2026-11-09T23:03:35Z",
+   "example_pools": "2f7UNuXfJ6e8fRVssVtt5BebBRSL2hcRK66QHjjnumF7;9neNVZaKAsLKpiJuHdhPqRStrQH1AuQ9dLadEyFf7Xtu;BP6uYam7cc7EwVEuhQAcFz5s4nNCjBfcWnHcvcxVwQzP"
+  },
+  {
+   "wallet": "J1rL6UAiJTFJ15nx8XUruSTmBDfuNFQpzgnq3L1eF3eG",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 4,
+   "pulled_usd": 10.135699,
+   "first_pull": "2026-11-12T04:53:01Z",
+   "last_pull": "2026-11-12T13:04:26Z",
+   "example_pools": "2kivD9Ex62AxsQiA5HD6MyeFmuXNcLuZkmcM7VUxH3ra;4HzmUBPerB5W23Qwzn2AwYVeZDcAE5zSLKqHVAGiVGJt;5eS6nHgoRH5Gro34y31Mi9LRKGTo6C9YbGimADQ9rwoJ"
+  },
+  {
+   "wallet": "BRKaeR5Qb3WGTYiPAeBuyBHZ57RCZcD6ZrAaBFdUag4a",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 4,
+   "pulled_usd": 5031.143631,
+   "first_pull": "2026-11-10T10:31:34Z",
+   "last_pull": "2026-11-12T11:24:14Z",
+   "example_pools": "4HouMf4y5uwuY6sy7RFS3SHFtnAi9LY93HUvf84kJETc;4j45ZzDhSSTXEvZMshgp79jwQMbCczioh3KSrqJaqRVQ;83qFBzCFkNjhGvcfFB8ozSJu4XVs9BfJPtHFG6pdtF5L"
+  },
+  {
+   "wallet": "GJUgKeTGfr3YcvFfRi2Myt4W9vdh11VPvRyQoTDAxJR2",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 4126.580278,
+   "first_pull": "2026-11-25T15:37:52Z",
+   "last_pull": "2026-11-25T17:39:13Z",
+   "example_pools": "85z93wmhtvnKMnBAEQTM5sSC15HtCjEHiP2SfQh3D9N7;EDNPfEhazHxFz3EGGx8VURra6svLkdyffhv5spqguhTY;YPRjNR7Wo2DC3YzZWdgq4WiN7mvNjqNcJWzr2zjKkCm"
+  },
+  {
+   "wallet": "D3jRSWJgJ86bbkPqmwUd5E4ARw3FwtQiHu7daBttAeBX",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 1901.790151,
+   "first_pull": "2026-11-16T10:38:23Z",
+   "last_pull": "2026-11-17T03:25:12Z",
+   "example_pools": "46Vne1e4VdxBXWxPUCkTcsxkdHL1JZVzzt11carfn7ZK;BzwgN84tg9bmCXwE15sdMiTK3rJJSj8dAeVJfGzCF4MF;GaNk9ULKxPDKb46ygy2TAHtSsE3HMzZav9kBgAP2Z5wR"
+  },
+  {
+   "wallet": "DxkLYJ6vX844oZkrtgfDY33mmHoT1qEbMb9jqqG3eVNF",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 3946.441832,
+   "first_pull": "2026-12-05T08:58:57Z",
+   "last_pull": "2026-12-05T11:18:21Z",
+   "example_pools": "D3ZRWgW7apN4AqftXzAJUabjH8nKyvPPMyxd9U42r74c;DLa77ikCgemohRfuD4XenP6LYLVMRyBygizZQkbBh9NC;Hpk7XQp1bHA1QGz5hRTnb4RJkxtodZ5Sadywfxt1cN6K"
+  },
+  {
+   "wallet": "GXdM87m9o5w17zLGoEs5MjhZ6zJvdh9Uhff4E2e3TJx3",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 11.160174,
+   "first_pull": "2026-12-01T01:44:02Z",
+   "last_pull": "2026-12-01T11:33:41Z",
+   "example_pools": "8EmSFWpoHMxsYofRa7hhFyx2mVzgRY7GwZpQXek7pzoY;9FqphmQVdGJs8tcedvvUeopLLQsu2e96bLSKybEskJeJ;J4NNYezWeeBHuVdmX1EkemxB8GbkrUwgKti7p2QyLtvr"
+  },
+  {
+   "wallet": "ETY2Lx3k7V44uH2urobGNUCC6Fa7y5JMEnx5ztbW4HBM",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 3167.858734,
+   "first_pull": "2026-12-01T14:52:14Z",
+   "last_pull": "2026-12-01T16:16:03Z",
+   "example_pools": "5JTrJhUHpN1Q9aREHcturpwMTyA3CY5bgXBARP8PLWYe;Bd4DfbDXVeALqCAtBqcfseLso5781M6SjVZPTtdgN6mD;DhzLJRbUKrDiuW3s2BLFAzaQhKi4yZCVsxuhkJbxhUc5"
+  },
+  {
+   "wallet": "C7DW1NWfmeUhiFAHs2KkzhgFMb2N7wjLsZWSFXSsamJN",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 0.287779,
+   "first_pull": "2026-12-07T20:03:34Z",
+   "last_pull": "2026-12-08T08:33:28Z",
+   "example_pools": "6VjPVkVVzo2NwYRgGryj5B6u8Ftk6iD4sKV9unfxQe1Q;6gZJr2aTdYhCArQg8ST4ihuuYHYRxsEXEKD5FK8fZPRi;CJSC5W2feqnXzmoqERuQWYc35bC5PgBajRPNMXRyKuAs"
+  },
+  {
+   "wallet": "CUFjtYt9K9QnMsbQg2YtWMgWmNk4AxQ14a5bqQdxyZj4",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 7518.529445,
+   "first_pull": "2026-11-24T03:19:21Z",
+   "last_pull": "2026-11-25T08:56:20Z",
+   "example_pools": "BXeF83rs2RhmUnaRvAAS4XwRcwFV4iwM2oz4bGZfNZsc;CMTkxZVt8h7PqWoi3y47dgfFayREercZF3XXE4hNjhyq;Gnx7ZKPCnXiQKF8zHmNwqajqfQ9Rsk2arySdogoHXK1e"
+  },
+  {
+   "wallet": "2AeYp4A8sYpuKmVsgA1Deu9U8tAu7dDL5MrVk9Qz9Yoz",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 2856.992919,
+   "first_pull": "2026-11-14T18:28:03Z",
+   "last_pull": "2026-11-14T23:10:00Z",
+   "example_pools": "487qhyyCjQz6gUvbK6QsP91vfUEbgCsa4TLVdYn8eyEJ;7TJMe7rhjQ6GzqDm7FTGCJeBQG8H2F6fc1i5EC3CpWyN;D6NEA5tTfLRe3Mma7Z2gHwVmyMNFFkXjAFrLZd6Lp5aN"
+  },
+  {
+   "wallet": "BwFu8tWuP6eVve1mok4GerGjBQXHewoqx762TcHZb369",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 2494.637666,
+   "first_pull": "2026-11-27T03:24:48Z",
+   "last_pull": "2026-11-27T10:38:56Z",
+   "example_pools": "DnWwp1npZ3b44naBVZRWDWgjZo2iWspH8be17vHmUAWj;GaKpwhjwvmVwqcY64anoTK5dNXn2uZ3Vvks14HTPfNCZ;gUChAQ9reSzZdYVcKQKyPSKXU7wvEWG7iBBAn3wMcgk"
+  },
+  {
+   "wallet": "Bo3SRtibd9QqF4sr1aysdhMtivKYKV6kUw5mL71waCJT",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 0.286085,
+   "first_pull": "2026-12-04T16:46:38Z",
+   "last_pull": "2026-12-07T23:44:47Z",
+   "example_pools": "4enB1n2pKhJtsaZiPPwVSpC3e7rmCp6nLvNwP3j6hR2M;8XRf3WpnGWiq5KZp1jnHtHUTVJm7kc88iPj8Gujg6k1j;8r6SPBoX7PMuwtCcX7GqnV1Wnh89WCXro6B7ZewuANdg"
+  },
+  {
+   "wallet": "A514bME1ERUb8aHCMPVGUL7v2F5YLiBugsx61qqiUdXD",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 3834.186891,
+   "first_pull": "2026-11-11T08:51:13Z",
+   "last_pull": "2026-11-11T17:57:28Z",
+   "example_pools": "3bMFH8NPC8FEQhKAkL3ZPt6zaYMeztp5Y2nDT4ZydCpo;BvihpHygW7ELiXMgkg1CTk2m8T2VpKDTfWv3wEgbsPnf;Cje1NmMq3oeJGC3N3ShjTV1CCGMYhYGU75TV1JQ59aWo"
+  },
+  {
+   "wallet": "8zUdUyuMLRfWFX3YktNhYuvjbs3ecYUzpipFhT8vNZXn",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 4.816924,
+   "first_pull": "2026-11-20T06:01:38Z",
+   "last_pull": "2026-11-20T09:11:28Z",
+   "example_pools": "BWNvHVjDcnXsfDEtKXsV8a6LXRn15Lub7RWG8okyR2tb;HMQceXtkpMAgGyAeEP3ZGcdxVa8w71oznyGfHjQKeqwM;LyduoapSFTVuGPp7mV8vUqYiV14dKxmGT6Ww5naLQoV"
+  },
+  {
+   "wallet": "7ex1AvS9TnR4bdsgcZpa2KVV6gvJu3S3S3D9ypq9mWdK",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 8.006431,
+   "first_pull": "2026-11-14T01:46:38Z",
+   "last_pull": "2026-11-14T06:29:58Z",
+   "example_pools": "CNAMecGsGMkMnRyQbhqTfGKpqGF9Rtqcx5hCH8Xz4DNz;HHUNybHjZbhy1v4ahTGVZxPPPP5nRfzL8rw2HC4Np3Sj;YpBMgTp4ojKrRo17QnmaQzmbUwWaBP8niK7EtjbJMPG"
+  },
+  {
+   "wallet": "7MLR8XZnYBudHg9FXbNqdRx6DXKT79DhUWiKyf8fpYvN",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 7.533912,
+   "first_pull": "2026-11-16T23:03:42Z",
+   "last_pull": "2026-11-17T01:53:26Z",
+   "example_pools": "3m51J6KkPwbiGY6R3n58Xd6RZKjNCeoybbhzkzZrZXD1;79CAtLkc1FHaEN4qDHt2Vo3JTmXgwNd7aD2XB3Rmn3fC;ACnUGAJu71YutSHXQSGRbXNoG2NE33NAL6YL95eVEKXs"
+  },
+  {
+   "wallet": "7Ev6dQEc4Y95DufwvuuN3jEfWTekd9BPQWptDbv8NfmR",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 3019.797143,
+   "first_pull": "2026-12-02T01:07:41Z",
+   "last_pull": "2026-12-02T10:51:26Z",
+   "example_pools": "91YDBmT8KBiojABFji4hPyeRer4fWw7FWv8yyT9cbgyA;CDao9aWsmqQ5SiYTh2WxBsQYBAajmK2So77p5vzMrLP;FV6tLMspxUsCHdQAKDn2HnDrzehBqe4uF8qAEr3MKZMe"
+  },
+  {
+   "wallet": "4Yx1VwrQro8nKhC35KdqSJR7Ri6QJGH4VAwge4Vzzrpf",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 5002.076722,
+   "first_pull": "2026-11-23T14:06:42Z",
+   "last_pull": "2026-11-23T18:58:45Z",
+   "example_pools": "2oSdEAc7KJyEujDh3dwjLWsue3UnXiRzo4oLsX8hg6Wu;FmVysvWrJjhGeK7DJwsXzav9NJyhuAtpwLHywmccAFFb;HTVxtsz59HcHRKHPGYegXwzD4EpL8P1QuR65sa718Bq6"
+  },
+  {
+   "wallet": "4YX3LaPgU6A5ZJCBghDWGHhJm8k2AFErDYxoY5eJGTGp",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 3989.718783,
+   "first_pull": "2026-12-03T19:59:09Z",
+   "last_pull": "2026-12-04T06:57:24Z",
+   "example_pools": "3VFhmzTLmPeaHVb3hHrMfATVdkyo1BnGS4zcqeqBVdEg;B39cipN8fVPExLWMUKhTM9EWmSK9SoVMmUGVoWJcz3Sc;D9yB13ZD4ML5aXq2bwYHWtUTNuZjztyXHia81HKGLhWh"
+  },
+  {
+   "wallet": "4Pn7yTYbocRBjpn8zMGKRStq8ZnuDbui1n54TMM1C6By",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 3094.823663,
+   "first_pull": "2026-12-01T12:11:44Z",
+   "last_pull": "2026-12-02T15:13:53Z",
+   "example_pools": "8LYFx2hPPzZf2PpuXmdXi6qEfNwmudCfEVA22r9fQZp8;8grJ9whFWhDPqyUVs5daCNFps7b6KSymBWfr27FHNNWe;AbyFW9kKjLtKVVguvorBnfwdx7hQc1VevMsqj3XJCEbn"
+  },
+  {
+   "wallet": "4Gm6GspbTL4giJdq4wnXPPpTigEdsanG6BCZoJB3X5jm",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 1490.750562,
+   "first_pull": "2026-11-14T03:37:44Z",
+   "last_pull": "2026-11-14T04:32:27Z",
+   "example_pools": "CHyY923szRSJr9DAKTdUNErdvPdywijTDbELubBkXm8J;DXF56WjjyRF2wHoxHsCFjPUDoXNC2osHpzVP5UH5eVXJ;HaVVoMGjwcA5zAGz7ZtR11rtw3K8fqMx14z2a2paAmrq"
+  },
+  {
+   "wallet": "3WRqerjLGeFjnpvhabYRC7NMfKmJUJqK5Mycs6gWn2Zq",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 2736.190108,
+   "first_pull": "2026-12-07T08:59:19Z",
+   "last_pull": "2026-12-07T10:39:36Z",
+   "example_pools": "8F6caz4ZK4hPT7odCAfLJDnPvy4BxsiJ8Yr4aciJVnb8;AD4qYGmKoZ9JE8CErJSLKopHJoGbxaVMZk9VaYmPTi74;B5mCuHkW8XtkETnkq66yPbHLpWJNXbqiUBhomwKBeBdX"
+  },
+  {
+   "wallet": "3ANbPy4x1kBnC55HX8xviFzbW2vjLyhY226V578SguyG",
+   "label": "unclassified",
+   "rule": "no rule matched",
+   "pools_pulled": 3,
+   "pulled_usd": 11.170672,
+   "first_pull": "2026-12-01T03:47:00Z",
+   "last_pull": "2026-12-01T06:23:36Z",
+   "example_pools": "2cqvESuAP7SijF1VkeH6Mv3hBLXgy8iFEQv2SjDoumAC;D898utGY5ZLuS2g2xRvtCQ1CM6ScxoA2f2YYCvVzqsAS;FThpg9EJw6WUFebv1dWg3U6G965AroCwvc6sAzFUMpo6"
+  },
+  {
+   "wallet": "2SpDkPAipZiDEeNPdBmZzhv9YxzDmS5Hy3LY4b1gccN1",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 5046.323523,
+   "first_pull": "2026-11-28T00:27:04Z",
+   "last_pull": "2026-11-28T01:51:01Z",
+   "example_pools": "2u5Sww9pKDvDqCkGYvpisdZyuxRHiJcGfVZoXpYx4Zgf;CgS27C9xkokB3RSKPorUPS6fAiXeY9MWkWU2JQJaNDrS;FYZi1G7KJ9Zj7WckCoBD17zKykLCzTLcRU4PVGSVG2FW"
+  },
+  {
+   "wallet": "2SHxxAoVtsVbT3enfiXcabTfzuWcPwJWG2kxZRTH5dC9",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 6754.94071,
+   "first_pull": "2026-11-11T04:39:47Z",
+   "last_pull": "2026-11-15T09:21:24Z",
+   "example_pools": "4qDVv9YXYWKuKh8bs5Vo91xthzabWVDErgnLcaJZUjwe;FzWcYrnqDCvNe3uWCEn1wLEZy9oXLZQCKsgAbmAvKeY9;G2JSvNphDp72bokbsQxjqsDyLwPYw8QwYLoEsEKtTt1k"
+  },
+  {
+   "wallet": "AMLXfDCRixGZQK8rn5ZDHGEL8sHH1hDvNUc29Vknr1HX",
+   "label": "deployer",
+   "rule": "created the token of a pool it pulled from",
+   "pools_pulled": 3,
+   "pulled_usd": 5451.912331,
+   "first_pull": "2026-11-11T00:21:09Z",
+   "last_pull": "2026-11-13T00:29:21Z",
+   "example_pools": "5tQuufoTMkEPwmy8TNZGTVN8qNCsURHLJMd2fdVbm8zF;D6mEmfpbg2PmJEKZMG9EgTro7sjikq1ByLPY8enmbWPA;Gq5JFJDxtthWx7qfK8h2PgpyJYqR44vZ83bqgdQuhtZW"
   }
  ]
 }
