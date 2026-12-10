@@ -114,6 +114,14 @@ pnpm test                                             # vitest, including the pa
 pnpm dev
 ```
 
+The freeze and the deployed app each have one command:
+
+```bash
+tools/freeze.sh --rehearse                            # the whole freeze run, as of now (outputs not for commit)
+tools/freeze.sh                                       # after 2026-12-14 00:00 UTC: lists, dataset, exports, tests, memo dry run
+.venv/bin/python tools/smoke.py https://<app>.vercel.app   # 20 live checks: pages, lookups, wallet, Blink, no key leaks
+```
+
 Outputs in `data/processed/`: `pools.csv`, `ages.csv`, `young_pools.csv`, `cohorts.csv`, `removals.csv`, `wallets.csv`, `graduations_per_day.csv`, `summary.json`, `manifest.json`.
 
 ## Project structure
