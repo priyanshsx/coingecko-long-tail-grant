@@ -11,6 +11,7 @@
 # Imports libraries
 import hashlib
 import json
+import threading
 import time
 
 import requests
@@ -55,7 +56,10 @@ class CoinGecko:
         self.calls = 0
         self.cache_hits = 0
         self.errors = []
+        self.timeouts = 0
         self.plan = None
+        self._lock = threading.Lock()
+        self._last = 0.0
 
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -72,25 +76,36 @@ class CoinGecko:
 
     #----------------------------------------------------------#
 
+    # Spaces requests PAUSE_S apart across threads (Analyst plan: 500/min)
+    def _pace(self):
+        with self._lock:
+            slot = max(time.monotonic(), self._last + PAUSE_S)
+            self._last = slot
+        wait = slot - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+
     # Sends one request, retrying on rate limits and server errors
     def _request(self, path, params=None):
         last = ("network", "no response")
 
-        for attempt in range(4):
+        for attempt in range(6):
+            self._pace()
             self.calls += 1
             try:
-                r = self.session.get(
+                # Short timeouts: in long runs some requests were seen hanging with
+                # no response (2026-12-09), while a retry answers in under a second
+                r = requests.get(
                     self.base + path,
                     params=params,
                     headers={self.header: self.key, "accept": "application/json"},
-                    timeout=30,
+                    timeout=(5, 10),
                 )
             except requests.RequestException as e:
                 last = ("network", str(e)[:200])
-                time.sleep(2 * (attempt + 1))
+                self.timeouts += 1
+                time.sleep(0.5 * (attempt + 1))
                 continue
-
-            time.sleep(PAUSE_S)
 
             if r.status_code == 200:
                 return 200, r.json(), None
@@ -154,7 +169,7 @@ class CoinGecko:
         })
 
     # Liquidity add/remove events, following the cursor across pages
-    def liquidity_events(self, pool_address, max_pages=5):
+    def liquidity_events(self, pool_address, max_pages=50):
         path = f"/onchain/networks/{NETWORK}/pools/{pool_address}/liquidity_events"
         events, params = [], None
 

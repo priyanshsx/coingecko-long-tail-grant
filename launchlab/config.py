@@ -14,6 +14,9 @@ DATA_DIR = ROOT / "data"
 CACHE_DIR = DATA_DIR / "cache"            # raw API responses, git-ignored
 REGISTRY_DIR = DATA_DIR / "registry"      # which pools were sampled, per launch hour
 OUTPUT_DIR = DATA_DIR / "processed"       # published outputs, committed
+RPC_CACHE_DIR = DATA_DIR / "cache" / "rpc"  # finalized RPC answers, git-ignored
+REFERENCE_DIR = DATA_DIR / "reference"    # onchain lists built once (DBC configs)
+GRADUATES_DIR = REGISTRY_DIR / "graduates"  # onchain graduate lists and samples
 #--------------------------------------------------------------#
 
 # Venues: where Solana tokens trade after they leave a launchpad.
@@ -66,9 +69,29 @@ CREATION_TOLERANCE_H = 1      # candles this long before pool creation are flagg
 SPIKE_MULTIPLE = 1000         # one-hour price jump that gets flagged, not removed
 #--------------------------------------------------------------#
 
+# Solana programs and accounts (spec 02). Re-checked against the
+# pump-fun/pump-public-docs and MeteoraAg repos before use.
+WSOL = "So11111111111111111111111111111111111111112"
+PUMP_PROGRAM = "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P"
+PUMPSWAP_PROGRAM = "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
+PUMP_MIGRATION_ACCOUNT = "39azUYFWPz3VHgKCf3VChUwbpURdCHRxjWVowf5jUJjg"
+DBC_PROGRAM = "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN"
+DAMM_V2_PROGRAM = "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+DBC_POOL_AUTHORITY = "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM"
+#--------------------------------------------------------------#
+
+# Graduate sample (ADR 0003) and pulls (ADR 0004)
+GRADUATES_PER_HOUR = 2
+PULL_SHARE = 0.50
+PULL_SHARE_SENSITIVITY = [0.25, 0.50, 0.90]
+REPEAT_PULL_MIN_POOLS = 3
+FREEZE_UTC = "2026-12-14T00:00:00Z"
+#--------------------------------------------------------------#
+
 # API behaviour
 CACHE_HOURS = 12          # cached responses younger than this are reused
 PAUSE_S = 0.13            # ~460 calls/min ceiling, under the Analyst plan's 500
+RPC_MIN_INTERVAL_S = 0.11 # Helius Free: 10 requests a second
 #--------------------------------------------------------------#
 
 # Output precision: derived figures are rounded so outputs are

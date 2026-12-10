@@ -1,0 +1,9 @@
+{
+ "note": "Top-level programs in repeat-pull removal transactions, other than plumbing and the venues. Confirm each before adding it to routers.json.",
+ "programs": [
+  [
+   "dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN",
+   41
+  ]
+ ]
+}

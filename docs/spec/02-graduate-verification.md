@@ -57,11 +57,17 @@ This is an inference from the IDL's signer flag. It is not documented, so the co
 
 Any mismatch stops the build, and the rule gets revisited.
 
+## Confirmed onchain (2026-12-09)
+
+- **pump.fun:** the rule gave `true` for all 458 SOL-quoted `CreatePool` migrations on the migration account over 18.7 hours. Every pool collected by `collect_young.py` that the rule marks `true` appears in those migrations. The 14 migrated pools the rule rejects are quoted in WBTC, USDC or other tokens, so they are correctly not covered.
+- **Meteora:** `getProgramAccounts` with the offset-40 filter works on Helius Free and returns 7 configs, the 7 documented. The rule matched 148 of 148 migrations across them, and 1,771 of 1,771 SOL-quoted migrations on 2026-12-08. 20 pools created directly (`InitializePool` or `InitializeCustomizablePool`, with no DBC migration in their first transaction) fail it.
+- **Two DAMM v2 creation forms.** Config `A8gMrE…`, which carries almost all DBC migrations, uses `initialize_pool_with_dynamic_config` (21 accounts: config 5, pool 7, mints 9 and 10). The other configs use `initialize_pool` (20 accounts: config 4, pool 6, mints 8 and 9). The address rule is the same for both.
+- **No config was closed during the study window.** Two configs were closed and recreated at the same address on 2026-09-08. The DAMM v2 admin made no config instruction from 2026-11-09 to 2026-12-09.
+- Transaction filters use Anchor discriminators: `create_pool` e992d18ecf6840bc, `initialize_pool` 5fb40aac54aee828, `initialize_pool_with_dynamic_config` 955248c5fdfc440f, `migration_damm_v2` 9ca9e66735e45040.
+
 ## Unverified
 
-- The signer-based inference above (needs the confirmation).
-- DBC configs beyond the 7 documented.
-- Whether `getProgramAccounts` with that filter works on Helius Free (5 req/s limit for that method).
+- Whether the signer-based inference holds in every case. It held on every migration checked above.
 
 ## Sources
 

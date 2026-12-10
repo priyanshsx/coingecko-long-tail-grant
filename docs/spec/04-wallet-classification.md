@@ -23,4 +23,4 @@ ADR 0010 item 6. Only wallets behind **≥50% pulls in 3 or more sampled pools**
 
 ## Unverified
 
-- **How to find a token's creator onchain.** Candidates: the creator field in pump.fun's creation event or bonding-curve account, or the signer of the mint's creation transaction. Confirm one method on known tokens first. Do the same for Meteora DBC.
+- **How to find a token's creator onchain.** Implemented as the fee payer of the oldest transaction on the mint, up to 10 pages of signatures, otherwise unknown. Not yet confirmed on known tokens. On launchpads that pay for token creation on the creator's behalf, this finds the platform's wallet, not the person who launched the token.

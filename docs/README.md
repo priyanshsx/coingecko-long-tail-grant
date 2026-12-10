@@ -36,9 +36,9 @@ To change a decision, write a new ADR that supersedes the old one. Changes to de
 | [09](spec/09-testing.md) | Testing |
 | [10](spec/10-submission.md) | Submission checklist and video outline |
 
-## Blocking checks (do these first)
+## Blocking checks (all passed, 2026-12-09)
 
-1. `tools/check_retention.py`: does CoinGecko still serve candles by address for pools it no longer lists? Blocks ADR 0002.
-2. Confirm the graduate address rule on ~40 known pools (spec 02).
-3. List the DBC-restricted DAMM v2 configs onchain (spec 02).
-4. Identify a pool's SOL account in removal transactions (spec 03).
+1. `tools/check_retention.py`: CoinGecko still serves candles and liquidity events by address for pools it no longer lists (40 of 40 per venue). ADR 0002 is unblocked.
+2. Graduate address rule: true for all 458 SOL-quoted pump.fun migrations in 18.7 hours and for 148 of 148 Meteora migrations across the 7 configs; false for 20 non-graduates per venue. Fixtures in `tests/fixtures/`. See spec 02.
+3. DBC-restricted DAMM v2 configs: 7 onchain, the same 7 the docs list (`data/reference/dbc_configs.json`).
+4. SOL vault in removal transactions: confirmed on 6 + 6 real removals. See spec 03.

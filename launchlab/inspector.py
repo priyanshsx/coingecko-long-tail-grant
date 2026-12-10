@@ -26,7 +26,8 @@ def candles_to_frame(body):
     for col in ["open", "high", "low", "close", "volume"]:
         df[col] = pd.to_numeric(df[col], errors="coerce")
 
-    return df.sort_values("ts").reset_index(drop=True)
+    # Stable sort, so "keep the last duplicate" means the same in the TypeScript port
+    return df.sort_values("ts", kind="stable").reset_index(drop=True)
 #--------------------------------------------------------------#
 
 # Audits one pool's candles.

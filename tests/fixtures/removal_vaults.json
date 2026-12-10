@@ -1,0 +1,205 @@
+{
+ "checked_at": "2026-12-09T15:36:04Z",
+ "note": "wSOL accounts in pre/post token balances of real removal transactions. PumpSwap vault = ATA(pool, wSOL), owner = pool. DAMM v2 vault = PDA(['token_vault', wSOL, pool]), owner = DAMM v2 pool authority (shared by all pools).",
+ "removals": [
+  {
+   "venue": "pumpswap",
+   "pool": "FxgB3zDKyGYPJhEXN1aGewcZ6TfkHpstsXiPdiUbuKF3",
+   "tx": "5J3xMNi1TZWkwQ4wdBxqJ7Yv1dtPqTQF2TrmqvYxmrmkEt6nRFtt5DyU89nCVmFH99wwdFo9REfmzGp1A1tEkUZJ",
+   "quote_amt": "0.044446285",
+   "base_amt": "62611.685778",
+   "wsol": [
+    {
+     "acct": "Hsppke2ZjRBwTUJ2UKMA8hDrgwmxKsPwwB4bjEMRn5JS",
+     "owner": "FxgB3zDKyGYPJhEXN1aGewcZ6TfkHpstsXiPdiUbuKF3",
+     "pre": "115912162412",
+     "post": "115867716127",
+     "owner_is_pool": true
+    }
+   ]
+  },
+  {
+   "venue": "pumpswap",
+   "pool": "1UkBuR4Jm7vbzFa6aNncN9gr2HkaCtFBL9YAe7543xZ",
+   "tx": "fLaDPVXH7suR6oVmi2DTDyMVcwfnpBGvoifWhuQFFPJREc1He3mV7kvjRR3kC446PmLeCKvRUxYW3J1UDVdXwLu",
+   "quote_amt": "2.31306123",
+   "base_amt": "136332104.259491",
+   "wsol": [
+    {
+     "acct": "5nV7UfQJvKKd2NnXy9SWeKQqfQmjUgTXyEYdHMVXNU9d",
+     "owner": "1UkBuR4Jm7vbzFa6aNncN9gr2HkaCtFBL9YAe7543xZ",
+     "pre": "14740814183",
+     "post": "12427752953",
+     "owner_is_pool": true
+    }
+   ]
+  },
+  {
+   "venue": "pumpswap",
+   "pool": "DLogaadm1qp696V1TFyrWY3L8QiD5xb53p2oWNkyCysC",
+   "tx": "bnLjjzR2SVmPnJx8BvPkE2Y6jtCftL4SuguyxTQxX8dDdjZqHBK9GTzriMvfXgpTxJJHkVaMHvqVRrxsrwrrit1",
+   "quote_amt": "4.33350309",
+   "base_amt": "190078736.497381",
+   "wsol": [
+    {
+     "acct": "ABGWWLWdmjnXYuW6RDzo5q5ae9LnEnh9oDuBr9HUADs3",
+     "owner": "DLogaadm1qp696V1TFyrWY3L8QiD5xb53p2oWNkyCysC",
+     "pre": "20682346745",
+     "post": "16348843655",
+     "owner_is_pool": true
+    }
+   ]
+  },
+  {
+   "venue": "pumpswap",
+   "pool": "Cxg1G8vPbFcdvDfFKSDDjXM7VJuS83JnEMnqVwdFjfqu",
+   "tx": "5xaFi4uZbNuNnnGLgJxb6bZ4U8QDsSVEW8hHX1YpWMJ1kXrWtPcJsFUBxjUvh4j4oudxJkiyMwnEBcMS5rr5L9NN",
+   "quote_amt": "0.200496124",
+   "base_amt": "29665051.433496",
+   "wsol": [
+    {
+     "acct": "H2C4NRBgdLW3pJXV4LrGdvscGP1z1a9MmRdwVqWYQC8G",
+     "owner": "Cxg1G8vPbFcdvDfFKSDDjXM7VJuS83JnEMnqVwdFjfqu",
+     "pre": "6436738245",
+     "post": "6236242121",
+     "owner_is_pool": true
+    }
+   ]
+  },
+  {
+   "venue": "pumpswap",
+   "pool": "BpGSGAhyfwZkGymnjFQm48azzCbmbGVokeBUJqy4fir7",
+   "tx": "2R2LkPPB9UqQDWC2tWLuLatdAH8rZXKvQYA8xGC2PYGGiEZDetwNwqahmWrLnM2LbrBGfepxJUPrDU6qHm8Qn95c",
+   "quote_amt": "85.060627298",
+   "base_amt": "177472205.495211",
+   "wsol": [
+    {
+     "acct": "HM6ggXYj1GZYuXT2KGH4e11L9yz1wpLXFCZroU1hijZm",
+     "owner": "BpGSGAhyfwZkGymnjFQm48azzCbmbGVokeBUJqy4fir7",
+     "pre": "177228373669",
+     "post": "92167746371",
+     "owner_is_pool": true
+    }
+   ]
+  },
+  {
+   "venue": "pumpswap",
+   "pool": "AADBrg3PDVDEuQgY58n8Tm3Prk8ywq26xx64jkQBGMjM",
+   "tx": "3qmXA3tcSzwgbLJL5Fpn36RNaPfr5UndmBHP59BDXj2ktHqGPzNpzwTBGUP3CRwJLAQHeL56QT9ommkzuip61nWy",
+   "quote_amt": "2.464545398",
+   "base_amt": "209523601.569206",
+   "wsol": [
+    {
+     "acct": "69NvbqiDCZ1xCwyx1GJV8NKAdyudUv3iYHcTfwWQt9sv",
+     "owner": "AADBrg3PDVDEuQgY58n8Tm3Prk8ywq26xx64jkQBGMjM",
+     "pre": "11775406531",
+     "post": "9310861133",
+     "owner_is_pool": true
+    }
+   ]
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "pool": "4qJN5BZgnRVViupDFqGaKezrrbYSAR4rRxnqKRP7S8ia",
+   "tx": "2tJNSS5dPBerC2G92XremupbdEj36H5RzCmjwe6avbd5evDPVkGuU7bTSwxMk9LPNDHgbExFcX6R87gthW5HbQ8c",
+   "quote_amt": "9.712117263",
+   "base_amt": "23837414.213742",
+   "wsol": [
+    {
+     "acct": "BTwwZfikg5toLYXgsVhfnHg5iEjcUeiLRHnAtSRxjg6R",
+     "owner": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pre": "10912863952",
+     "post": "1200746689",
+     "owner_is_pool": false
+    }
+   ]
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "pool": "9SkxC9Zf6Tcb1MgkwoEzPwo45Ktcm9SqP7YK636HhYou",
+   "tx": "5NdqqSB3tS82Qw98CFifLNYGDeR4meUh5fGP3ArPXySyosbjHFerdAyVCBmpYL7abTe1M2krbygw6HyofcqArgaa",
+   "quote_amt": "17.914260087",
+   "base_amt": "12923322.659251",
+   "wsol": [
+    {
+     "acct": "HLXahFcUQv2yK4k62BUurMTXdDTxDeqqjT44rQ6FhrHJ",
+     "owner": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pre": "20381768761",
+     "post": "2467508674",
+     "owner_is_pool": false
+    }
+   ]
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "pool": "9nhvQkbPvbTin3bJ47YqYLEktQwq87D5JQP4jc2TCt3P",
+   "tx": "3bcZ5uKvQbx7Nijzj71pKZpLtK9vSGFmxRyatkU7Q2kisJQRgssYgyYgEpXmsKBtb5qHb9N5P7eWQPxHQk61x674",
+   "quote_amt": "9.726664956",
+   "base_amt": "19450706.378186",
+   "wsol": [
+    {
+     "acct": "HveWSADbY3EgPgubbnFVcPWyqxvnZrmcqxwUwgcgGSiR",
+     "owner": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pre": "10936667875",
+     "post": "1210002919",
+     "owner_is_pool": false
+    }
+   ]
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "pool": "GScJjY6dwFwsawjQYqPuunN68gA9hDqFzGYAqSoXDWKx",
+   "tx": "2DA4Yzgfz89EVYuFpasRoqPj4WRwwUNVVuGUMHhkcdpZhqkhfUYJA5zzLchgYgfsnZxe8BTJQ65K5HkxGXtphuf6",
+   "quote_amt": "11.193880686",
+   "base_amt": "22726803.368143",
+   "wsol": [
+    {
+     "acct": "J33RL26KvKBpGCRziQwpXx3esJqy2oyVLnnTddiGCzTt",
+     "owner": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pre": "12647759134",
+     "post": "1453878448",
+     "owner_is_pool": false
+    }
+   ]
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "pool": "AXZGVraLZFMpRY9FAvjFBLxXQDELqTy3Aso9zhkbGmXq",
+   "tx": "5kNUEKoatf9P6GzfdwyKJxGqKsjkAo2npatDTYTp9ji8zFCiThmtcuseLTqXBGEw3bxfH9gJYhpoSTkuDPkquKqV",
+   "quote_amt": "3.986162082",
+   "base_amt": "65550618.713779",
+   "wsol": [
+    {
+     "acct": "316ZYRXgcbJWJSqgPvBA5VeVYEvgn4dVJtm7rLFcB6PZ",
+     "owner": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pre": "4508603467",
+     "post": "522441385",
+     "owner_is_pool": false
+    }
+   ]
+  },
+  {
+   "venue": "meteora-damm-v2",
+   "pool": "CBJ9PqscmzaTrWxMPmJmVViM2DA5Tr7ugLHf8QxCB4zq",
+   "tx": "r5ee2gR6hEwzyz4P52jssx7YGuHLKDFyCep5NeoAJoQbvnYTLfmtVQQASoQs1k9eyGZUhrPXApQTKnVE1dY8xAx",
+   "quote_amt": "10.2234122",
+   "base_amt": "24884169.792107",
+   "wsol": [
+    {
+     "acct": "E3ff5MQTGmfBbNYD4qvzVR5ns1e756DqieCGmFxpU5Eo",
+     "owner": "HLnpSz9h2S4hiLQ43rnSD9XkcUThA7B8hQMKmDaiTLcC",
+     "pre": "11486980000",
+     "post": "1263567800",
+     "owner_is_pool": false
+    },
+    {
+     "acct": "8fSGkBSdezQdtJrnGfdyd6JHDjG9W9ps76xechZnwASf",
+     "owner": "FhVo3mqL8PW5pH5U2CN4XE33DokiyZnUwuGpH2hmHLuM",
+     "pre": "31729627",
+     "post": "24761913",
+     "owner_is_pool": false
+    }
+   ]
+  }
+ ]
+}
