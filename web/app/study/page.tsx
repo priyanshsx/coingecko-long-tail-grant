@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { AgeCurve, DailyGraduations, type CurvePoint, type DayCount } from "@/components/Charts";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, pct, short, signedPct, usd } from "@/lib/format";
@@ -6,11 +7,27 @@ import { STUDY } from "@/lib/study";
 
 export const metadata: Metadata = { title: "Launch Lab · Study" };
 
-const Attribution = () => (
-  <p className="mt-2 text-xs text-stone-500">
-    <a href="https://www.coingecko.com/en/api" className="underline">Data provided by CoinGecko</a>; graduations read onchain.
+const Attribution = ({ extra = "graduations read onchain" }: { extra?: string }) => (
+  <p className="mt-3 text-xs text-stone-500">
+    <a href="https://www.coingecko.com/en/api" className="underline hover:text-stone-700">Data provided by CoinGecko</a>; {extra}.
   </p>
 );
+
+const SECTIONS = [
+  ["findings", "Findings"],
+  ["curves", "Over 30 days"],
+  ["graduations", "Graduations per day"],
+  ["non-graduates", "Non-graduates"],
+  ["wallets", "Repeat pullers"],
+  ["method", "Method"],
+] as const;
+
+const LABEL_STYLES: Record<string, string> = {
+  deployer: "bg-amber-50 text-amber-900 ring-amber-200",
+  router: "bg-sky-50 text-sky-900 ring-sky-200",
+  lp_bot: "bg-violet-50 text-violet-900 ring-violet-200",
+  unclassified: "bg-stone-100 text-stone-700 ring-stone-200",
+};
 
 export default function StudyPage() {
   const s = STUDY as any;
@@ -20,145 +37,302 @@ export default function StudyPage() {
   const daily: DayCount[] = (s.graduations_per_day ?? []).map((d: any) => ({
     venue: VENUE_NAMES[d.venue as Venue], launch_date: d.launch_date, graduations: d.graduations }));
   const young = s.non_graduates ?? {};
+  const measured = venues.reduce((a, v) => a + (s.venues[v].pools ?? 0), 0);
+  const counted = venues.reduce((a, v) => a + (s.graduations[v]?.graduations ?? 0), 0);
+
+  const rows: [string, (x: any) => ReactNode, string?][] = [
+    ["Graduates measured", (x) => <>{int(x.pools)} <Sub>{int(x.excluded)} failed inspection</Sub></>, "Sample"],
+    ...[1, 7, 15, 30].map((n): [string, (x: any) => ReactNode, string?] => [`Active on day ${n}`, (x) => x[`eligible_d${n}`]
+      ? <>{pct(x[`share_active_d${n}`])} <Sub>of {int(x[`eligible_d${n}`])}</Sub></>
+      : <Sub>not old enough yet</Sub>, n === 1 ? "Survival (≥ $500 traded that day)" : undefined]),
+    ...[1, 7, 30].map((n): [string, (x: any) => ReactNode, string?] => [`Median return at day ${n}`, (x) => signedPct(x[`median_return_d${n}`]), n === 1 ? "Returns" : undefined]),
+    ["Median max loss (first 30 days)", (x) => signedPct(x.median_max_loss_from_launch)],
+    ["Median holders on day 7", (x) => int(x.median_holders_d7), "Holders"],
+    ["Any liquidity removal", (x) => <>{pct(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>, "Liquidity pulls"],
+    ["Pulled ≥ 25% in one transaction", (x) => pct(x.share_pull_25)],
+    ["Pulled ≥ 50% (a pull)", (x) => <span className="font-semibold">{pct(x.share_pull_50)}</span>],
+    ["Pulled ≥ 90%", (x) => pct(x.share_pull_90)],
+    ["Pulled within 1 hour / 24 hours", (x) => `${pct(x.share_pulled_within_1h)} / ${pct(x.share_pulled_within_24h)}`],
+    ["Median minutes to first pull", (x) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0)],
+  ];
 
   return (
-    <div className="space-y-14">
-      <header className="max-w-3xl space-y-3">
-        <h1 className="text-3xl font-semibold tracking-tight">The study</h1>
-        <p className="text-stone-600">
-          Every token that graduated from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
-          each UTC day from {s.launch_days[0]} to {s.launch_days[1]}, read from the chain. From each day we measured
-          2 graduates per hour, picked by a hash of the pool address, and followed them for up to 30 days.
-        </p>
+    <div className="space-y-20">
+      {/* Header */}
+      <header className="space-y-6">
+        <div className="max-w-3xl space-y-4">
+          <p className="eyebrow">The study</p>
+          <h1 className="text-4xl font-semibold tracking-tight text-balance text-stone-900 sm:text-5xl">
+            30 days after graduation
+          </h1>
+          <p className="text-lg leading-relaxed text-pretty text-stone-600">
+            Every token that graduated from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
+            each UTC day from {s.launch_days[0]} to {s.launch_days[1]}, read from the chain. From each day we measured
+            2 graduates per hour, picked by a hash of the pool address, and followed them for up to 30 days.
+          </p>
+        </div>
+        <dl className="grid gap-px overflow-hidden rounded-xl border border-stone-200 bg-stone-200 sm:grid-cols-4">
+          <Meta k="Graduations counted" v={int(counted)} />
+          <Meta k="Graduates measured" v={int(measured)} />
+          <Meta k="Launch days" v={`${s.launch_days[0].slice(5)} → ${s.launch_days[1].slice(5)}`} />
+          <Meta k="Snapshot frozen" v={s.freeze.slice(0, 10)} />
+        </dl>
+        <nav aria-label="On this page" className="flex flex-wrap gap-2 text-sm">
+          {SECTIONS.map(([id, label]) => (
+            <a key={id} href={`#${id}`} className="rounded-full border border-stone-200 bg-white px-3 py-1 text-stone-600 transition-colors hover:border-stone-300 hover:text-stone-900">
+              {label}
+            </a>
+          ))}
+        </nav>
       </header>
 
-      <section>
-        <h2 className="mb-4 text-xl font-semibold">Findings by venue</h2>
-        <div className="overflow-x-auto rounded-lg border border-stone-200 bg-white">
-          <table className="w-full text-sm">
-            <thead className="bg-stone-100 text-left text-stone-600">
-              <tr>
-                <th className="p-3 font-medium">Figure</th>
-                {venues.map((v) => <th key={v} className="p-3 font-medium">{VENUE_NAMES[v]}</th>)}
-              </tr>
-            </thead>
-            <tbody>
-              {[
-                ["Graduates measured", (x: any) => `${int(x.pools)} (${int(x.excluded)} failed inspection)`],
-                ...[1, 7, 15, 30].map((n) => [`Active on day ${n} (≥ $500 traded)`, (x: any) => x[`eligible_d${n}`] ? `${pct(x[`share_active_d${n}`])} of ${int(x[`eligible_d${n}`])}` : "not old enough yet"]),
-                ...[1, 7, 30].map((n) => [`Median return at day ${n}`, (x: any) => signedPct(x[`median_return_d${n}`])]),
-                ["Median max loss (first 30 days)", (x: any) => signedPct(x.median_max_loss_from_launch)],
-                ["Median holders on day 7", (x: any) => int(x.median_holders_d7)],
-                ["Any liquidity removal", (x: any) => `${pct(x.share_any_removal)} of ${int(x.liquidity_tracked)}`],
-                ["Pulled ≥ 25% of the pool's SOL in one transaction", (x: any) => pct(x.share_pull_25)],
-                ["Pulled ≥ 50% (a pull)", (x: any) => pct(x.share_pull_50)],
-                ["Pulled ≥ 90%", (x: any) => pct(x.share_pull_90)],
-                ["Pulled within 1 hour / 24 hours", (x: any) => `${pct(x.share_pulled_within_1h)} / ${pct(x.share_pulled_within_24h)}`],
-                ["Median minutes to first pull", (x: any) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0)],
-              ].map(([label, f]: any) => (
-                <tr key={label} className="border-t border-stone-100">
-                  <td className="p-3 text-stone-700">{label}</td>
-                  {venues.map((v) => <td key={v} className="p-3 font-medium">{f(s.venues[v])}</td>)}
+      {/* Venue summaries */}
+      <section id="findings" className="space-y-6">
+        <SectionHead eyebrow="Findings" title="Findings by venue"
+          lead="The same figures for both venues. Shares show their denominator: only graduates old enough to reach a day count toward it." />
+        <div className="grid gap-4 md:grid-cols-2">
+          {venues.map((v) => {
+            const x = s.venues[v];
+            return (
+              <div key={v} className="card p-6">
+                <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+                  <h3 className="flex items-center gap-2 font-semibold whitespace-nowrap text-stone-900">
+                    <span className={`h-2.5 w-2.5 rounded-full ${v === "pumpswap" ? "bg-emerald-800" : "bg-stone-400"}`} />
+                    {VENUE_NAMES[v]}
+                  </h3>
+                  <span className="text-xs text-stone-500">{x.source}</span>
+                </div>
+                <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5">
+                  <Mini k="Active on day 7" v={pct(x.share_active_d7)} sub={`of ${int(x.eligible_d7)}`} />
+                  <Mini k="Median return, day 7" v={signedPct(x.median_return_d7)} />
+                  <Mini k="Pulled ≥ 50%" v={pct(x.share_pull_50)} sub={`of ${int(x.liquidity_tracked)}`} />
+                  <Mini k="Median holders, day 7" v={int(x.median_holders_d7)} />
+                </dl>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="card overflow-hidden">
+          <div className="overflow-x-auto">
+            <table className="data-table">
+              <thead>
+                <tr>
+                  <th className="min-w-48">Figure</th>
+                  {venues.map((v) => <th key={v} className="text-right whitespace-nowrap">{VENUE_NAMES[v]}</th>)}
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {rows.flatMap(([label, f, group]) => [
+                  ...(group ? [
+                    <tr key={`g-${group}`} className="hover:bg-transparent">
+                      <td colSpan={venues.length + 1} className="!border-t-stone-200 bg-stone-50/60 !py-2 text-xs font-medium tracking-wide text-stone-500 uppercase">{group}</td>
+                    </tr>,
+                  ] : []),
+                  <tr key={label}>
+                    <td className="text-stone-700">{label}</td>
+                    {venues.map((v) => <td key={v} className="text-right font-medium whitespace-nowrap text-stone-900 tabular-nums">{f(s.venues[v])}</td>)}
+                  </tr>,
+                ])}
+              </tbody>
+            </table>
+          </div>
         </div>
         <Attribution />
       </section>
 
-      <section className="grid gap-8 lg:grid-cols-2">
-        <div>
-          <h3 className="mb-2 font-medium">Share active on each day</h3>
-          <AgeCurve data={curve("share_active")} y="Active (≥ $500 traded)" />
-          <Attribution />
-        </div>
-        <div>
-          <h3 className="mb-2 font-medium">Median return since launch</h3>
-          <AgeCurve data={curve("median_return")} y="Median return" />
-          <Attribution />
+      {/* Curves */}
+      <section id="curves" className="space-y-6">
+        <SectionHead eyebrow="Over 30 days" title="How graduates age"
+          lead="Each point is the sampled graduates old enough to reach that day. Hover a line for its denominator." />
+        <div className="grid gap-4 lg:grid-cols-2">
+          <ChartCard title="Share active on each day" note="At least $500 traded that day">
+            <AgeCurve data={curve("share_active")} y="Active" />
+          </ChartCard>
+          <ChartCard title="Median return since launch" note="Last price against the first traded hour">
+            <AgeCurve data={curve("median_return")} y="Median return" />
+          </ChartCard>
         </div>
       </section>
 
-      <section>
-        <h2 className="mb-2 text-xl font-semibold">Graduations per day</h2>
-        <p className="mb-4 text-sm text-stone-600">
-          Counted from every migration transaction onchain. Graduates quoted in something other than SOL are
-          counted but not studied:{" "}
-          {venues.map((v, i) => (
-            <span key={v}>{i ? "; " : ""}{VENUE_NAMES[v]} {int(s.graduations[v]?.excluded_non_sol)} of {int(s.graduations[v]?.graduations)}</span>
-          ))}.
-        </p>
-        <DailyGraduations data={daily} />
+      {/* Graduations per day */}
+      <section id="graduations" className="space-y-6">
+        <SectionHead eyebrow="Volume" title="Graduations per day"
+          lead={<>Counted from every migration transaction onchain. Graduates quoted in something other than SOL are
+            counted but not studied:{" "}
+            {venues.map((v, i) => (
+              <span key={v}>{i ? "; " : ""}{VENUE_NAMES[v]} {int(s.graduations[v]?.excluded_non_sol)} of {int(s.graduations[v]?.graduations)}</span>
+            ))}.</>} />
+        <ChartCard title="Graduations by launch day (UTC)">
+          <DailyGraduations data={daily} />
+        </ChartCard>
       </section>
 
-      <section className="max-w-3xl">
-        <h2 className="mb-2 text-xl font-semibold">Pools that did not graduate</h2>
-        <p className="text-sm text-stone-600">{young.label}. Day 1 and pull windows only.</p>
+      {/* Non-graduates */}
+      <section id="non-graduates" className="space-y-6">
+        <SectionHead eyebrow="Comparison group" title="Pools that did not graduate"
+          lead={<>{young.label}. Day 1 and pull windows only.</>} />
         {young.pools ? (
-          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">
-            <li>{int(young.pools)} pools measured; active on day 1: {pct(young.share_active_d1)} of {int(young.eligible_d1)}</li>
-            <li>Any removal: {pct(young.share_any_removal)}; a pull (≥ 50%): {pct(young.share_pull_50)}</li>
-            <li>Pulled within 1 hour / 24 hours: {pct(young.share_pulled_within_1h)} / {pct(young.share_pulled_within_24h)}</li>
-          </ul>
-        ) : <p className="mt-3 text-sm text-stone-500">Not measured in this build.</p>}
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <Tile k="Pools measured" v={int(young.pools)} />
+            <Tile k="Active on day 1" v={pct(young.share_active_d1)} sub={`of ${int(young.eligible_d1)}`} />
+            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)} sub={`any removal ${pct(young.share_any_removal)}`} />
+            <Tile k="Pulled within 1h / 24h" v={`${pct(young.share_pulled_within_1h)} / ${pct(young.share_pulled_within_24h)}`} />
+          </div>
+        ) : <p className="text-sm text-stone-500">Not measured in this build.</p>}
       </section>
 
-      <section>
-        <h2 className="mb-2 text-xl font-semibold">Wallets behind repeated pulls</h2>
-        <p className="mb-4 max-w-3xl text-sm text-stone-600">
-          Wallets that pulled half or more of the SOL from 3 or more sampled pools. Each gets one label, from the first
-          rule that matches: <b>deployer</b> (created the token), <b>router</b> (the removal went through a confirmed
-          aggregator), <b>lp_bot</b> (3+ add-then-remove cycles in one pool, median ≤ 60 minutes), else <b>unclassified</b>.
-          Labels describe behaviour only.
-        </p>
+      {/* Wallets */}
+      <section id="wallets" className="space-y-6">
+        <SectionHead eyebrow="Repeat pullers" title="Wallets behind repeated pulls"
+          lead={<>Wallets that pulled half or more of the SOL from 3 or more sampled pools. Each gets one label, from the
+            first rule that matches: <b className="font-medium text-stone-800">deployer</b> (created the token),{" "}
+            <b className="font-medium text-stone-800">router</b> (the removal went through a confirmed aggregator),{" "}
+            <b className="font-medium text-stone-800">lp_bot</b> (3+ add-then-remove cycles in one pool, median ≤ 60 minutes),
+            else <b className="font-medium text-stone-800">unclassified</b>. Labels describe behaviour only.</>} />
         {s.wallets?.length ? (
-          <div className="overflow-x-auto rounded-lg border border-stone-200 bg-white">
-            <table className="w-full text-sm">
-              <thead className="bg-stone-100 text-left text-stone-600">
-                <tr><th className="p-3 font-medium">Wallet</th><th className="p-3 font-medium">Label</th><th className="p-3 font-medium">Pools pulled</th><th className="p-3 font-medium">USD removed</th></tr>
-              </thead>
-              <tbody>
-                {s.wallets.slice(0, 25).map((w: any) => (
-                  <tr key={w.wallet} className="border-t border-stone-100">
-                    <td className="p-3 font-mono"><a className="underline" href={`https://solscan.io/account/${w.wallet}`}>{short(w.wallet)}</a></td>
-                    <td className="p-3" title={w.rule}>{w.label}</td>
-                    <td className="p-3">{int(w.pools_pulled)}</td>
-                    <td className="p-3">{usd(w.pulled_usd)}</td>
+          <div className="card overflow-hidden">
+            <div className="overflow-x-auto">
+              <table className="data-table">
+                <thead>
+                  <tr>
+                    <th>Wallet</th><th>Label</th><th className="text-right">Pools pulled</th><th className="text-right">USD removed</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {s.wallets.slice(0, 25).map((w: any) => (
+                    <tr key={w.wallet}>
+                      <td className="font-mono text-[13px]">
+                        <a className="text-stone-800 underline decoration-stone-300 underline-offset-2 hover:decoration-stone-700"
+                          href={`https://solscan.io/account/${w.wallet}`} target="_blank" rel="noopener noreferrer">{short(w.wallet)}</a>
+                      </td>
+                      <td title={w.rule}>
+                        <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${LABEL_STYLES[w.label] ?? LABEL_STYLES.unclassified}`}>
+                          {w.label}
+                        </span>
+                      </td>
+                      <td className="text-right tabular-nums">{int(w.pools_pulled)}</td>
+                      <td className="text-right tabular-nums">{usd(w.pulled_usd)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         ) : <p className="text-sm text-stone-500">None in this build.</p>}
+        <Attribution extra="wallets read from removal transactions onchain" />
       </section>
 
-      <section className="max-w-3xl space-y-3 text-sm text-stone-700">
-        <h2 className="text-xl font-semibold text-stone-900">Method</h2>
-        <ul className="list-disc space-y-2 pl-5">
-          <li><b>Graduates</b> come from the chain: every pump.fun migration that created a PumpSwap pool, and every
-            Meteora DBC migration into DAMM v2. Each pool is confirmed by recomputing its address from the migration&rsquo;s
-            program rules. Only SOL-quoted graduates are studied.</li>
-          <li><b>Sample:</b> 2 graduates per UTC hour per venue, the lowest SHA-256 of the pool address, so the pick
-            has nothing to do with how a token did.</li>
-          <li><b>Active</b> on a day means at least $500 traded that day. <b>Return</b> compares the last traded price with
-            the close of the first traded hour.</li>
-          <li><b>A pull</b> is one transaction removing at least half of the SOL in the pool, read from the transaction&rsquo;s
-            balances onchain. Separate transactions are never added together.</li>
-          <li>A pool counts toward a day only once it is old enough to have reached it.</li>
-        </ul>
-        <h2 className="pt-4 text-xl font-semibold text-stone-900">Known limits</h2>
-        <ul className="list-disc space-y-2 pl-5">
-          <li>Only cohorts launched at least 30 days before the freeze reach day 30, so day-30 figures rest on fewer graduates.</li>
-          <li>On Meteora, most of the liquidity a migration creates can be withdrawn by its owner; only part of it is locked. Pulls there partly reflect that design.</li>
-          <li>Holder counts come from CoinGecko&rsquo;s holders chart, which is labelled Beta.</li>
-          <li>Token creators are read as the fee payer of the mint&rsquo;s first transaction.</li>
-        </ul>
-        <p className="break-all pt-4 text-xs text-stone-500">
-          Snapshot frozen {s.freeze}. Study hash (SHA-256 of manifest.json): {s.study_hash}
-          {s.memo_signature && <> · <a className="underline" href={`https://solscan.io/tx/${s.memo_signature}`}>written onchain</a></>}
-        </p>
+      {/* Method */}
+      <section id="method" className="space-y-6">
+        <SectionHead eyebrow="Method" title="How it was measured" />
+        <div className="grid gap-4 lg:grid-cols-2">
+          <div className="card p-6">
+            <h3 className="font-semibold text-stone-900">Method</h3>
+            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-stone-700">
+              <Li><b className="font-medium text-stone-900">Graduates</b> come from the chain: every pump.fun migration that created a PumpSwap pool, and every
+                Meteora DBC migration into DAMM v2. Each pool is confirmed by recomputing its address from the migration&rsquo;s
+                program rules. Only SOL-quoted graduates are studied.</Li>
+              <Li><b className="font-medium text-stone-900">Sample:</b> 2 graduates per UTC hour per venue, the lowest SHA-256 of the pool address, so the pick
+                has nothing to do with how a token did.</Li>
+              <Li><b className="font-medium text-stone-900">Active</b> on a day means at least $500 traded that day. <b className="font-medium text-stone-900">Return</b> compares the last traded price with
+                the close of the first traded hour.</Li>
+              <Li><b className="font-medium text-stone-900">A pull</b> is one transaction removing at least half of the SOL in the pool, read from the transaction&rsquo;s
+                balances onchain. Separate transactions are never added together.</Li>
+              <Li>A pool counts toward a day only once it is old enough to have reached it.</Li>
+            </ul>
+          </div>
+          <div className="card p-6">
+            <h3 className="font-semibold text-stone-900">Known limits</h3>
+            <ul className="mt-4 space-y-3 text-sm leading-relaxed text-stone-700">
+              <Li tone="amber">Only cohorts launched at least 30 days before the freeze reach day 30, so day-30 figures rest on fewer graduates.</Li>
+              <Li tone="amber">On Meteora, most of the liquidity a migration creates can be withdrawn by its owner; only part of it is locked. Pulls there partly reflect that design.</Li>
+              <Li tone="amber">Holder counts come from CoinGecko&rsquo;s holders chart, which is labelled Beta.</Li>
+              <Li tone="amber">Token creators are read as the fee payer of the mint&rsquo;s first transaction.</Li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="rounded-xl border border-stone-200 bg-stone-100/70 p-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p className="eyebrow">Study hash · SHA-256 of manifest.json</p>
+              <p className="mt-1.5 font-mono text-xs break-all text-stone-700">{s.study_hash}</p>
+            </div>
+            <div className="text-xs text-stone-500">
+              Snapshot frozen {s.freeze}
+              {s.memo_signature && <> · <a className="link" href={`https://solscan.io/tx/${s.memo_signature}`} target="_blank" rel="noopener noreferrer">written onchain</a></>}
+            </div>
+          </div>
+        </div>
       </section>
     </div>
+  );
+}
+
+function Sub({ children }: { children: ReactNode }) {
+  return <span className="ml-0.5 text-xs font-normal text-stone-500">{children}</span>;
+}
+
+function SectionHead({ eyebrow, title, lead }: { eyebrow: string; title: string; lead?: ReactNode }) {
+  return (
+    <div>
+      <p className="eyebrow">{eyebrow}</p>
+      <h2 className="section-title mt-1">{title}</h2>
+      {lead && <p className="section-lead">{lead}</p>}
+    </div>
+  );
+}
+
+function Meta({ k, v }: { k: string; v: string }) {
+  return (
+    <div className="bg-white px-5 py-4">
+      <dt className="text-xs text-stone-500">{k}</dt>
+      <dd className="mt-1 text-lg font-semibold text-stone-900 tabular-nums">{v}</dd>
+    </div>
+  );
+}
+
+function Mini({ k, v, sub }: { k: string; v: string; sub?: string }) {
+  return (
+    <div>
+      <dt className="text-xs text-stone-500">{k}</dt>
+      <dd className="mt-1 flex items-baseline gap-1.5">
+        <span className="text-2xl font-semibold tracking-tight text-stone-900 tabular-nums">{v}</span>
+        {sub && <span className="text-xs text-stone-500">{sub}</span>}
+      </dd>
+    </div>
+  );
+}
+
+function Tile({ k, v, sub }: { k: string; v: string; sub?: string }) {
+  return (
+    <div className="card p-5">
+      <p className="text-sm text-stone-500">{k}</p>
+      <p className="mt-2 text-3xl font-semibold tracking-tight text-stone-900 tabular-nums">{v}</p>
+      {sub && <p className="mt-1 text-xs text-stone-500">{sub}</p>}
+    </div>
+  );
+}
+
+function ChartCard({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
+  return (
+    <figure className="card p-5 sm:p-6">
+      <figcaption className="mb-4">
+        <h3 className="font-semibold text-stone-900">{title}</h3>
+        {note && <p className="mt-0.5 text-xs text-stone-500">{note}</p>}
+      </figcaption>
+      {children}
+      <Attribution />
+    </figure>
+  );
+}
+
+function Li({ children, tone = "emerald" }: { children: ReactNode; tone?: "emerald" | "amber" }) {
+  return (
+    <li className="flex gap-3">
+      <span className={`mt-2 h-1.5 w-1.5 shrink-0 rounded-full ${tone === "amber" ? "bg-amber-500" : "bg-emerald-600"}`} />
+      <span>{children}</span>
+    </li>
   );
 }

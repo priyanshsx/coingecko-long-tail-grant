@@ -18,27 +18,28 @@ export function ShareLinks({ mint }: { mint: string }) {
   const blink = `https://dial.to/?action=${encodeURIComponent(`solana-action:${origin}/api/actions/token/${mint}`)}`;
 
   return (
-    <div className="flex flex-wrap items-center gap-3 text-sm">
-      <button
-        type="button"
-        onClick={async () => {
-          await navigator.clipboard.writeText(page);
-          setCopied(true);
-          setTimeout(() => setCopied(false), 2000);
-        }}
-        className="rounded-md border border-stone-300 px-3 py-1.5 hover:bg-stone-50"
-      >
-        {copied ? "Link copied" : "Share"}
-      </button>
-      <a
-        href={blink}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="rounded-md bg-emerald-800 px-3 py-1.5 text-white hover:bg-emerald-900"
-      >
-        Stamp this report onchain
-      </a>
-      <span className="text-xs text-stone-500">Opens the Blink; you sign a Memo with the report&apos;s hash.</span>
+    <div className="flex flex-col gap-3 rounded-lg border border-stone-200 bg-stone-50/60 p-4 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p className="text-sm font-medium text-stone-900">Share this card</p>
+        <p className="mt-0.5 text-xs text-stone-500">The Blink lets anyone sign a Memo with this report&apos;s hash.</p>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          onClick={async () => {
+            await navigator.clipboard.writeText(page);
+            setCopied(true);
+            setTimeout(() => setCopied(false), 2000);
+          }}
+          className="btn btn-secondary"
+          aria-live="polite"
+        >
+          {copied ? "✓ Link copied" : "Copy link"}
+        </button>
+        <a href={blink} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          Stamp this report onchain ↗
+        </a>
+      </div>
     </div>
   );
 }

@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { connection } from "next/server";
+import { BackLink, Measuring, Notice } from "@/components/States";
 import { TokenCard } from "@/components/TokenCard";
 import { lookup } from "@/lib/server/lookup";
 import { UpstreamBusy } from "@/lib/server/upstream";
@@ -21,19 +22,20 @@ async function Card({ params }: { params: PageProps<"/token/[mint]">["params"] }
     error = e;
   }
   if (error || !body) {
-    return (
-      <p className="rounded-md bg-amber-50 p-4 text-amber-900">
-        {error instanceof UpstreamBusy ? "The data providers are busy. Try again in a minute." : "The lookup failed. Try again."}
-      </p>
-    );
+    return error instanceof UpstreamBusy
+      ? <Notice title="The data providers are busy.">Try again in a minute.</Notice>
+      : <Notice tone="red" title="The lookup failed.">Try again, or check the address.</Notice>;
   }
   return <TokenCard r={body} />;
 }
 
 export default function TokenPage({ params }: PageProps<"/token/[mint]">) {
   return (
-    <Suspense fallback={<p className="text-stone-500">Measuring this token…</p>}>
-      <Card params={params} />
-    </Suspense>
+    <div className="space-y-6">
+      <BackLink />
+      <Suspense fallback={<Measuring label="Measuring this token against every graduate at the same age…" />}>
+        <Card params={params} />
+      </Suspense>
+    </div>
   );
 }

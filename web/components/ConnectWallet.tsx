@@ -37,20 +37,26 @@ export function ConnectWallet() {
   }
 
   if (wallets.length === 0) {
-    return <p className="text-xs text-stone-500">No Solana wallet detected in this browser. Paste an address instead.</p>;
+    return (
+      <p className="text-sm text-stone-500">
+        <span className="font-medium text-stone-700">Or connect a wallet.</span> None detected in this browser, so paste an
+        address instead.
+      </p>
+    );
   }
   return (
-    <div className="flex flex-wrap items-center gap-2 text-sm">
-      <span className="text-stone-500">Or connect:</span>
-      {wallets.map((w) => (
-        <button key={w.name} onClick={() => connect(w)}
-          className="flex items-center gap-2 rounded-md border border-stone-300 bg-white px-3 py-1.5 hover:border-emerald-700">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={w.icon} alt="" width={16} height={16} />
-          {w.name}
-        </button>
-      ))}
-      {message && <span className="text-red-700">{message}</span>}
+    <div className="space-y-2.5 text-sm">
+      <p className="font-medium text-stone-700">Or connect a wallet</p>
+      <div className="flex flex-wrap items-center gap-2">
+        {wallets.map((w) => (
+          <button key={w.name} type="button" onClick={() => connect(w)} className="btn btn-secondary px-3 py-1.5">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={w.icon} alt="" width={16} height={16} className="rounded-sm" />
+            {w.name}
+          </button>
+        ))}
+      </div>
+      {message && <p role="alert" className="text-red-700">{message}</p>}
     </div>
   );
 }
