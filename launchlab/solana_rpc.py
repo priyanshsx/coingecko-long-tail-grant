@@ -50,6 +50,7 @@ class SolanaRPC:
         self.use_cache = use_cache
         self.calls = 0
         self.cache_hits = 0
+        self.timeouts = 0
         self._last = 0.0
         self._lock = threading.Lock()
         RPC_CACHE_DIR.mkdir(parents=True, exist_ok=True)
@@ -72,11 +73,13 @@ class SolanaRPC:
             self._pace()
             self.calls += 1
             try:
-                r = self.session.post(self.url, timeout=60, json={
+                # Short timeouts and a new connection each time (see coingecko.py)
+                r = requests.post(self.url, timeout=(5, 20), json={
                     "jsonrpc": "2.0", "id": 1, "method": method, "params": params})
             except requests.RequestException as e:
                 last = str(e)[:200]
-                time.sleep(2 * (attempt + 1))
+                self.timeouts += 1
+                time.sleep(0.5 * (attempt + 1))
                 continue
 
             if r.status_code == 429 or r.status_code >= 500:

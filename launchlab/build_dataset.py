@@ -30,7 +30,7 @@ import argparse
 import hashlib
 import json
 from collections import defaultdict
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
 import pandas as pd
@@ -215,21 +215,27 @@ def sha256(path):
 def measure_all(cg, rpc, records, now, label, workers=4):
     rows, ages, removals = [], [], []
 
-    def one(r):
-        return measure_pool(cg, rpc, r, now)
-
+    # Progress is reported as pools finish, so one slow pool does not hide
+    # the others; outputs are sorted afterwards
     with ThreadPoolExecutor(workers) as pool:
-        for i, (row, a, rem) in enumerate(pool.map(one, records), 1):
+        futures = [pool.submit(measure_pool, cg, rpc, r, now) for r in records]
+        for i, f in enumerate(as_completed(futures), 1):
+            row, a, rem = f.result()
             rows.append(row)
             ages += [{"pool": row["pool"], "venue": row["venue"], **x} for x in a]
             removals += rem
             if i % 100 == 0 or i == len(records):
                 print(f"  {label}: {i}/{len(records)} pools, CoinGecko {cg.calls} calls "
-                      f"({cg.cache_hits} cached), RPC {rpc.calls} calls ({rpc.cache_hits} cached)", flush=True)
+                      f"({cg.cache_hits} cached, {cg.timeouts} timeouts), RPC {rpc.calls} calls "
+                      f"({rpc.cache_hits} cached, {rpc.timeouts} timeouts)", flush=True)
     return rows, ages, removals
 #--------------------------------------------------------------#
 
 def main():
+    # `kill -USR1 <pid>` prints every thread's stack, for diagnosing a stalled run
+    import faulthandler, signal
+    faulthandler.register(signal.SIGUSR1, all_threads=True)
+
     parser = argparse.ArgumentParser(description="Build the Launch Lab dataset.")
     parser.add_argument("--limit", type=int, help="pools per venue-day, for a quick check")
     parser.add_argument("--as-of", help="measure as of this UTC time (default: now, capped at the freeze)")
