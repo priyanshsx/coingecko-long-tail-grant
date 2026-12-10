@@ -45,7 +45,7 @@ from discover import parse_ts
 from inspector import candles_to_frame, inspect
 from metrics import (price_metrics, liquidity_metrics, holder_metrics,
                      age_figures, candle_list, holder_list)
-from pulls import removal_shares, pull_metrics
+from pulls import in_horizon, removal_shares, pull_metrics
 from verify import is_pumpswap_graduate
 from graduates import address_hash, write_counts
 #--------------------------------------------------------------#
@@ -121,6 +121,7 @@ def measure_pool(cg, rpc, record, now):
     row.update(holder_metrics(holders, created))
 
     _, events = cg.liquidity_events(record["pool"])
+    events = in_horizon(events, created)
     row.update(liquidity_metrics(events, created, now))
     removals = []
     if events is not None:

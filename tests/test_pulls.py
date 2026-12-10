@@ -64,3 +64,20 @@ def test_no_removals():
     m = pull_metrics([], "2026-12-01T00:00:00Z", "2026-12-03T00:00:00Z")
     assert m["removals_any"] == 0 and not m["pull_50"] and m["max_pull_share"] is None
     assert m["pulled_within_24h"] is False
+
+
+def test_in_horizon_keeps_only_the_first_30_days():
+    from datetime import datetime, timezone
+    from pulls import in_horizon
+    created = datetime(2026, 11, 9, 12, 0, tzinfo=timezone.utc)
+    ev = lambda ts: {"attributes": {"kind": "remove", "block_timestamp": ts}}
+    events = [ev("2026-11-09T12:05:00Z"),      # minutes after graduating
+              ev("2026-12-09T11:59:59Z"),      # last second of day 30
+              ev("2026-12-09T12:00:00Z"),      # day 30 ends: outside
+              ev("2026-12-09T20:06:09Z"),      # the 2026-12-09 dust sweep
+              ev(None)]                        # no time: dropped
+    kept = in_horizon(events, created)
+    assert [e["attributes"]["block_timestamp"] for e in kept] == [
+        "2026-11-09T12:05:00Z", "2026-12-09T11:59:59Z"]
+    assert in_horizon(None, created) is None
+    assert in_horizon([], created) == []

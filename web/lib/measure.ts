@@ -1,7 +1,7 @@
 // TypeScript port of the study's measurement (ADR 0008):
 //   launchlab/inspector.py   -> candlesFromResponse, inspect
 //   launchlab/metrics.py     -> ageFigures, holdersFromResponse
-//   launchlab/pulls.py       -> pullShare, pullMetrics
+//   launchlab/pulls.py       -> inHorizon, pullShare, pullMetrics
 // The parity test (tests/parity.test.ts) checks these against the
 // Python outputs to 6 decimals. Change both sides in the same PR.
 
@@ -126,6 +126,17 @@ export function ageFigures(candles: Candle[], holders: [number, number][], creat
 // ---- Pulls (pulls.py) ----------------------------------------------------
 
 type TokenBalance = { accountIndex: number; mint: string; uiTokenAmount: { amount: string } };
+
+// Liquidity events from graduation up to (not including) day HORIZON_DAYS;
+// events without a time are dropped (pulls.py in_horizon)
+export function inHorizon<T>(events: T[], createdS: number): T[] {
+  const end = createdS + HORIZON_DAYS * DAY_S;
+  return events.filter((e) => {
+    const r = ((e as { attributes?: unknown }).attributes ?? e) as { block_timestamp?: string | null };
+    const t = Date.parse(r.block_timestamp ?? "") / 1000;
+    return Number.isFinite(t) && t < end;
+  });
+}
 
 export function pullShare(tx: any, vault: string): { share: number | null; reason: string | null } {
   if (!tx) return { share: null, reason: "tx_not_found" };

@@ -34,6 +34,12 @@ Events cover Solana PumpSwap and Meteora DAMM v2 only, from May 2026 onward. An 
 
 A pool only counts toward a window once it is old enough to have lived through it, as in the existing `metrics.py`.
 
+**Horizon (decided 2026-12-10):** only liquidity events in the pool's first 30 days count, from graduation up to (not including) day 30. This applies to every removal and pull figure, to `removals.csv`, and to the events behind the wallet labels. Events with no time are dropped. It is `pulls.in_horizon` in Python and `inHorizon` in `web/lib/measure.ts`.
+
+Why: the study follows each graduate for up to 30 days, and every other figure stops there, so removals should too.
+
+**Dust sweep, 2026-12-09 (open question).** At about 20:05 UTC, 26 wallets removed about $1 each from 48 sampled PumpSwap graduates aged 3.7 to 29.4 days, all within 3 minutes. Every one of those removals took 0% of the pool's SOL. Most are inside the horizon, so the horizon doesn't remove them, and PumpSwap "any removal" goes from 0.7% to 4.0%. The pull figures (25/50/90%) are unchanged.
+
 ## Unverified
 
 - ~~How to identify the pool's SOL account.~~ **Confirmed on 6 PumpSwap and 6 DAMM v2 removals (2026-12-09, `tests/fixtures/removal_vaults.json`):**

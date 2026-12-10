@@ -76,7 +76,7 @@ Pools are always looked up **by address**. Graduates are never found through lis
 | Pull share | SOL removed from the pool in one transaction ÷ SOL in the pool just before it, read onchain |
 | Pull | A pull share of at least 50% (25% and 90% also reported). Separate transactions are never added together |
 
-A pool counts toward a day only once it is old enough to have reached it.
+A pool counts toward a day only once it is old enough to have reached it. Removals and pulls count only in a pool's first 30 days, like every other figure.
 
 **Comparison.** A token is compared on its last complete day with sampled graduates of the same venue at the same age, widened to ±1, ±2, ±3 days until there are at least 30. Percentiles use the mid-rank (half the ties count). The base rate is the share inactive on day 15 / day 30 among graduates in the token's volume level (quintiles, terciles, or none, each needing 30).
 

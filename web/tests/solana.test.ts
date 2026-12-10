@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { WSOL } from "../lib/constants";
 import { dammV2CandidatePools, dammV2Pool, isAddress, pumpswapExpectedPool, solVault } from "../lib/solana";
-import { pullShare } from "../lib/measure";
+import { inHorizon, pullShare } from "../lib/measure";
 
 const fx = (n: string) => JSON.parse(readFileSync(join(__dirname, "../../tests/fixtures", n), "utf8"));
 type Obj = Record<string, any>;
@@ -56,5 +56,18 @@ describe("input validation", () => {
   it("rejects junk", () => {
     expect(isAddress("hello")).toBe(false);
     expect(isAddress("0OIl" + WSOL.slice(4))).toBe(false);
+  });
+});
+
+describe("30-day horizon (same cases as tests/test_pulls.py)", () => {
+  it("keeps events from graduation up to, not including, day 30", () => {
+    const created = Date.parse("2026-11-09T12:00:00Z") / 1000;
+    const ev = (ts: string | null) => ({ attributes: { kind: "remove", block_timestamp: ts } });
+    const kept = inHorizon([
+      ev("2026-11-09T12:05:00Z"), ev("2026-12-09T11:59:59Z"), ev("2026-12-09T12:00:00Z"),
+      ev("2026-12-09T20:06:09Z"), ev(null),
+    ], created);
+    expect(kept.map((e) => e.attributes.block_timestamp)).toEqual(["2026-11-09T12:05:00Z", "2026-12-09T11:59:59Z"]);
+    expect(inHorizon([], created)).toEqual([]);
   });
 });

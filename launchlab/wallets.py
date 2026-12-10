@@ -24,6 +24,7 @@ import pandas as pd
 from config import (REFERENCE_DIR, REPEAT_PULL_MIN_POOLS, PULL_SHARE, PUMP_PROGRAM,
                     PUMPSWAP_PROGRAM, DAMM_V2_PROGRAM)
 from discover import parse_ts
+from pulls import in_horizon
 #--------------------------------------------------------------#
 
 LP_BOT_MIN_CYCLES = 3
@@ -135,6 +136,7 @@ def label_wallets(rpc, cg, pools, removals):
 
     routers = load_routers()
     mint_of = dict(zip(pools["pool"], pools["base_token"]))
+    created_of = {p: parse_ts(c) for p, c in zip(pools["pool"], pools["created_at"])}
     rows, seen_programs = [], Counter()
 
     for wallet in repeat:
@@ -147,6 +149,7 @@ def label_wallets(rpc, cg, pools, removals):
         events_by_pool = {}
         for p in pool_ids:
             _, ev = cg.liquidity_events(p)
+            ev = in_horizon(ev, created_of[p]) if p in created_of else ev
             events_by_pool[p] = [e.get("attributes", e) for e in ev or []]
 
         lab, rule = label(wallet, mine, creators, tx_programs, routers, events_by_pool)

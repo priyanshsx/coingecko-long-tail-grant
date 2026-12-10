@@ -145,7 +145,7 @@ export default function StudyPage() {
             the close of the first traded hour.</li>
           <li><b>A pull</b> is one transaction removing at least half of the SOL in the pool, read from the transaction&rsquo;s
             balances onchain. Separate transactions are never added together.</li>
-          <li>A pool counts toward a day only once it is old enough to have reached it.</li>
+          <li>A pool counts toward a day only once it is old enough to have reached it. Removals and pulls count only in a pool&apos;s first 30 days.</li>
         </ul>
         <h2 className="pt-4 text-xl font-semibold text-stone-900">Known limits</h2>
         <ul className="list-disc space-y-2 pl-5">
