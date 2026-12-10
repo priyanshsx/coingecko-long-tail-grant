@@ -64,3 +64,30 @@ def test_no_removals():
     m = pull_metrics([], "2026-12-01T00:00:00Z", "2026-12-03T00:00:00Z")
     assert m["removals_any"] == 0 and not m["pull_50"] and m["max_pull_share"] is None
     assert m["pulled_within_24h"] is False
+
+
+def test_in_horizon_keeps_only_the_first_30_days():
+    from datetime import datetime, timezone
+    from pulls import in_horizon
+    created = datetime(2026, 11, 9, 12, 0, tzinfo=timezone.utc)
+    ev = lambda ts: {"attributes": {"kind": "remove", "block_timestamp": ts}}
+    events = [ev("2026-11-09T12:05:00Z"),      # minutes after graduating
+              ev("2026-12-09T11:59:59Z"),      # last second of day 30
+              ev("2026-12-09T12:00:00Z"),      # day 30 ends: outside
+              ev("2026-12-09T20:06:09Z"),      # the 2026-12-09 dust sweep
+              ev(None)]                        # no time: dropped
+    kept = in_horizon(events, created)
+    assert [e["attributes"]["block_timestamp"] for e in kept] == [
+        "2026-11-09T12:05:00Z", "2026-12-09T11:59:59Z"]
+    assert in_horizon(None, created) is None
+    assert in_horizon([], created) == []
+
+
+def test_any_removal_ignores_dust_but_not_unknown_shares():
+    created, now = "2026-12-01T00:00:00Z", "2026-12-03T00:00:00Z"
+    # The 2026-12-09 sweep: shares of 0. Below 1% never counts; exactly 1% does.
+    m = pull_metrics([s(10, 0.0), s(20, 0.0099)], created, now)
+    assert m["removals_any"] == 2 and m["removals_material"] == 0
+    m = pull_metrics([s(10, 0.0), s(20, 0.01), s(30, None)], created, now)
+    assert m["removals_any"] == 3 and m["removals_material"] == 2
+    assert pull_metrics([], created, now)["removals_material"] == 0
