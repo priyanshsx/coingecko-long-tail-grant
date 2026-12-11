@@ -31,7 +31,7 @@ VENUES = {
     },
     "meteora-damm-v2": {
         "display": "Meteora DAMM v2",
-        "source": "Meteora launchpad graduates and direct launches",
+        "source": "Meteora launchpad (DBC) graduates",
     },
 }
 #--------------------------------------------------------------#
