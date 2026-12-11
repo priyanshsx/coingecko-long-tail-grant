@@ -37,14 +37,21 @@ type Liquidity = {
   liquidity_tracked: number; share_any_removal: number | null; share_pull_25: number | null;
   share_pull_50: number | null; share_pull_90: number | null; share_pulled_within_1h: number | null;
   share_pulled_within_24h: number | null; median_first_pull_min: number | null;
+  share_pull_50_split_only?: number | null;
 };
-type LiqRow = [string, (x: Liquidity) => ReactNode];
+type LiqRow = [ReactNode, (x: Liquidity) => ReactNode];
+
+const SPLIT = "One wallet's removals, two or more transactions within an hour, that together took at least half " +
+  "of the pool's SOL, while no single transaction did. Each share is of the SOL left just before it, so 30% and " +
+  "then 30% make 51%. Shown so a pull split into smaller transactions is not missed; it is not counted as a pull.";
 const liquidityRows = (verb: "Pulled" | "Withdrawn"): LiqRow[] => [
   ["Any removal (≥ 1% of the pool's SOL)", (x) => <>{pctSmall(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>],
   [`${verb} ≥ 25% in one transaction`, (x) => pctSmall(x.share_pull_25)],
   [`${verb} ≥ 50% in one transaction${verb === "Pulled" ? " (a pull)" : ""}`, (x) => <span className="font-semibold">{pctSmall(x.share_pull_50)}</span>],
   [`${verb} ≥ 90% in one transaction`, (x) => pctSmall(x.share_pull_90)],
   [`${verb} ≥ 50% within 1 hour / 24 hours`, (x) => `${pctSmall(x.share_pulled_within_1h)} / ${pctSmall(x.share_pulled_within_24h)}`],
+  [<>{verb} ≥ 50% only across several transactions by one wallet within 1 hour <Info label="What this means">{SPLIT}</Info></>,
+    (x) => x.share_pull_50_split_only === undefined ? "—" : pctSmall(x.share_pull_50_split_only)],
   ["Median minutes from graduating to the first ≥ 50% removal", (x) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0)],
 ];
 
@@ -252,7 +259,8 @@ export default function StudyPage() {
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Tile k="Pools measured" v={int(young.pools)} />
             <Tile k="Active on day 1" v={pct(young.share_active_d1)} sub={`of ${int(young.eligible_d1)}`} />
-            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)} sub={`any removal (≥ 1%) ${pct(young.share_any_removal)}`} />
+            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)}
+              sub={`any removal (≥ 1%) ${pct(young.share_any_removal)}${young.share_pull_50_split_only != null ? `; split only ${pctSmall(young.share_pull_50_split_only)}` : ""}`} />
             <Tile k="Pulled within 1h / 24h" v={`${pct(young.share_pulled_within_1h)} / ${pct(young.share_pulled_within_24h)}`} />
           </div>
         ) : <p className="text-sm text-zinc-500">Not measured in this build.</p>}
@@ -369,8 +377,8 @@ function LiquidityBlock({ title, lead, x, rows }: { title: string; lead: ReactNo
         <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">{lead}</p>
       </div>
       <dl className="divide-y divide-white/5 border-t border-white/5">
-        {rows.map(([label, f]) => (
-          <div key={label} className="flex items-baseline justify-between gap-6 px-5 py-3 text-sm sm:px-6">
+        {rows.map(([label, f], i) => (
+          <div key={i} className="flex items-baseline justify-between gap-6 px-5 py-3 text-sm sm:px-6">
             <dt className="text-zinc-300">{label}</dt>
             <dd className="text-right font-medium whitespace-nowrap text-white tabular-nums">{f(x)}</dd>
           </div>

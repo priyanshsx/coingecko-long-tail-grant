@@ -32,6 +32,9 @@ Events cover Solana PumpSwap and Meteora DAMM v2 only, from May 2026 onward. An 
 | `first_pull_wallet` | `tx_from_address` of that pull |
 | `max_pull_share` | Largest single-transaction share |
 | `pull_shares_unknown` | Removals with `pull_share = null` |
+| `max_split_share` | Largest compounded share, `1 − Π(1 − s)`, of one wallet's 2+ removals within 60 minutes (ADR 0012) |
+| `pull_50_split` | `max_split_share` ≥ 50% |
+| `pull_50_split_only` | `pull_50_split` and not `pull_50`: a pull split into smaller transactions |
 
 A pool only counts toward a window once it is old enough to have lived through it, as in the existing `metrics.py`.
 

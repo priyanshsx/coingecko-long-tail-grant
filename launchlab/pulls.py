@@ -6,7 +6,9 @@
 #                 - SOL after) / SOL before
 #
 # A pull is a share of at least PULL_SHARE (0.50); 0.25 and 0.90 are
-# also reported. Each transaction stands on its own.
+# also reported. Each transaction stands on its own; split pulls (one
+# wallet, several transactions within an hour, ADR 0012) are reported
+# beside them and never change what counts as a pull.
 #
 # The pool's SOL vault (confirmed on real removals, 2026-12-09,
 # tests/fixtures/removal_vaults.json):
@@ -22,7 +24,7 @@ from solders.pubkey import Pubkey
 from datetime import timedelta
 
 from config import (WSOL, DAMM_V2_PROGRAM, PULL_SHARE, PULL_SHARE_SENSITIVITY,
-                    PULL_WINDOWS_MIN, HORIZON_DAYS, ANY_REMOVAL_MIN_SHARE)
+                    PULL_WINDOWS_MIN, HORIZON_DAYS, ANY_REMOVAL_MIN_SHARE, SPLIT_WINDOW_MIN)
 from discover import parse_ts
 #--------------------------------------------------------------#
 
@@ -120,6 +122,39 @@ def removal_shares(rpc, venue, pool, events):
     return out
 #--------------------------------------------------------------#
 
+# Split pulls (ADR 0012). For each wallet, its removals within
+# SPLIT_WINDOW_MIN of one of them, compounded:
+#
+#   combined share = 1 - (1 - s1) x (1 - s2) x ...
+#
+# each s being that transaction's share of the SOL just before it, so this
+# is the share of the pool's SOL they took together had nothing else
+# changed the pool in between. Needs two or more transactions with a known
+# share; None when no wallet has them.
+def max_split_share(shares, window_min=SPLIT_WINDOW_MIN):
+    by_wallet = {}
+    for s in shares:
+        t = parse_ts(s["block_timestamp"]) if s.get("block_timestamp") else None
+        if s["pull_share"] is None or not s.get("wallet") or t is None:
+            continue
+        by_wallet.setdefault(s["wallet"], []).append((t, s["pull_share"]))
+
+    window = timedelta(minutes=window_min)
+    best = None
+    for rows in by_wallet.values():
+        rows.sort(key=lambda r: r[0])
+        for i, (start, _) in enumerate(rows):
+            kept, n = 1.0, 0
+            for t, share in rows[i:]:
+                if t - start > window:
+                    break
+                kept *= 1 - share
+                n += 1
+                if n >= 2:
+                    best = max(best if best is not None else 0.0, 1 - kept)
+    return best
+#--------------------------------------------------------------#
+
 def _key(threshold):
     return f"pull_{int(round(threshold * 100))}"
 
@@ -141,6 +176,12 @@ def pull_metrics(shares, created, now):
     }
     for t in PULL_SHARE_SENSITIVITY:
         out[_key(t)] = any(s["pull_share"] >= t for s in known)
+
+    # Split pulls sit beside pulls; split-only is the loophole ADR 0012 shows
+    split = max_split_share(shares)
+    out["max_split_share"] = split
+    out["pull_50_split"] = split is not None and split >= PULL_SHARE
+    out["pull_50_split_only"] = out["pull_50_split"] and not out[_key(PULL_SHARE)]
 
     pulls = sorted((s for s in known if s["pull_share"] >= PULL_SHARE),
                    key=lambda s: s["block_timestamp"] or "")

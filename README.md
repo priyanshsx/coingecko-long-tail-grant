@@ -84,6 +84,7 @@ Pools are always looked up **by address**. Graduates are never found through lis
 | Max loss | Lowest close so far vs launch price |
 | Pull share | SOL removed from the pool in one transaction ÷ SOL in the pool just before it, read onchain |
 | Pull | A pull share of at least 50% (25% and 90% also reported). Separate transactions are never added together |
+| Split pull | One wallet's 2+ removals within an hour that together take at least 50% of the SOL, compounded. Reported beside pulls so a split pull shows; never counted as a pull |
 | Any removal | A removal of at least 1% of the pool's SOL (dust is ignored; every removal is still in `removals.csv`) |
 
 A pool counts toward a day only once it is old enough to have reached it. Removals and pulls count only in a pool's first 30 days, like every other figure.

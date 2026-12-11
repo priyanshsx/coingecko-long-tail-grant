@@ -91,3 +91,37 @@ def test_any_removal_ignores_dust_but_not_unknown_shares():
     m = pull_metrics([s(10, 0.0), s(20, 0.01), s(30, None)], created, now)
     assert m["removals_any"] == 3 and m["removals_material"] == 2
     assert pull_metrics([], created, now)["removals_material"] == 0
+
+
+# Split pulls (ADR 0012): one wallet, several transactions within an hour
+def test_split_pull_compounds_one_wallets_removals():
+    from pulls import max_split_share
+    # 30% then 30% of what is left: 1 - 0.7 * 0.7 = 51%
+    assert max_split_share([s(0, 0.3), s(20, 0.3)]) == pytest.approx(0.51)
+    m = pull_metrics([s(0, 0.3), s(20, 0.3)], "2026-12-01T00:00:00Z", "2026-12-03T00:00:00Z")
+    assert not m["pull_50"] and m["pull_50_split"] and m["pull_50_split_only"]
+    assert m["max_split_share"] == pytest.approx(0.51)
+
+
+def test_split_pull_needs_one_wallet_and_one_hour():
+    from pulls import max_split_share
+    assert max_split_share([s(0, 0.3), s(20, 0.3, "Other")]) is None        # two wallets
+    assert max_split_share([s(0, 0.3), s(61, 0.3)]) is None                 # 61 minutes apart
+    assert max_split_share([s(0, 0.3), s(60, 0.3)]) == pytest.approx(0.51)  # exactly an hour counts
+    assert max_split_share([s(0, 0.4)]) is None                             # one transaction is not a split
+    assert max_split_share([s(0, 0.3), s(20, None)]) is None                # unknown shares are left out
+
+
+def test_split_pull_takes_the_best_window():
+    from pulls import max_split_share
+    # From 0 min the 90-minute removal is out of reach (1 - 0.9*0.8*0.8 = 42%);
+    # from 30 min it is exactly an hour away (1 - 0.8*0.8*0.4 = 74%), the best
+    got = max_split_share([s(0, 0.1), s(30, 0.2), s(50, 0.2), s(90, 0.6)])
+    assert got == pytest.approx(1 - 0.8 * 0.8 * 0.4)
+    m = pull_metrics([s(0, 0.1), s(30, 0.2), s(50, 0.2), s(90, 0.6)], "2026-12-01T00:00:00Z", "2026-12-03T00:00:00Z")
+    assert m["pull_50"] and m["pull_50_split"] and not m["pull_50_split_only"]
+
+
+def test_no_split_without_removals():
+    m = pull_metrics([], "2026-12-01T00:00:00Z", "2026-12-03T00:00:00Z")
+    assert m["max_split_share"] is None and not m["pull_50_split"] and not m["pull_50_split_only"]

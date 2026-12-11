@@ -19,6 +19,7 @@ To change a decision, write a new ADR that supersedes the old one. Changes to de
 | [0009](adr/0009-helius-rpc.md) | Helius Free as the RPC provider |
 | [0010](adr/0010-scope-and-cut-order.md) | Build order, and what gets dropped first |
 | [0011](adr/0011-non-graduate-group.md) | Non-graduate PumpSwap pools as their own group (day 1 and pull windows only) |
+| [0012](adr/0012-split-pulls.md) | Report split pulls (one wallet, several transactions within an hour) beside pulls |
 
 ## Specs (`spec/`)
 

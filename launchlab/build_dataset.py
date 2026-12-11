@@ -176,6 +176,9 @@ def summarise(group):
         out[f"share_pull_{int(t * 100)}"] = share(col(tracked, f"pull_{int(t * 100)}"))
     for label in PULL_WINDOWS_MIN:
         out[f"share_pulled_within_{label}"] = share(col(tracked, f"pulled_within_{label}"))
+    # Split pulls (ADR 0012): one wallet, >= 50% across several transactions within an hour
+    out["share_pull_50_split"] = share(col(tracked, "pull_50_split"))
+    out["share_pull_50_split_only"] = share(col(tracked, "pull_50_split_only"))
     out["median_first_pull_min"] = median(col(tracked, "first_pull_min", float))
     out["removals_measured"] = int(pd.to_numeric(col(tracked, "removals_any", float)).sum()) if len(tracked) else 0
     out["removals_share_unknown"] = int(pd.to_numeric(col(tracked, "pull_shares_unknown", float)).sum()) if len(tracked) else 0
@@ -195,7 +198,7 @@ def summarise_young(group):
             "median_return_d1", "share_active_d1_by_threshold", "share_any_removal",
             "share_pull_25", "share_pull_50", "share_pull_90",
             "share_pulled_within_1h", "share_pulled_within_24h", "median_first_pull_min",
-            "removals_measured", "removals_share_unknown", "median_holders_d1"]
+            "share_pull_50_split", "share_pull_50_split_only", "removals_measured", "removals_share_unknown", "median_holders_d1"]
     return {"label": YOUNG_LABEL, **{k: s.get(k) for k in keep}}
 #--------------------------------------------------------------#
 

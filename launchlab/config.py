@@ -85,6 +85,9 @@ GRADUATES_PER_HOUR = 2
 PULL_SHARE = 0.50
 PULL_SHARE_SENSITIVITY = [0.25, 0.50, 0.90]
 ANY_REMOVAL_MIN_SHARE = 0.01   # "any removal" ignores dust (decided 2026-12-10, spec 03)
+# Split pulls (ADR 0012): one wallet's removals within this many minutes,
+# reported next to pulls so splitting one into smaller transactions shows
+SPLIT_WINDOW_MIN = 60
 REPEAT_PULL_MIN_POOLS = 3
 FREEZE_UTC = "2026-12-14T00:00:00Z"
 #--------------------------------------------------------------#
