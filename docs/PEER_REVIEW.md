@@ -275,18 +275,18 @@ Add one row per comment. Severity: **blocker** (must fix before the freeze or su
 
 | # | Area / file | Comment | Severity | Status |
 |---|---|---|---|---|
-| 1 | Token card | No plain-English summary. Add one verdict sentence at the top; reword every row in trader language; percentiles as "more than X% of tokens its age"; "Max loss +0.0%" reads as an error | blocker | open |
-| 2 | Everywhere | "Graduate" is never explained. Define it in the hero and add an ⓘ wherever it first appears on a page. Card says "since launch", study says "graduated": use one term | blocker | open |
-| 3 | Study, Liquidity pulls | Meteora's 98% "pulled" is largely by design (owner can withdraw at migration). Present it as "liquidity withdrawn after migration" in its own section; compare venues on trading and returns only | blocker | open |
-| 4 | Study, Liquidity pulls | Section is hard to follow. Add a one-line definition of a pull and an ⓘ on each row | should | open |
-| 5 | Study, all tables and charts | Add ⓘ tooltips explaining each figure in plain words | should | open |
-| 6 | Study charts | Day-30 lines rest on 14/13 tokens but are drawn at full strength. Fade or stop lines when fewer than 30 tokens remain | should | open |
-| 7 | Repeat pullers table | Includes cleanup bots (28 pools for $0.145). Set a minimum USD removed or show USD per pull; sort by USD | should | open |
-| 8 | Repeat pullers table | "Deployer" label depends on the unverified fee-payer rule (decision 6). Verify on known tokens or label "likely deployer" | should | open |
-| 9 | Home hero | "Follows every token that graduated" overclaims: every graduation is read, 2,880 are followed | should | open |
-| 10 | Header, study hash panel | Shows "frozen 2026-12-14" before the freeze. Show "freezes 14 Dec" until then | should | open |
-| 11 | Pools that did not graduate | Rests on 98 pools (39 for day 1). Put the sample size in the heading | nit | open |
-| 12 | API routes | A missing API key returns "busy, try again"; should say the server is missing a key | should | open |
+| 1 | Token card | No plain-English summary. Add one verdict sentence at the top; reword every row in trader language; percentiles as "more than X% of tokens its age"; "Max loss +0.0%" reads as an error | blocker | done (#11) |
+| 2 | Everywhere | "Graduate" is never explained. Define it in the hero and add an ⓘ wherever it first appears on a page. Card says "since launch", study says "graduated": use one term | blocker | done (#13) |
+| 3 | Study, Liquidity pulls | Meteora's 98% "pulled" is largely by design (owner can withdraw at migration). Present it as "liquidity withdrawn after migration" in its own section; compare venues on trading and returns only | blocker | done (#14) |
+| 4 | Study, Liquidity pulls | Section is hard to follow. Add a one-line definition of a pull and an ⓘ on each row | should | done (#16) |
+| 5 | Study, all tables and charts | Add ⓘ tooltips explaining each figure in plain words | should | done (#16) |
+| 6 | Study charts | Day-30 lines rest on 14/13 tokens but are drawn at full strength. Fade or stop lines when fewer than 30 tokens remain | should | done (#18); nothing fades yet: every point has ≥ 60 graduates |
+| 7 | Repeat pullers table | Includes cleanup bots (28 pools for $0.145). Set a minimum USD removed or show USD per pull; sort by USD | should | done (#17): wallets under $100 hidden, sorted by USD |
+| 8 | Repeat pullers table | "Deployer" label depends on the unverified fee-payer rule (decision 6). Verify on known tokens or label "likely deployer" | should | done (#17): labelled "likely deployer"; rule not yet checked on known tokens |
+| 9 | Home hero | "Follows every token that graduated" overclaims: every graduation is read, 2,880 are followed | should | done (#13) |
+| 10 | Header, study hash panel | Shows "frozen 2026-12-14" before the freeze. Show "freezes 14 Dec" until then | should | done (#19) |
+| 11 | Pools that did not graduate | Rests on 98 pools (39 for day 1). Put the sample size in the heading | nit | done (#19) |
+| 12 | API routes | A missing API key returns "busy, try again"; should say the server is missing a key | should | done (#9) |
 
 ### Decisions: agree or change?
 
@@ -304,7 +304,16 @@ Add one row per comment. Severity: **blocker** (must fix before the freeze or su
 
 Filled in after the review. Each item becomes a PR.
 
-- [ ] …
+- [x] Comment 1: plain-English token card (#11)
+- [x] Comments 2, 9: define "graduate", stop overclaiming coverage (#13)
+- [x] Comment 3, decision 7: Meteora withdrawals in their own section, no pull comparison with PumpSwap (#14)
+- [x] Decision 2: split pulls reported beside pulls (#15, ADR 0012). ADR 0012 is still **Proposed**: needs Priyansh's review
+- [x] Comments 4, 5: ⓘ tooltips on the study page (#16)
+- [x] Comments 7, 8, decision 6 label: repeat wallets per venue, by USD, "likely deployer" (#17)
+- [x] Comment 6: faded curves below 30 graduates (#18)
+- [x] Comments 10, 11: "freezes 14 Dec" wording, non-graduate sample size (#19)
+- [x] Comment 12: missing-key error (#9)
+- [ ] Decision 6: check the creator rule (fee payer of the mint's first transaction) on ~10 known tokens before the freeze; until then the label stays "likely deployer"
 
 ### Sign-off
 
