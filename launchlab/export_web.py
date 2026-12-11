@@ -17,7 +17,7 @@ import json
 
 import pandas as pd
 
-from config import ROOT, OUTPUT_DIR, VENUES, DECIMALS, HORIZON_DAYS
+from config import ROOT, OUTPUT_DIR, VENUES, DECIMALS, HORIZON_DAYS, PULL_SHARE
 #--------------------------------------------------------------#
 
 WEB_DATA = ROOT / "web" / "data"
@@ -83,6 +83,23 @@ def records(df, cols):
     return clean(df[cols].astype(object).where(df[cols].notna(), None).to_dict("records"))
 
 
+# For each repeat-pull wallet, how many graduate pools it took >= 50% from on
+# each venue, with the same selection as wallets.label_wallets. The study
+# page shows Meteora withdrawals apart from PumpSwap pulls (peer review
+# item 3), so it needs the venue, which wallets.csv does not carry.
+def wallet_venues(wallets, removals):
+    if wallets.empty or removals.empty:
+        return wallets
+    graduates = removals[removals["group"].isna()] if "group" in removals else removals
+    pulls = graduates[pd.to_numeric(graduates["pull_share"], errors="coerce") >= PULL_SHARE]
+    counts = pulls.groupby(["wallet", "venue"])["pool"].nunique().unstack(fill_value=0)
+    out = wallets.copy()
+    out["pools_by_venue"] = [
+        {v: int(counts.at[w, v]) for v in counts.columns if w in counts.index and counts.at[w, v]}
+        for w in out["wallet"]]
+    return out
+
+
 def study(summary, pools, ages, wallets, counts, sha):
     # Median of each figure at each age, per venue, for the study charts
     curves = {}
@@ -106,7 +123,7 @@ def study(summary, pools, ages, wallets, counts, sha):
                                                "sol_graduates", "excluded_non_sol", "failed_check", "sampled"]),
         "curves": curves,
         "non_graduates": summary["non_graduates"],
-        "wallets": records(wallets, ["wallet", "label", "rule", "pools_pulled", "pulled_usd",
+        "wallets": records(wallets, ["wallet", "label", "rule", "pools_pulled", "pools_by_venue", "pulled_usd",
                                      "first_pull", "last_pull", "example_pools"]),
     })
 #--------------------------------------------------------------#
@@ -118,6 +135,9 @@ def main():
     counts = pd.read_csv(OUTPUT_DIR / "graduations_per_day.csv")
     wf = OUTPUT_DIR / "wallets.csv"
     wallets = pd.read_csv(wf) if wf.exists() and wf.stat().st_size > 1 else pd.DataFrame()
+    rf = OUTPUT_DIR / "removals.csv"
+    removals = pd.read_csv(rf) if rf.exists() and rf.stat().st_size > 1 else pd.DataFrame()
+    wallets = wallet_venues(wallets, removals)
     sha = study_hash()
 
     (WEB_DATA / "reference").mkdir(parents=True, exist_ok=True)
