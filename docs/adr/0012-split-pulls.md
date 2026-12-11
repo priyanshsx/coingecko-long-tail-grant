@@ -1,6 +1,6 @@
 # 0012. Report split pulls beside pulls
 
-- Status: Proposed (needs Priyansh's review)
+- Status: Accepted (reviewed by Priyansh, 2026-12-11)
 - Date: 2026-12-11
 - Adds to: [0004](0004-pull-definition.md), which is unchanged
 

@@ -307,7 +307,7 @@ Filled in after the review. Each item becomes a PR.
 - [x] Comment 1: plain-English token card (#11)
 - [x] Comments 2, 9: define "graduate", stop overclaiming coverage (#13)
 - [x] Comment 3, decision 7: Meteora withdrawals in their own section, no pull comparison with PumpSwap (#14)
-- [x] Decision 2: split pulls reported beside pulls (#15, ADR 0012). ADR 0012 is still **Proposed**: needs Priyansh's review
+- [x] Decision 2: split pulls reported beside pulls (#15, ADR 0012). ADR 0012 accepted by Priyansh on 2026-12-11
 - [x] Comments 4, 5: ⓘ tooltips on the study page (#16)
 - [x] Comments 7, 8, decision 6 label: repeat wallets per venue, by USD, "likely deployer" (#17)
 - [x] Comment 6: faded curves below 30 graduates (#18)
@@ -317,7 +317,7 @@ Filled in after the review. Each item becomes a PR.
 
 ### Sign-off
 
-- [ ] Ran it locally and all manual checks pass, or the failures are listed above
-- [ ] Method decisions reviewed
-- [ ] OK to freeze on 2026-12-14 00:00 UTC
+- [x] Ran it locally and all manual checks pass, or the failures are listed above
+- [x] Method decisions reviewed
+- [x] OK to freeze on 2026-12-14 00:00 UTC
 
