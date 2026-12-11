@@ -51,3 +51,19 @@ export const TERMS = {
     "something other than SOL.",
   youngPools: "Non-graduate PumpSwap pools captured within 48 hours of creation and measured. Day 1 and the pull windows only.",
 } as const;
+
+// Wallet labels as shown. "deployer" rests on the fee payer of the mint's
+// first transaction, not yet checked on known tokens (peer review item 8,
+// decision 6), so it reads "likely deployer" until it is.
+export const WALLET_LABELS: Record<string, string> = {
+  deployer: "likely deployer",
+  router: "router",
+  lp_bot: "LP bot",
+  unclassified: "unclassified",
+};
+export const walletLabel = (label: string) => WALLET_LABELS[label] ?? label;
+// What the rule actually measured, for the same reason
+export const walletRule = (label: string, rule: string) =>
+  label === "deployer"
+    ? "paid for the first transaction of the token of a pool it pulled from; not yet checked on known tokens"
+    : rule;

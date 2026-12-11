@@ -2,7 +2,7 @@ import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { FIGURES } from "@/lib/compare";
 import { int, pct, short, usd } from "@/lib/format";
 import { figureLabel, figureValue, percentileText, verdict, type Standing } from "@/lib/verdict";
-import { GRADUATE } from "@/lib/terms";
+import { GRADUATE, walletLabel, walletRule } from "@/lib/terms";
 import { Info } from "./Info";
 import { ShareLinks } from "./ShareLinks";
 
@@ -195,7 +195,7 @@ function Pull({ p, meteora }: { p: any; meteora: boolean }) {
           One transaction removed <b className="font-semibold">{pct(p.max_pull_share)}</b> of the
           pool&rsquo;s SOL{p.first_pull_min !== null && `, ${Math.round(p.first_pull_min)} minutes after graduating`}.
           {p.first_pull_wallet && <> By <span className="font-mono">{short(p.first_pull_wallet)}</span></>}
-          {p.first_pull_wallet_label && <> ({p.first_pull_wallet_label.label}: {p.first_pull_wallet_label.rule})</>}.
+          {p.first_pull_wallet_label && <> ({walletLabel(p.first_pull_wallet_label.label)}: {walletRule(p.first_pull_wallet_label.label, p.first_pull_wallet_label.rule)})</>}.
           {meteora && <> Meteora&rsquo;s migration locks only part of the liquidity; the pool&rsquo;s owner may withdraw the rest.</>}
         </p>
       ) : (

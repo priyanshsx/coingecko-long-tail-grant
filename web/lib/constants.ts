@@ -39,3 +39,9 @@ export const PULL_SHARE_SENSITIVITY = [0.25, 0.5, 0.9];
 export const ANY_REMOVAL_MIN_SHARE = 0.01;
 export const MAX_PRICED_REMOVALS = 25;
 export const DECIMALS = 6;
+
+// Repeat-pull wallets: >= 50% from this many sampled pools (config.REPEAT_PULL_MIN_POOLS)
+export const REPEAT_PULL_MIN_POOLS = 3;
+// Display only: the study's wallet tables leave out wallets that removed less
+// than this in total, which are cleanup bots sweeping dead pools (peer review item 7)
+export const WALLET_TABLE_MIN_USD = 100;

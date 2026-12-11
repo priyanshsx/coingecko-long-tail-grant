@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { AgeCurve, DailyGraduations, type CurvePoint, type DayCount } from "@/components/Charts";
 import { Info } from "@/components/Info";
-import { GRADUATE, TERMS } from "@/lib/terms";
-import { VENUE_NAMES, type Venue } from "@/lib/constants";
+import { GRADUATE, TERMS, walletLabel, walletRule } from "@/lib/terms";
+import { REPEAT_PULL_MIN_POOLS, VENUE_NAMES, WALLET_TABLE_MIN_USD, type Venue } from "@/lib/constants";
 import { int, pct, short, signedPct, usd } from "@/lib/format";
 import { STUDY } from "@/lib/study";
 
@@ -21,7 +21,7 @@ const SECTIONS = [
   ["curves", "Over 30 days"],
   ["graduations", "Graduations per day"],
   ["non-graduates", "Non-graduates"],
-  ["wallets", "Repeat pullers"],
+  ["wallets", "Repeat wallets"],
   ["method", "Method"],
 ] as const;
 
@@ -84,6 +84,8 @@ export default function StudyPage() {
     ["Median holders on day 7", (x) => int(x.median_holders_d7), "Holders", TERMS.holders],
   ];
   const met = s.venues["meteora-damm-v2"];
+  const wallets: WalletRow[] = s.wallets ?? [];
+  const mixed = wallets.filter((w) => venues.every((v) => (w.pools_by_venue?.[v] ?? 0) < REPEAT_PULL_MIN_POOLS)).length;
 
   return (
     <div className="space-y-20">
@@ -266,43 +268,25 @@ export default function StudyPage() {
 
       {/* Wallets */}
       <section id="wallets" className="space-y-6">
-        <SectionHead eyebrow="Repeat pullers" title="Wallets behind repeated pulls"
-          lead={<>Wallets that pulled half or more of the SOL from 3 or more sampled pools. Each gets one label, from the
-            first rule that matches: <b className="font-medium text-zinc-100">deployer</b> (created the token),{" "}
+        <SectionHead eyebrow="Repeat wallets" title="Wallets that removed liquidity from many pools"
+          lead={<>Wallets that removed half or more of the SOL, in one transaction, from {REPEAT_PULL_MIN_POOLS} or more
+            sampled graduate pools on one venue. Each gets one label, from the first rule that matches:{" "}
+            <b className="font-medium text-zinc-100">likely deployer</b> (paid for the first transaction of a token it
+            removed from; not yet checked on known tokens, and on launchpads that pay for creation this is the platform),{" "}
             <b className="font-medium text-zinc-100">router</b> (the removal went through a confirmed aggregator),{" "}
-            <b className="font-medium text-zinc-100">lp_bot</b> (3+ add-then-remove cycles in one pool, median ≤ 60 minutes),
-            else <b className="font-medium text-zinc-100">unclassified</b>. Labels describe behaviour only.</>} />
-        {s.wallets?.length ? (
-          <div className="card overflow-hidden">
-            <div className="overflow-x-auto">
-              <table className="data-table">
-                <thead>
-                  <tr>
-                    <th>Wallet</th><th className="hidden sm:table-cell">Label</th><th className="text-right">Pools<span className="hidden sm:inline"> pulled</span></th><th className="text-right">USD<span className="hidden sm:inline"> removed</span></th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {s.wallets.slice(0, 25).map((w: any) => (
-                    <tr key={w.wallet}>
-                      <td className="font-mono text-[13px]">
-                        <a className="text-zinc-100 underline decoration-white/20 underline-offset-2 hover:decoration-white/60"
-                          href={`https://solscan.io/account/${w.wallet}`} target="_blank" rel="noopener noreferrer">{short(w.wallet)}</a>
-                        <span className={`mt-1.5 flex w-fit rounded-full px-2 py-0.5 font-sans text-xs font-medium ring-1 ring-inset sm:hidden ${LABEL_STYLES[w.label] ?? LABEL_STYLES.unclassified}`}>{w.label}</span>
-                      </td>
-                      <td title={w.rule} className="hidden sm:table-cell">
-                        <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${LABEL_STYLES[w.label] ?? LABEL_STYLES.unclassified}`}>
-                          {w.label}
-                        </span>
-                      </td>
-                      <td className="text-right tabular-nums">{int(w.pools_pulled)}</td>
-                      <td className="text-right tabular-nums">{usd(w.pulled_usd)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        ) : <p className="text-sm text-zinc-500">None in this build.</p>}
+            <b className="font-medium text-zinc-100">LP bot</b> (3+ add-then-remove cycles in one pool, median ≤ 60 minutes),
+            else <b className="font-medium text-zinc-100">unclassified</b>. Labels describe behaviour only. Wallets that
+            removed less than {usd(WALLET_TABLE_MIN_USD)} in total are left out: they are bots sweeping dead pools.</>} />
+        <WalletTable title="PumpSwap: wallets behind repeated pulls" venue="pumpswap" wallets={wallets}
+          none="No wallet pulled half or more of the SOL from 3 or more sampled PumpSwap graduates." />
+        <WalletTable title="Meteora DAMM v2: wallets that withdrew from many pools" venue="meteora-damm-v2" wallets={wallets}
+          lead="Withdrawals after migration, which Meteora allows by design (see Liquidity). Shown so the wallets doing it are visible, not as pulls."
+          none="No wallet withdrew half or more of the SOL from 3 or more sampled Meteora graduates." />
+        {mixed > 0 && (
+          <p className="text-xs text-zinc-500">
+            {int(mixed)} more {mixed === 1 ? "wallet reaches" : "wallets reach"} {REPEAT_PULL_MIN_POOLS} pools only across both venues and {mixed === 1 ? "is" : "are"} not listed.
+          </p>
+        )}
         <Attribution extra="wallets read from removal transactions onchain" />
       </section>
 
@@ -363,6 +347,68 @@ function SectionHead({ eyebrow, title, lead }: { eyebrow: string; title: string;
       <p className="eyebrow">{eyebrow}</p>
       <h2 className="section-title mt-1">{title}</h2>
       {lead && <p className="section-lead">{lead}</p>}
+    </div>
+  );
+}
+
+type WalletRow = {
+  wallet: string; label: string; rule: string; pools_pulled: number; pulled_usd: number;
+  pools_by_venue?: Partial<Record<Venue, number>>;
+};
+
+// One venue's repeat wallets: at least REPEAT_PULL_MIN_POOLS pools there and
+// WALLET_TABLE_MIN_USD removed, sorted by USD (peer review items 7 and 8)
+function WalletTable({ title, lead, venue, wallets, none }: {
+  title: string; lead?: string; venue: Venue; wallets: WalletRow[]; none: string;
+}) {
+  const mine = wallets.filter((w) => (w.pools_by_venue?.[venue] ?? 0) >= REPEAT_PULL_MIN_POOLS);
+  const shown = mine.filter((w) => w.pulled_usd >= WALLET_TABLE_MIN_USD).sort((a, b) => b.pulled_usd - a.pulled_usd);
+  const small = mine.length - shown.length;
+  return (
+    <div className="card overflow-hidden">
+      <div className="space-y-1.5 p-5 sm:p-6">
+        <h3 className="font-semibold text-white">{title}</h3>
+        {lead && <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">{lead}</p>}
+        <p className="text-xs text-zinc-500">
+          {mine.length === 0 ? none : <>{int(shown.length)} {shown.length === 1 ? "wallet" : "wallets"}
+            {small > 0 && <>; {int(small)} more removed less than {usd(WALLET_TABLE_MIN_USD)} each and {small === 1 ? "is" : "are"} left out</>}.</>}
+        </p>
+      </div>
+      {shown.length > 0 && (
+        <div className="overflow-x-auto border-t border-white/5">
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>Wallet</th><th className="hidden sm:table-cell">Label</th>
+                <th className="text-right">Pools</th><th className="text-right">USD<span className="hidden sm:inline"> removed</span></th>
+                <th className="text-right">Per pool</th>
+              </tr>
+            </thead>
+            <tbody>
+              {shown.slice(0, 25).map((w) => {
+                const pools = w.pools_by_venue?.[venue] ?? w.pools_pulled;
+                const tag = `rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${LABEL_STYLES[w.label] ?? LABEL_STYLES.unclassified}`;
+                return (
+                  <tr key={w.wallet}>
+                    <td className="font-mono text-[13px]">
+                      <a className="text-zinc-100 underline decoration-white/20 underline-offset-2 hover:decoration-white/60"
+                        href={`https://solscan.io/account/${w.wallet}`} target="_blank" rel="noopener noreferrer">{short(w.wallet)}</a>
+                      <span className={`mt-1.5 flex w-fit font-sans sm:hidden ${tag}`}>{walletLabel(w.label)}</span>
+                    </td>
+                    <td title={walletRule(w.label, w.rule)} className="hidden sm:table-cell">
+                      <span className={`inline-flex whitespace-nowrap ${tag}`}>{walletLabel(w.label)}</span>
+                    </td>
+                    <td className="text-right tabular-nums">{int(pools)}</td>
+                    <td className="text-right tabular-nums">{usd(w.pulled_usd)}</td>
+                    <td className="text-right tabular-nums">{usd(w.pulled_usd / w.pools_pulled)}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+          {shown.length > 25 && <p className="border-t border-white/5 px-5 py-3 text-xs text-zinc-500">The 25 that removed the most are shown.</p>}
+        </div>
+      )}
     </div>
   );
 }
