@@ -17,12 +17,39 @@ const Attribution = ({ extra = "graduations read onchain" }: { extra?: string })
 
 const SECTIONS = [
   ["findings", "Findings"],
+  ["liquidity", "Liquidity"],
   ["curves", "Over 30 days"],
   ["graduations", "Graduations per day"],
   ["non-graduates", "Non-graduates"],
   ["wallets", "Repeat pullers"],
   ["method", "Method"],
 ] as const;
+
+// Who each venue's graduates are (summary.json's "source" predates ADR 0001)
+const VENUE_SOURCE: Record<Venue, string> = {
+  pumpswap: "pump.fun graduates",
+  "meteora-damm-v2": "Meteora launchpad (DBC) graduates",
+};
+
+// Liquidity figures, shown per venue and never side by side (peer review
+// item 3): on Meteora the owner may withdraw unlocked liquidity by design
+type Liquidity = {
+  liquidity_tracked: number; share_any_removal: number | null; share_pull_25: number | null;
+  share_pull_50: number | null; share_pull_90: number | null; share_pulled_within_1h: number | null;
+  share_pulled_within_24h: number | null; median_first_pull_min: number | null;
+};
+type LiqRow = [string, (x: Liquidity) => ReactNode];
+const liquidityRows = (verb: "Pulled" | "Withdrawn"): LiqRow[] => [
+  ["Any removal (≥ 1% of the pool's SOL)", (x) => <>{pctSmall(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>],
+  [`${verb} ≥ 25% in one transaction`, (x) => pctSmall(x.share_pull_25)],
+  [`${verb} ≥ 50% in one transaction${verb === "Pulled" ? " (a pull)" : ""}`, (x) => <span className="font-semibold">{pctSmall(x.share_pull_50)}</span>],
+  [`${verb} ≥ 90% in one transaction`, (x) => pctSmall(x.share_pull_90)],
+  [`${verb} ≥ 50% within 1 hour / 24 hours`, (x) => `${pctSmall(x.share_pulled_within_1h)} / ${pctSmall(x.share_pulled_within_24h)}`],
+  ["Median minutes from graduating to the first ≥ 50% removal", (x) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0)],
+];
+
+// Shares under 1% keep two decimals, so one pool in 1,440 does not read as 0%
+const pctSmall = (x: number | null) => x !== null && x > 0 && x < 0.01 ? pct(x, 2) : pct(x);
 
 const LABEL_STYLES: Record<string, string> = {
   deployer: "bg-amber-400/10 text-amber-200 ring-amber-400/25",
@@ -50,13 +77,8 @@ export default function StudyPage() {
     ...[1, 7, 30].map((n): [string, (x: any) => ReactNode, string?] => [`Median return at day ${n}`, (x) => signedPct(x[`median_return_d${n}`]), n === 1 ? "Returns" : undefined]),
     ["Median max loss (first 30 days)", (x) => signedPct(x.median_max_loss_from_launch)],
     ["Median holders on day 7", (x) => int(x.median_holders_d7), "Holders"],
-    ["Any removal (≥ 1% of the pool's SOL)", (x) => <>{pct(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>, "Liquidity pulls"],
-    ["Pulled ≥ 25% in one transaction", (x) => pct(x.share_pull_25)],
-    ["Pulled ≥ 50% (a pull)", (x) => <span className="font-semibold">{pct(x.share_pull_50)}</span>],
-    ["Pulled ≥ 90%", (x) => pct(x.share_pull_90)],
-    ["Pulled within 1 hour / 24 hours", (x) => `${pct(x.share_pulled_within_1h)} / ${pct(x.share_pulled_within_24h)}`],
-    ["Median minutes to first pull", (x) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0)],
   ];
+  const met = s.venues["meteora-damm-v2"];
 
   return (
     <div className="space-y-20">
@@ -91,7 +113,9 @@ export default function StudyPage() {
       {/* Venue summaries */}
       <section id="findings" className="space-y-6">
         <SectionHead eyebrow="Findings" title="Findings by venue"
-          lead="The same figures for both venues. Shares show their denominator: only graduates old enough to reach a day count toward it." />
+          lead={<>Trading, returns and holders for both venues. Shares show their denominator: only graduates old enough to
+            reach a day count toward it. Liquidity is <a href="#liquidity" className="link">shown per venue</a>, because
+            the venues handle it differently.</>} />
         <div className="grid gap-4 md:grid-cols-2">
           {venues.map((v) => {
             const x = s.venues[v];
@@ -102,12 +126,12 @@ export default function StudyPage() {
                     <span className={`h-2.5 w-2.5 rounded-full ${v === "pumpswap" ? "bg-emerald-400" : "bg-zinc-500"}`} />
                     {VENUE_NAMES[v]}
                   </h3>
-                  <p className="text-xs text-zinc-500">{x.source}</p>
+                  <p className="text-xs text-zinc-500">{VENUE_SOURCE[v]}</p>
                 </div>
                 <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5">
                   <Mini k="Active on day 7" v={pct(x.share_active_d7)} sub={`of ${int(x.eligible_d7)}`} />
                   <Mini k="Median return, day 7" v={signedPct(x.median_return_d7)} />
-                  <Mini k="Pulled ≥ 50%" v={pct(x.share_pull_50)} sub={`of ${int(x.liquidity_tracked)}`} />
+                  <Mini k="Active on day 1" v={pct(x.share_active_d1)} sub={`of ${int(x.eligible_d1)}`} />
                   <Mini k="Median holders, day 7" v={int(x.median_holders_d7)} />
                 </dl>
               </div>
@@ -159,7 +183,38 @@ export default function StudyPage() {
             </table>
           </div>
         </div>
+        {met && met.median_return_d1 !== null && Math.abs(met.median_return_d1) < 0.0005 && (
+          <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">
+            <b className="font-medium text-zinc-200">Why Meteora&rsquo;s median day-1 return is {signedPct(met.median_return_d1)}:</b>{" "}
+            many Meteora graduates end day 1 at exactly their launch price, almost all of them after half or more of their pool&rsquo;s SOL
+            was withdrawn. With that many at 0%, the median lands there. It does not mean prices held: the
+            median at day 7 is {signedPct(met.median_return_d7)}.
+          </p>
+        )}
         <Attribution />
+      </section>
+
+      {/* Liquidity, per venue */}
+      <section id="liquidity" className="space-y-6">
+        <SectionHead eyebrow="Liquidity" title="Liquidity after graduating"
+          lead="Each venue on its own. The two venues lock liquidity differently, so their figures are not comparable." />
+        {venues.includes("pumpswap") && (
+          <LiquidityBlock
+            title="PumpSwap: liquidity pulls"
+            lead={<>A <b className="font-medium text-zinc-100">pull</b> is one transaction that removes at least half of
+              the SOL in a graduate&rsquo;s pool, within its first 30 days. Separate transactions are never added together.</>}
+            x={s.venues.pumpswap} rows={liquidityRows("Pulled")} />
+        )}
+        {met && (
+          <LiquidityBlock
+            title="Meteora DAMM v2: liquidity withdrawn after migration"
+            lead={<>When a token migrates from Meteora&rsquo;s launchpad, only part of the liquidity is locked (at least 10%
+              at day 1, per Meteora&rsquo;s docs); the pool&rsquo;s owner can withdraw the rest. A large withdrawal soon
+              after migration is how the venue works, not on its own a sign of a rug pull, so it is not called a pull
+              here and is not compared with PumpSwap.</>}
+            x={met} rows={liquidityRows("Withdrawn")} />
+        )}
+        <Attribution extra="SOL shares read onchain from each removal transaction" />
       </section>
 
       {/* Curves */}
@@ -268,7 +323,7 @@ export default function StudyPage() {
             <h3 className="font-semibold text-white">Known limits</h3>
             <ul className="mt-4 space-y-3 text-sm leading-relaxed text-zinc-300">
               <Li tone="amber">Only cohorts launched at least 30 days before the freeze reach day 30, so day-30 figures rest on fewer graduates.</Li>
-              <Li tone="amber">On Meteora, most of the liquidity a migration creates can be withdrawn by its owner; only part of it is locked. Pulls there partly reflect that design.</Li>
+              <Li tone="amber">On Meteora, most of the liquidity a migration creates can be withdrawn by its owner; only part of it is locked. Large withdrawals there largely reflect that design, so the study reports them on their own as &ldquo;liquidity withdrawn after migration&rdquo; and does not compare them with PumpSwap pulls.</Li>
               <Li tone="amber">Holder counts come from CoinGecko&rsquo;s holders chart, which is labelled Beta.</Li>
               <Li tone="amber">Token creators are read as the fee payer of the mint&rsquo;s first transaction.</Li>
             </ul>
@@ -302,6 +357,25 @@ function SectionHead({ eyebrow, title, lead }: { eyebrow: string; title: string;
       <p className="eyebrow">{eyebrow}</p>
       <h2 className="section-title mt-1">{title}</h2>
       {lead && <p className="section-lead">{lead}</p>}
+    </div>
+  );
+}
+
+function LiquidityBlock({ title, lead, x, rows }: { title: string; lead: ReactNode; x: Liquidity; rows: LiqRow[] }) {
+  return (
+    <div className="card overflow-hidden">
+      <div className="space-y-1.5 p-5 sm:p-6">
+        <h3 className="font-semibold text-white">{title}</h3>
+        <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">{lead}</p>
+      </div>
+      <dl className="divide-y divide-white/5 border-t border-white/5">
+        {rows.map(([label, f]) => (
+          <div key={label} className="flex items-baseline justify-between gap-6 px-5 py-3 text-sm sm:px-6">
+            <dt className="text-zinc-300">{label}</dt>
+            <dd className="text-right font-medium whitespace-nowrap text-white tabular-nums">{f(x)}</dd>
+          </div>
+        ))}
+      </dl>
     </div>
   );
 }
