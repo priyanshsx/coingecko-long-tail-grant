@@ -275,21 +275,30 @@ Add one row per comment. Severity: **blocker** (must fix before the freeze or su
 
 | # | Area / file | Comment | Severity | Status |
 |---|---|---|---|---|
-| 1 | | | | open |
-| 2 | | | | open |
-| 3 | | | | open |
+| 1 | Token card | No plain-English summary. Add one verdict sentence at the top; reword every row in trader language; percentiles as "more than X% of tokens its age"; "Max loss +0.0%" reads as an error | blocker | open |
+| 2 | Everywhere | "Graduate" is never explained. Define it in the hero and add an ⓘ wherever it first appears on a page. Card says "since launch", study says "graduated": use one term | blocker | open |
+| 3 | Study, Liquidity pulls | Meteora's 98% "pulled" is largely by design (owner can withdraw at migration). Present it as "liquidity withdrawn after migration" in its own section; compare venues on trading and returns only | blocker | open |
+| 4 | Study, Liquidity pulls | Section is hard to follow. Add a one-line definition of a pull and an ⓘ on each row | should | open |
+| 5 | Study, all tables and charts | Add ⓘ tooltips explaining each figure in plain words | should | open |
+| 6 | Study charts | Day-30 lines rest on 14/13 tokens but are drawn at full strength. Fade or stop lines when fewer than 30 tokens remain | should | open |
+| 7 | Repeat pullers table | Includes cleanup bots (28 pools for $0.145). Set a minimum USD removed or show USD per pull; sort by USD | should | open |
+| 8 | Repeat pullers table | "Deployer" label depends on the unverified fee-payer rule (decision 6). Verify on known tokens or label "likely deployer" | should | open |
+| 9 | Home hero | "Follows every token that graduated" overclaims: every graduation is read, 2,880 are followed | should | open |
+| 10 | Header, study hash panel | Shows "frozen 2026-12-14" before the freeze. Show "freezes 14 Dec" until then | should | open |
+| 11 | Pools that did not graduate | Rests on 98 pools (39 for day 1). Put the sample size in the heading | nit | open |
+| 12 | API routes | A missing API key returns "busy, try again"; should say the server is missing a key | should | open |
 
 ### Decisions: agree or change?
 
 | # | Decision (section 3) | Agree? | If not, what instead |
 |---|---|---|---|
-| 1 | Verified graduates only | | |
-| 2 | Pull = one transaction ≥ 50% | | |
-| 3 | 30-day removal window | | |
-| 4 | 1% dust floor for any removal | | |
-| 5 | No router confirmed | | |
-| 6 | Creator = fee payer of the mint's first transaction | | |
-| 7 | Meteora presentation | | |
+| 1 | Verified graduates only | Yes | |
+| 2 | Pull = one transaction ≥ 50% | Yes | Also report how many pools had ≥ 50% removed across several transactions by one wallet within an hour, so the splitting loophole is visible |
+| 3 | 30-day removal window | Yes | |
+| 4 | 1% dust floor for any removal | Yes | |
+| 5 | No router confirmed | Yes | |
+| 6 | Creator = fee payer of the mint's first transaction | Change | Check on ~10 known tokens before the freeze; until then, label "likely deployer" |
+| 7 | Meteora presentation | Change | Separate section, "liquidity withdrawn after migration", explaining the design; no side-by-side pull comparison with PumpSwap |
 
 ### Changes required
 
