@@ -33,7 +33,7 @@ export function TokenCard({ r }: { r: any }) {
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
-          {venue && <Badge>{venue} graduate <Info label="What a graduate is" align="start-then-end" side="bottom">{GRADUATE}</Info></Badge>}
+          {venue && <Badge>{venue} graduate <Info label="What a graduate is">{GRADUATE}</Info></Badge>}
           {r.age_days !== null && r.age_days !== undefined && <Badge>Age {r.age_days.toFixed(1)} days</Badge>}
           <Badge tone={covered ? "emerald" : "stone"}>{covered ? "Compared" : "Not covered"}</Badge>
         </div>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { AgeCurve, DailyGraduations, type CurvePoint, type DayCount } from "@/components/Charts";
 import { Info } from "@/components/Info";
-import { GRADUATE } from "@/lib/terms";
+import { GRADUATE, TERMS } from "@/lib/terms";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, pct, short, signedPct, usd } from "@/lib/format";
 import { STUDY } from "@/lib/study";
@@ -39,20 +39,17 @@ type Liquidity = {
   share_pulled_within_24h: number | null; median_first_pull_min: number | null;
   share_pull_50_split_only?: number | null;
 };
-type LiqRow = [ReactNode, (x: Liquidity) => ReactNode];
+type LiqRow = [string, (x: Liquidity) => ReactNode, string];
 
-const SPLIT = "One wallet's removals, two or more transactions within an hour, that together took at least half " +
-  "of the pool's SOL, while no single transaction did. Each share is of the SOL left just before it, so 30% and " +
-  "then 30% make 51%. Shown so a pull split into smaller transactions is not missed; it is not counted as a pull.";
 const liquidityRows = (verb: "Pulled" | "Withdrawn"): LiqRow[] => [
-  ["Any removal (≥ 1% of the pool's SOL)", (x) => <>{pctSmall(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>],
-  [`${verb} ≥ 25% in one transaction`, (x) => pctSmall(x.share_pull_25)],
-  [`${verb} ≥ 50% in one transaction${verb === "Pulled" ? " (a pull)" : ""}`, (x) => <span className="font-semibold">{pctSmall(x.share_pull_50)}</span>],
-  [`${verb} ≥ 90% in one transaction`, (x) => pctSmall(x.share_pull_90)],
-  [`${verb} ≥ 50% within 1 hour / 24 hours`, (x) => `${pctSmall(x.share_pulled_within_1h)} / ${pctSmall(x.share_pulled_within_24h)}`],
-  [<>{verb} ≥ 50% only across several transactions by one wallet within 1 hour <Info label="What this means">{SPLIT}</Info></>,
-    (x) => x.share_pull_50_split_only === undefined ? "—" : pctSmall(x.share_pull_50_split_only)],
-  ["Median minutes from graduating to the first ≥ 50% removal", (x) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0)],
+  ["Any removal (≥ 1% of the pool's SOL)", (x) => <>{pctSmall(x.share_any_removal)} <Sub>of {int(x.liquidity_tracked)}</Sub></>, TERMS.anyRemoval],
+  [`${verb} ≥ 25% in one transaction`, (x) => pctSmall(x.share_pull_25), TERMS.pullShare(25)],
+  [`${verb} ≥ 50% in one transaction${verb === "Pulled" ? " (a pull)" : ""}`, (x) => <span className="font-semibold">{pctSmall(x.share_pull_50)}</span>, TERMS.pullShare(50)],
+  [`${verb} ≥ 90% in one transaction`, (x) => pctSmall(x.share_pull_90), TERMS.pullShare(90)],
+  [`${verb} ≥ 50% within 1 hour / 24 hours`, (x) => `${pctSmall(x.share_pulled_within_1h)} / ${pctSmall(x.share_pulled_within_24h)}`, TERMS.within],
+  [`${verb} ≥ 50% only across several transactions by one wallet within 1 hour`,
+    (x) => x.share_pull_50_split_only === undefined ? "—" : pctSmall(x.share_pull_50_split_only), TERMS.split],
+  ["Median minutes from graduating to the first ≥ 50% removal", (x) => x.median_first_pull_min === null ? "—" : x.median_first_pull_min.toFixed(0), TERMS.firstPullMin],
 ];
 
 // Shares under 1% keep two decimals, so one pool in 1,440 does not read as 0%
@@ -76,14 +73,15 @@ export default function StudyPage() {
   const measured = venues.reduce((a, v) => a + (s.venues[v].pools ?? 0), 0);
   const counted = venues.reduce((a, v) => a + (s.graduations[v]?.graduations ?? 0), 0);
 
-  const rows: [string, (x: any) => ReactNode, string?][] = [
-    ["Graduates measured", (x) => <>{int(x.pools)} <Sub>{int(x.excluded)} failed inspection</Sub></>, "Sample"],
-    ...[1, 7, 15, 30].map((n): [string, (x: any) => ReactNode, string?] => [`Active on day ${n}`, (x) => x[`eligible_d${n}`]
+  type Row = [string, (x: any) => ReactNode, string | undefined, string];
+  const rows: Row[] = [
+    ["Graduates measured", (x) => <>{int(x.pools)} <Sub>{int(x.excluded)} failed inspection</Sub></>, "Sample", TERMS.measured],
+    ...[1, 7, 15, 30].map((n): Row => [`Active on day ${n}`, (x) => x[`eligible_d${n}`]
       ? <>{pct(x[`share_active_d${n}`])} <Sub>of {int(x[`eligible_d${n}`])}</Sub></>
-      : <Sub>not old enough yet</Sub>, n === 1 ? "Survival (≥ $500 traded that day)" : undefined]),
-    ...[1, 7, 30].map((n): [string, (x: any) => ReactNode, string?] => [`Median return at day ${n}`, (x) => signedPct(x[`median_return_d${n}`]), n === 1 ? "Returns" : undefined]),
-    ["Median max loss (first 30 days)", (x) => signedPct(x.median_max_loss_from_launch)],
-    ["Median holders on day 7", (x) => int(x.median_holders_d7), "Holders"],
+      : <Sub>not old enough yet</Sub>, n === 1 ? "Survival (≥ $500 traded that day)" : undefined, TERMS.active]),
+    ...[1, 7, 30].map((n): Row => [`Median return at day ${n}`, (x) => signedPct(x[`median_return_d${n}`]), n === 1 ? "Returns" : undefined, TERMS.return]),
+    ["Median max loss (first 30 days)", (x) => signedPct(x.median_max_loss_from_launch), undefined, TERMS.maxLoss],
+    ["Median holders on day 7", (x) => int(x.median_holders_d7), "Holders", TERMS.holders],
   ];
   const met = s.venues["meteora-damm-v2"];
 
@@ -97,15 +95,15 @@ export default function StudyPage() {
             30 days after graduation
           </h1>
           <p className="text-lg leading-relaxed text-pretty text-zinc-400">
-            Every token that graduated <Info label="What graduating means" align="start">{GRADUATE}</Info> from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
+            Every token that graduated <Info label="What graduating means">{GRADUATE}</Info> from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
             each UTC day from {s.launch_days[0]} to {s.launch_days[1]}, read from the chain. From each day we measured
             2 graduates per hour, picked by a hash of the pool address, and followed them for up to 30 days.
           </p>
         </div>
         <dl className="grid gap-px overflow-hidden rounded-xl border border-white/10 bg-white/[0.08] sm:grid-cols-4">
-          <Meta k="Graduations counted" v={int(counted)} />
-          <Meta k="Graduates measured" v={int(measured)} />
-          <Meta k="Launch days" v={`${s.launch_days[0].slice(5)} → ${s.launch_days[1].slice(5)}`} />
+          <Meta k="Graduations counted" v={int(counted)} info={TERMS.counted} />
+          <Meta k="Graduates measured" v={int(measured)} info={TERMS.measured} />
+          <Meta k="Launch days" v={`${s.launch_days[0].slice(5)} → ${s.launch_days[1].slice(5)}`} info={TERMS.launchDays} />
           <Meta k="Snapshot frozen" v={s.freeze.slice(0, 10)} />
         </dl>
         <nav aria-label="On this page" className="flex flex-wrap gap-2 text-sm">
@@ -136,10 +134,10 @@ export default function StudyPage() {
                   <p className="text-xs text-zinc-500">{VENUE_SOURCE[v]}</p>
                 </div>
                 <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5">
-                  <Mini k="Active on day 7" v={pct(x.share_active_d7)} sub={`of ${int(x.eligible_d7)}`} />
-                  <Mini k="Median return, day 7" v={signedPct(x.median_return_d7)} />
-                  <Mini k="Active on day 1" v={pct(x.share_active_d1)} sub={`of ${int(x.eligible_d1)}`} />
-                  <Mini k="Median holders, day 7" v={int(x.median_holders_d7)} />
+                  <Mini k="Active on day 7" v={pct(x.share_active_d7)} sub={`of ${int(x.eligible_d7)}`} info={TERMS.active} />
+                  <Mini k="Median return, day 7" v={signedPct(x.median_return_d7)} info={TERMS.return} />
+                  <Mini k="Active on day 1" v={pct(x.share_active_d1)} sub={`of ${int(x.eligible_d1)}`} info={TERMS.active} />
+                  <Mini k="Median holders, day 7" v={int(x.median_holders_d7)} info={TERMS.holders} />
                 </dl>
               </div>
             );
@@ -147,11 +145,11 @@ export default function StudyPage() {
         </div>
 
         <div className="card divide-y divide-white/5 overflow-hidden sm:hidden">
-          {rows.map(([label, f, group]) => (
+          {rows.map(([label, f, group, info]) => (
             <div key={label}>
               {group && <p className="bg-white/[0.03] px-4 py-2 text-[11px] font-medium tracking-[0.1em] text-zinc-500 uppercase">{group}</p>}
               <div className="px-4 py-3">
-                <p className="text-sm text-zinc-300">{label}</p>
+                <p className="text-sm text-zinc-300">{label} <Info>{info}</Info></p>
                 <dl className="mt-1.5 grid grid-cols-2 gap-3">
                   {venues.map((v) => (
                     <div key={v}>
@@ -175,14 +173,14 @@ export default function StudyPage() {
                 </tr>
               </thead>
               <tbody>
-                {rows.flatMap(([label, f, group]) => [
+                {rows.flatMap(([label, f, group, info]) => [
                   ...(group ? [
                     <tr key={`g-${group}`} className="hover:bg-transparent">
                       <td colSpan={venues.length + 1} className="!border-t-white/10 bg-white/[0.03] !py-2 text-xs font-medium tracking-wide text-zinc-500 uppercase">{group}</td>
                     </tr>,
                   ] : []),
                   <tr key={label}>
-                    <td className="text-zinc-300">{label}</td>
+                    <td className="text-zinc-300">{label} <Info>{info}</Info></td>
                     {venues.map((v) => <td key={v} className="text-right font-medium whitespace-nowrap text-white tabular-nums">{f(s.venues[v])}</td>)}
                   </tr>,
                 ])}
@@ -229,10 +227,10 @@ export default function StudyPage() {
         <SectionHead eyebrow="Over 30 days" title="How graduates age"
           lead="Each point is the sampled graduates old enough to reach that day. Hover a line for its denominator." />
         <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title="Share active on each day" note="At least $500 traded that day">
+          <ChartCard title="Share active on each day" note="At least $500 traded that day" info={TERMS.curveActive}>
             <AgeCurve data={curve("share_active")} y="Active" />
           </ChartCard>
-          <ChartCard title="Median return since graduating" note="Last price against the first traded hour">
+          <ChartCard title="Median return since graduating" note="Last price against the first traded hour" info={TERMS.curveReturn}>
             <AgeCurve data={curve("median_return")} y="Median return" />
           </ChartCard>
         </div>
@@ -246,7 +244,7 @@ export default function StudyPage() {
             {venues.map((v, i) => (
               <span key={v}>{i ? "; " : ""}{VENUE_NAMES[v]} {int(s.graduations[v]?.excluded_non_sol)} of {int(s.graduations[v]?.graduations)}</span>
             ))}.</>} />
-        <ChartCard title="Graduations by launch day (UTC)">
+        <ChartCard title="Graduations by launch day (UTC)" info={TERMS.perDay}>
           <DailyGraduations data={daily} />
         </ChartCard>
       </section>
@@ -257,11 +255,11 @@ export default function StudyPage() {
           lead={<>{young.label}. Day 1 and pull windows only.</>} />
         {young.pools ? (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <Tile k="Pools measured" v={int(young.pools)} />
-            <Tile k="Active on day 1" v={pct(young.share_active_d1)} sub={`of ${int(young.eligible_d1)}`} />
-            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)}
+            <Tile k="Pools measured" v={int(young.pools)} info={TERMS.youngPools} />
+            <Tile k="Active on day 1" v={pct(young.share_active_d1)} sub={`of ${int(young.eligible_d1)}`} info={TERMS.active} />
+            <Tile k="Pulled ≥ 50%" v={pct(young.share_pull_50)} info={TERMS.pullShare(50)}
               sub={`any removal (≥ 1%) ${pct(young.share_any_removal)}${young.share_pull_50_split_only != null ? `; split only ${pctSmall(young.share_pull_50_split_only)}` : ""}`} />
-            <Tile k="Pulled within 1h / 24h" v={`${pct(young.share_pulled_within_1h)} / ${pct(young.share_pulled_within_24h)}`} />
+            <Tile k="Pulled within 1h / 24h" v={`${pct(young.share_pulled_within_1h)} / ${pct(young.share_pulled_within_24h)}`} info={TERMS.within} />
           </div>
         ) : <p className="text-sm text-zinc-500">Not measured in this build.</p>}
       </section>
@@ -377,9 +375,9 @@ function LiquidityBlock({ title, lead, x, rows }: { title: string; lead: ReactNo
         <p className="max-w-3xl text-sm leading-relaxed text-zinc-400">{lead}</p>
       </div>
       <dl className="divide-y divide-white/5 border-t border-white/5">
-        {rows.map(([label, f], i) => (
-          <div key={i} className="flex items-baseline justify-between gap-6 px-5 py-3 text-sm sm:px-6">
-            <dt className="text-zinc-300">{label}</dt>
+        {rows.map(([label, f, info]) => (
+          <div key={label} className="flex items-baseline justify-between gap-6 px-5 py-3 text-sm sm:px-6">
+            <dt className="text-zinc-300">{label} <Info>{info}</Info></dt>
             <dd className="text-right font-medium whitespace-nowrap text-white tabular-nums">{f(x)}</dd>
           </div>
         ))}
@@ -388,19 +386,19 @@ function LiquidityBlock({ title, lead, x, rows }: { title: string; lead: ReactNo
   );
 }
 
-function Meta({ k, v }: { k: string; v: string }) {
+function Meta({ k, v, info }: { k: string; v: string; info?: string }) {
   return (
     <div className="bg-zinc-950 px-5 py-4">
-      <dt className="text-xs text-zinc-500">{k}</dt>
+      <dt className="text-xs text-zinc-500">{k} {info && <Info>{info}</Info>}</dt>
       <dd className="mt-1 text-lg font-semibold text-white tabular-nums">{v}</dd>
     </div>
   );
 }
 
-function Mini({ k, v, sub }: { k: string; v: string; sub?: string }) {
+function Mini({ k, v, sub, info }: { k: string; v: string; sub?: string; info?: string }) {
   return (
     <div>
-      <dt className="text-xs text-zinc-500">{k}</dt>
+      <dt className="text-xs text-zinc-500">{k} {info && <Info>{info}</Info>}</dt>
       <dd className="mt-1 flex items-baseline gap-1.5">
         <span className="text-2xl font-semibold tracking-tight text-white tabular-nums">{v}</span>
         {sub && <span className="text-xs text-zinc-500">{sub}</span>}
@@ -409,21 +407,21 @@ function Mini({ k, v, sub }: { k: string; v: string; sub?: string }) {
   );
 }
 
-function Tile({ k, v, sub }: { k: string; v: string; sub?: string }) {
+function Tile({ k, v, sub, info }: { k: string; v: string; sub?: string; info?: string }) {
   return (
     <div className="card p-5">
-      <p className="text-sm text-zinc-500">{k}</p>
+      <p className="text-sm text-zinc-500">{k} {info && <Info>{info}</Info>}</p>
       <p className="mt-2 text-3xl font-semibold tracking-tight text-white tabular-nums">{v}</p>
       {sub && <p className="mt-1 text-xs text-zinc-500">{sub}</p>}
     </div>
   );
 }
 
-function ChartCard({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
+function ChartCard({ title, note, info, children }: { title: string; note?: string; info?: string; children: ReactNode }) {
   return (
     <figure className="card min-w-0 p-4 sm:p-6">
       <figcaption className="mb-4">
-        <h3 className="font-semibold text-white">{title}</h3>
+        <h3 className="font-semibold text-white">{title} {info && <Info>{info}</Info>}</h3>
         {note && <p className="mt-0.5 text-xs text-zinc-500">{note}</p>}
       </figcaption>
       {children}
