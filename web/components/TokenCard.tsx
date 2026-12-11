@@ -1,5 +1,7 @@
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
-import { int, ordinal, pct, short, signedPct, usd } from "@/lib/format";
+import { FIGURES } from "@/lib/compare";
+import { int, pct, short, usd } from "@/lib/format";
+import { figureLabel, figureValue, percentileText, verdict, type Standing } from "@/lib/verdict";
 import { ShareLinks } from "./ShareLinks";
 
 const REASONS: Record<string, string> = {
@@ -10,14 +12,6 @@ const REASONS: Record<string, string> = {
   failed_inspection: "Its price data failed inspection, so its figures would not be reliable.",
   no_coingecko_data: "CoinGecko has no usable data for this pool yet.",
 };
-
-const FIG_LABELS: [string, string, (x: number | null) => string][] = [
-  ["volume_24h", "24h volume", usd],
-  ["active_days", "Active days", int],
-  ["return", "Return since launch", signedPct],
-  ["max_loss", "Max loss", signedPct],
-  ["holders", "Holders", int],
-];
 
 export function TokenCard({ r }: { r: any }) {
   const venue = r.venue ? VENUE_NAMES[r.venue as Venue] : null;
@@ -100,17 +94,19 @@ function Fact({ k, v, mono, href }: { k: string; v: string; mono?: boolean; href
 
 // Where the token sits among graduates of the same age: a neutral track,
 // since a high percentile is not "good" for every figure
-function PercentileBar({ p }: { p: number | null | undefined }) {
-  if (p === null || p === undefined) return <span className="text-zinc-600">—</span>;
+function PercentileBar({ p, s }: { p: number | null | undefined; s: Standing | null }) {
+  if (p === null || p === undefined || s === null) return <span className="text-zinc-600">—</span>;
+  const label = <span className="w-44 shrink-0 text-xs leading-snug text-zinc-300 sm:w-52 sm:text-[13px]">{s.text}</span>;
+  if (!s.ranked) return <div className="flex items-center gap-4"><div className="flex-1" />{label}</div>;
   const x = Math.max(0, Math.min(100, p * 100));
   return (
-    <div className="flex items-center gap-3">
-      <div className="relative h-1.5 min-w-0 flex-1 rounded-full bg-white/[0.06]" role="img" aria-label={ordinal(p)}>
+    <div className="flex items-center gap-4">
+      <div className="relative h-1.5 min-w-0 flex-1 rounded-full bg-white/[0.06]" role="img" aria-label={s.text}>
         <div className="absolute inset-y-0 left-1/2 w-px bg-white/25" />
         <div className="absolute inset-y-0 left-0 rounded-full bg-emerald-400/25" style={{ width: `${x}%` }} />
         <div className="absolute top-1/2 h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-zinc-950 bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.8)]" style={{ left: `${x}%` }} />
       </div>
-      <span className="shrink-0 text-right text-xs text-zinc-300 tabular-nums sm:w-28 sm:text-sm">{ordinal(p)}</span>
+      {label}
     </div>
   );
 }
@@ -121,51 +117,55 @@ function Compared({ r }: { r: any }) {
   const b = r.base_rate;
   return (
     <div className="space-y-8">
+      <p className="max-w-3xl text-lg leading-relaxed font-medium text-white">{verdict(r)}</p>
       <p className="max-w-3xl text-[15px] leading-relaxed text-zinc-400">
         {tooNew
-          ? "Less than a day old: figures so far, too new to compare."
+          ? "Less than a day since graduating: figures so far, too new to compare."
           : insufficient
-            ? `Not enough graduates at age ${r.compared_age} yet to compare (fewer than 30, even at ±3 days).`
+            ? `Not enough graduates ${r.compared_age} days after graduating to compare it with (fewer than 30, even at ±3 days).`
             : <>Compared on <b className="font-medium text-white">day {r.compared_age}</b>, its last complete day, with{" "}
-              <b className="font-medium text-white">{int(r.bucket.n)} sampled graduates</b>{" "}
-              {r.bucket.ages[1] !== r.bucket.ages[0] ? `aged ${r.bucket.ages[0]}–${r.bucket.ages[1]} days` : `aged ${r.bucket.ages[0]} ${r.bucket.ages[0] === 1 ? "day" : "days"}`}.</>}
+              <b className="font-medium text-white">{int(r.bucket.n)} sampled {venue(r)} graduates</b>{" "}
+              {r.bucket.ages[1] !== r.bucket.ages[0] ? `${r.bucket.ages[0]}–${r.bucket.ages[1]} days after graduating` : `${r.bucket.ages[0]} ${r.bucket.ages[0] === 1 ? "day" : "days"} after graduating`}.
+              &ldquo;Tokens its age&rdquo; below means these graduates.</>}
       </p>
 
       <section>
         <div className="overflow-hidden rounded-xl border border-white/10">
           <div className="hidden grid-cols-[minmax(0,1fr)_6.5rem_minmax(0,1.6fr)] gap-6 border-b border-white/[0.08] bg-white/[0.02] px-4 py-3 text-[11px] font-medium tracking-[0.1em] text-zinc-500 uppercase sm:grid">
-            <span>Figure</span><span className="text-right">Value</span><span>Among graduates at the same age</span>
+            <span>Figure</span><span className="text-right">Value</span><span>Against tokens its age</span>
           </div>
           <ul className="divide-y divide-white/[0.05]">
-            {FIG_LABELS.map(([k, label, fmt]) => (
+            {FIGURES.map((k) => (
               <li key={k} className="grid grid-cols-[1fr_auto] items-center gap-x-6 gap-y-2.5 px-4 py-3.5 text-sm sm:grid-cols-[minmax(0,1fr)_6.5rem_minmax(0,1.6fr)]">
-                <span className="text-zinc-300">{label}</span>
-                <span className="text-right font-semibold text-white tabular-nums">{fmt(r.figures?.[k] ?? null)}</span>
-                <div className="col-span-2 sm:col-span-1"><PercentileBar p={r.percentiles?.[k]} /></div>
+                <span className="text-zinc-300">{figureLabel(k, r.compared_age)}</span>
+                <span className="text-right font-semibold text-white tabular-nums">{figureValue(k, r.figures?.[k], usd)}</span>
+                <div className="col-span-2 sm:col-span-1">
+                  <PercentileBar p={r.percentiles?.[k]} s={percentileText(k, r.percentiles?.[k], r.figures?.[k])} />
+                </div>
               </li>
             ))}
           </ul>
         </div>
-        <p className="mt-2 text-xs text-zinc-500">The marker shows where this token sits; the centre line is the median graduate.</p>
+        <p className="mt-2 text-xs text-zinc-500">The marker shows where this token sits; the centre line is the middle token. Prices are compared with the launch price, the close of the first traded hour after graduating. Tokens with equal values count half.</p>
       </section>
 
       <div className="grid gap-4 lg:grid-cols-2">
         {b && (
           <div className="rounded-lg border border-white/10 p-4 text-sm leading-relaxed text-zinc-300">
-            <p className="eyebrow mb-1.5">Base rate</p>
+            <p className="eyebrow mb-1.5">How often tokens like it went quiet</p>
             {b.inactive_by_d15
-              ? <>Of {int(b.inactive_by_d15.n)} graduates at this age with similar volume, <b className="font-semibold text-white">{pct(b.inactive_by_d15.share)}</b> were inactive on day 15.</>
-              : "Not enough graduates with similar volume to give a day-15 base rate."}
-            {b.inactive_by_d30 && <> <b className="font-semibold text-white">{pct(b.inactive_by_d30.share)}</b> of {int(b.inactive_by_d30.n)} were inactive on day 30.</>}
+              ? <>Of {int(b.inactive_by_d15.n)} tokens its age with similar trading, <b className="font-semibold text-white">{pct(b.inactive_by_d15.share)}</b> traded less than $500 on day 15 after graduating.</>
+              : "Not enough tokens its age with similar trading to say how many went quiet by day 15."}
+            {b.inactive_by_d30 && <> <b className="font-semibold text-white">{pct(b.inactive_by_d30.share)}</b> of {int(b.inactive_by_d30.n)} did on day 30.</>}
           </div>
         )}
-        <Pull p={r.pull} />
+        <Pull p={r.pull} meteora={r.venue === "meteora-damm-v2"} />
       </div>
     </div>
   );
 }
 
-function Pull({ p }: { p: any }) {
+function Pull({ p, meteora }: { p: any; meteora: boolean }) {
   if (!p?.tracked) {
     return (
       <div className="rounded-lg border border-white/10 p-4 text-sm text-zinc-500">
@@ -176,11 +176,17 @@ function Pull({ p }: { p: any }) {
   }
   const capped = p.removals_total > p.removals_priced;
   const pulled = !!p.pull_50;
+  // On Meteora the owner may withdraw unlocked liquidity after migration by
+  // design, so it is not shown as an alarm (peer review item 3)
+  const tone = !pulled ? "green" : meteora ? "neutral" : "red";
+  const box = { green: "border-emerald-400/20 bg-emerald-400/10 text-emerald-200", red: "border-red-500/25 bg-red-500/10 text-red-200", neutral: "border-white/10 bg-white/[0.03] text-zinc-300" }[tone];
+  const head = { green: "text-emerald-400", red: "text-red-300", neutral: "text-zinc-400" }[tone];
+  const dot = { green: "bg-emerald-400", red: "bg-red-400", neutral: "bg-zinc-400" }[tone];
   return (
-    <div className={`rounded-lg border p-4 text-sm leading-relaxed ${pulled ? "border-red-500/25 bg-red-500/10 text-red-200" : "border-emerald-400/20 bg-emerald-400/10 text-emerald-200"}`}>
-      <p className={`mb-1.5 flex items-center gap-2 text-xs font-semibold tracking-[0.08em] uppercase ${pulled ? "text-red-300" : "text-emerald-400"}`}>
-        <span className={`h-2 w-2 rounded-full ${pulled ? "bg-red-400" : "bg-emerald-400"}`} />
-        {pulled ? "Pulled" : "No pull"}
+    <div className={`rounded-lg border p-4 text-sm leading-relaxed ${box}`}>
+      <p className={`mb-1.5 flex items-center gap-2 text-xs font-semibold tracking-[0.08em] uppercase ${head}`}>
+        <span className={`h-2 w-2 rounded-full ${dot}`} />
+        {!pulled ? "No pull" : meteora ? "Liquidity withdrawn after migration" : "Pulled"}
       </p>
       {pulled ? (
         <p>
@@ -188,6 +194,7 @@ function Pull({ p }: { p: any }) {
           pool&rsquo;s SOL{p.first_pull_min !== null && `, ${Math.round(p.first_pull_min)} minutes after graduating`}.
           {p.first_pull_wallet && <> By <span className="font-mono">{short(p.first_pull_wallet)}</span></>}
           {p.first_pull_wallet_label && <> ({p.first_pull_wallet_label.label}: {p.first_pull_wallet_label.rule})</>}.
+          {meteora && <> Meteora&rsquo;s migration locks only part of the liquidity; the pool&rsquo;s owner may withdraw the rest.</>}
         </p>
       ) : (
         <p>
@@ -208,3 +215,5 @@ function InfoIcon() {
     </svg>
   );
 }
+
+const venue = (r: { venue?: string | null }) => (r.venue ? VENUE_NAMES[r.venue as Venue] : "");
