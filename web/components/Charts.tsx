@@ -2,6 +2,8 @@
 
 import * as Plot from "@observablehq/plot";
 import { useEffect, useRef } from "react";
+import { MIN_BUCKET } from "@/lib/constants";
+import { splitByMinimum, type CurvePoint } from "@/lib/curves";
 
 // Observable Plot renders into a DOM node, so charts are client components
 // that take plain data. Two colours only: one per venue.
@@ -36,10 +38,12 @@ function usePlot(make: (width: number) => (HTMLElement | SVGSVGElement), deps: u
   return ref;
 }
 
-export type CurvePoint = { venue: string; age: number; value: number | null; n: number };
+export type { CurvePoint };
 
-// One line per venue over age 0-30
+// One line per venue over age 0-30. Where fewer than MIN_BUCKET graduates
+// are old enough, the line goes on faded and dashed (peer review item 6).
 export function AgeCurve({ data, y, percent = true }: { data: CurvePoint[]; y: string; percent?: boolean }) {
+  const { all, solid, firstThinAge } = splitByMinimum(data);
   const ref = usePlot((width) => Plot.plot({
     width,
     height: width < 420 ? 220 : 280,
@@ -51,12 +55,23 @@ export function AgeCurve({ data, y, percent = true }: { data: CurvePoint[]; y: s
     color: { ...COLORS, legend: true },
     marks: [
       Plot.ruleY([0], { stroke: "#3f3f46" }),
-      Plot.line(data.filter((d) => d.value !== null), { x: "age", y: "value", stroke: "venue", strokeWidth: 2.25, curve: "monotone-x" }),
-      Plot.tip(data.filter((d) => d.value !== null), Plot.pointerX({ x: "age", y: "value", ...TIP,
-        title: (d: CurvePoint) => `${d.venue}, day ${d.age}\n${percent ? `${((d.value ?? 0) * 100).toFixed(1)}%` : d.value?.toFixed(3)} of ${d.n} graduates` })),
+      Plot.line(all, { x: "age", y: "value", stroke: "venue", strokeWidth: 1.75, strokeOpacity: 0.35, strokeDasharray: "3,4", curve: "monotone-x" }),
+      Plot.line(solid, { x: "age", y: "value", stroke: "venue", strokeWidth: 2.25, curve: "monotone-x" }),
+      Plot.tip(all, Plot.pointerX({ x: "age", y: "value", ...TIP,
+        title: (d: CurvePoint) => `${d.venue}, day ${d.age}\n${percent ? `${((d.value ?? 0) * 100).toFixed(1)}%` : d.value?.toFixed(3)} of ${d.n} graduates` +
+          (d.n < MIN_BUCKET ? `\nFewer than ${MIN_BUCKET}: drawn faded` : "") })),
     ],
   }), [data, y, percent]);
-  return <div ref={ref} className="plot-frame overflow-x-auto" />;
+  return (
+    <>
+      <div ref={ref} className="plot-frame overflow-x-auto" />
+      {firstThinAge !== null && (
+        <p className="mt-2 text-xs text-zinc-500">
+          Dashed and faded where fewer than {MIN_BUCKET} graduates are old enough (from day {firstThinAge} on at least one venue).
+        </p>
+      )}
+    </>
+  );
 }
 
 export type DayCount = { venue: string; launch_date: string; graduations: number };
