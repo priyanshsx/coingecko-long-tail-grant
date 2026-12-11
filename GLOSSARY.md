@@ -38,6 +38,7 @@ The words below mean exactly this in code, UI copy, the README and the docs. If 
 | **Pull share** | For one removal transaction: SOL removed from the pool ÷ SOL in the pool just before that transaction, read onchain. |
 | **Pull** | A removal transaction with a pull share of at least **50%**. Also reported at 25% and 90%. Separate transactions are never combined. |
 | **Any removal** | A removal of any size. A secondary figure only. |
+| **Split pull** | One wallet's removals, 2 or more transactions within 60 minutes, that together take at least 50% of the pool's SOL, compounded: 1 − (1 − s₁)(1 − s₂)… Reported beside pulls; never counted as one (ADR 0012). |
 | **Pulled within X** | A pull within X (1h, 24h) of pool creation. |
 | **Repeat-pull wallet** | A wallet behind pulls in 3 or more sampled pools. |
 | **Wallet label** | The rule-based class of a repeat-pull wallet: `deployer`, `router`, `lp_bot`, `unclassified`. |

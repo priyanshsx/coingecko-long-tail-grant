@@ -1,114 +1,118 @@
 {
   "network": "solana",
-  "generated_at": "2026-12-10T06:37:52Z",
+  "generated_at": "2026-12-11T09:49:41Z",
   "freeze": "2026-12-14T00:00:00Z",
   "launch_days": [
     "2026-11-09",
-    "2026-12-08"
+    "2026-12-09"
   ],
   "pull_share": 0.5,
   "venues": {
     "pumpswap": {
       "display": "PumpSwap",
       "source": "pump.fun graduates",
-      "pools": 1440,
+      "pools": 1488,
       "excluded": 0,
-      "liquidity_tracked": 1440,
-      "eligible_d1": 1405,
-      "share_active_d1": 0.10605,
-      "median_return_d1": -0.242756,
+      "liquidity_tracked": 1488,
+      "eligible_d1": 1460,
+      "share_active_d1": 0.105479,
+      "median_return_d1": -0.244713,
       "share_active_d1_by_threshold": {
-        "100": 0.145907,
-        "500": 0.10605,
-        "1000": 0.087544
+        "100": 0.145205,
+        "500": 0.105479,
+        "1000": 0.086301
       },
-      "eligible_d7": 1118,
-      "share_active_d7": 0.033989,
+      "eligible_d7": 1172,
+      "share_active_d7": 0.03413,
       "median_return_d7": -0.389249,
       "share_active_d7_by_threshold": {
-        "100": 0.054562,
-        "500": 0.033989,
-        "1000": 0.029517
+        "100": 0.054608,
+        "500": 0.03413,
+        "1000": 0.029863
       },
-      "eligible_d15": 733,
-      "share_active_d15": 0.0191,
-      "median_return_d15": -0.45296,
+      "eligible_d15": 788,
+      "share_active_d15": 0.019036,
+      "median_return_d15": -0.445237,
       "share_active_d15_by_threshold": {
-        "100": 0.034106,
-        "500": 0.0191,
-        "1000": 0.017735
+        "100": 0.038071,
+        "500": 0.019036,
+        "1000": 0.017766
       },
-      "eligible_d30": 14,
+      "eligible_d30": 68,
       "share_active_d30": 0.0,
-      "median_return_d30": -0.838329,
+      "median_return_d30": -0.857832,
       "share_active_d30_by_threshold": {
         "100": 0.0,
         "500": 0.0,
         "1000": 0.0
       },
-      "share_any_removal": 0.003472,
-      "share_pull_25": 0.001389,
-      "share_pull_50": 0.000694,
+      "share_any_removal": 0.00336,
+      "share_pull_25": 0.001344,
+      "share_pull_50": 0.000672,
       "share_pull_90": 0.0,
-      "share_pulled_within_1h": 0.000694,
-      "share_pulled_within_24h": 0.000694,
+      "share_pulled_within_1h": 0.000672,
+      "share_pulled_within_24h": 0.000672,
+      "share_pull_50_split": 0.0,
+      "share_pull_50_split_only": 0.0,
       "median_first_pull_min": 50.383333,
       "removals_measured": 65,
       "removals_share_unknown": 0,
-      "median_max_loss_from_launch": -0.45979,
+      "median_max_loss_from_launch": -0.463807,
       "median_peak_multiple": 1.0,
-      "median_days_underwater": 15.0,
+      "median_days_underwater": 16.0,
       "median_holders_d1": 11.0,
       "median_holders_d7": 9.0
     },
     "meteora-damm-v2": {
       "display": "Meteora DAMM v2",
-      "source": "Meteora launchpad graduates and direct launches",
-      "pools": 1440,
+      "source": "Meteora launchpad (DBC) graduates",
+      "pools": 1488,
       "excluded": 0,
-      "liquidity_tracked": 1440,
-      "eligible_d1": 1406,
-      "share_active_d1": 0.000711,
+      "liquidity_tracked": 1488,
+      "eligible_d1": 1459,
+      "share_active_d1": 0.000685,
       "median_return_d1": 0.0,
       "share_active_d1_by_threshold": {
-        "100": 0.000711,
-        "500": 0.000711,
-        "1000": 0.000711
+        "100": 0.000685,
+        "500": 0.000685,
+        "1000": 0.000685
       },
-      "eligible_d7": 1117,
-      "share_active_d7": 0.000895,
-      "median_return_d7": -0.227284,
+      "eligible_d7": 1172,
+      "share_active_d7": 0.000853,
+      "median_return_d7": -0.231694,
       "share_active_d7_by_threshold": {
-        "100": 0.000895,
-        "500": 0.000895,
-        "1000": 0.000895
+        "100": 0.000853,
+        "500": 0.000853,
+        "1000": 0.000853
       },
-      "eligible_d15": 734,
+      "eligible_d15": 788,
       "share_active_d15": 0.0,
-      "median_return_d15": -0.229131,
+      "median_return_d15": -0.229509,
       "share_active_d15_by_threshold": {
-        "100": 0.001362,
+        "100": 0.001269,
         "500": 0.0,
         "1000": 0.0
       },
-      "eligible_d30": 13,
+      "eligible_d30": 68,
       "share_active_d30": 0.0,
-      "median_return_d30": -0.674423,
+      "median_return_d30": -0.570915,
       "share_active_d30_by_threshold": {
         "100": 0.0,
         "500": 0.0,
         "1000": 0.0
       },
-      "share_any_removal": 0.990278,
-      "share_pull_25": 0.98125,
-      "share_pull_50": 0.979861,
-      "share_pull_90": 0.090278,
-      "share_pulled_within_1h": 0.938889,
-      "share_pulled_within_24h": 0.968056,
-      "median_first_pull_min": 4.416667,
-      "removals_measured": 1541,
+      "share_any_removal": 0.989247,
+      "share_pull_25": 0.980511,
+      "share_pull_50": 0.979167,
+      "share_pull_90": 0.090054,
+      "share_pulled_within_1h": 0.938844,
+      "share_pulled_within_24h": 0.967742,
+      "share_pull_50_split": 0.0,
+      "share_pull_50_split_only": 0.0,
+      "median_first_pull_min": 4.333333,
+      "removals_measured": 1594,
       "removals_share_unknown": 13,
-      "median_max_loss_from_launch": -0.409773,
+      "median_max_loss_from_launch": -0.402683,
       "median_peak_multiple": 1.0,
       "median_days_underwater": 9.0,
       "median_holders_d1": 18.0,
@@ -117,17 +121,17 @@
   },
   "graduations": {
     "pumpswap": {
-      "days": 30,
-      "graduations": 24367,
-      "sol_graduates": 19836,
-      "excluded_non_sol": 4531,
+      "days": 31,
+      "graduations": 25067,
+      "sol_graduates": 20459,
+      "excluded_non_sol": 4608,
       "failed_check": 0
     },
     "meteora-damm-v2": {
-      "days": 30,
-      "graduations": 51390,
-      "sol_graduates": 51277,
-      "excluded_non_sol": 113,
+      "days": 31,
+      "graduations": 53000,
+      "sol_graduates": 52882,
+      "excluded_non_sol": 118,
       "failed_check": 0
     }
   },
@@ -136,7 +140,7 @@
     "pools": 98,
     "excluded": 0,
     "liquidity_tracked": 98,
-    "eligible_d1": 39,
+    "eligible_d1": 94,
     "share_active_d1": 0.0,
     "median_return_d1": 0.0,
     "share_active_d1_by_threshold": {
@@ -151,9 +155,11 @@
     "share_pulled_within_1h": 0.867347,
     "share_pulled_within_24h": 1.0,
     "median_first_pull_min": 7.108333,
+    "share_pull_50_split": 0.163265,
+    "share_pull_50_split_only": 0.0,
     "removals_measured": 120,
     "removals_share_unknown": 0,
-    "median_holders_d1": 17.0
+    "median_holders_d1": 11.0
   },
-  "repeat_pull_wallets": 47
+  "repeat_pull_wallets": 50
 }
