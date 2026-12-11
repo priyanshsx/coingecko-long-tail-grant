@@ -15036,6 +15036,17 @@
   "captured_at": "2026-12-09T11:21:48.925215+00:00",
   "age_h_at_capture": 2.584
  },
+ "8tbNw2BozoGoGxzs8mbmFKHMA6umvtJ53EHeaLi13ngV": {
+  "pool": "8tbNw2BozoGoGxzs8mbmFKHMA6umvtJ53EHeaLi13ngV",
+  "name": "Asteroidzr / SOL",
+  "venue": "pumpswap",
+  "base_token": "4JcFUXeEsQTEtgtyo34viDCh5s775NQ4663LXo8rPnkM",
+  "created_at": "2026-12-09T20:04:27Z",
+  "reserve_usd_at_discovery": "0.00000203447709458977",
+  "fdv_usd_at_discovery": "204799521477.952",
+  "captured_at": "2026-12-11T12:16:17.894982+00:00",
+  "age_h_at_capture": 40.197
+ },
  "8uP71X1tMMQN4Ao4Xs4mru9mMnEHueLnPKwuzmFEKkzz": {
   "pool": "8uP71X1tMMQN4Ao4Xs4mru9mMnEHueLnPKwuzmFEKkzz",
   "name": "ETCHY / SOL",
@@ -24286,6 +24297,17 @@
   "fdv_usd_at_discovery": "1.5259249511",
   "captured_at": "2026-12-09T11:21:48.925215+00:00",
   "age_h_at_capture": 5.778
+ },
+ "DEbeSE1viBvNoQ5TY5kbaxXZkdqNqZmsEFsv4jGHZq71": {
+  "pool": "DEbeSE1viBvNoQ5TY5kbaxXZkdqNqZmsEFsv4jGHZq71",
+  "name": "MEMELON / SOL",
+  "venue": "pumpswap",
+  "base_token": "DxeYa1WL26HKwHQaPvhHC4mTHJLHN3hjQVbYYNicQVcZ",
+  "created_at": "2026-12-09T20:04:27Z",
+  "reserve_usd_at_discovery": "0.0808",
+  "fdv_usd_at_discovery": "0.0008747776982",
+  "captured_at": "2026-12-11T12:16:17.894982+00:00",
+  "age_h_at_capture": 40.197
  },
  "DExU28k6p6Mn7uSy7qxUkni8diEhXRejYM3h4RdCnhht": {
   "pool": "DExU28k6p6Mn7uSy7qxUkni8diEhXRejYM3h4RdCnhht",
