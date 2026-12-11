@@ -53,8 +53,10 @@ export default function Home() {
             <span className="text-gradient">after they graduate.</span>
           </h1>
           <p className="max-w-xl text-base leading-relaxed text-pretty text-zinc-400 sm:text-lg">
-            Launch Lab follows every token that graduated from pump.fun or Meteora&rsquo;s launchpad, read onchain,
-            and shows where any new token stands against every graduate at the same age.
+            A token <b className="font-medium text-white">graduates</b> when its launchpad&rsquo;s bonding curve completes
+            and it moves to an open trading pool: pump.fun to PumpSwap, or Meteora&rsquo;s launchpad to DAMM v2.
+            Launch Lab reads every graduation onchain, follows {int(SAMPLED)} sampled graduates for 30 days, and shows
+            where any new token stands against graduates at the same age.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link href="/study" className="btn btn-secondary">Read the study</Link>

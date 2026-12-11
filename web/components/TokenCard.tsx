@@ -2,6 +2,8 @@ import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { FIGURES } from "@/lib/compare";
 import { int, pct, short, usd } from "@/lib/format";
 import { figureLabel, figureValue, percentileText, verdict, type Standing } from "@/lib/verdict";
+import { GRADUATE } from "@/lib/terms";
+import { Info } from "./Info";
 import { ShareLinks } from "./ShareLinks";
 
 const REASONS: Record<string, string> = {
@@ -31,7 +33,7 @@ export function TokenCard({ r }: { r: any }) {
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
-          {venue && <Badge>{venue} graduate</Badge>}
+          {venue && <Badge>{venue} graduate <Info label="What a graduate is" align="start-then-end" side="bottom">{GRADUATE}</Info></Badge>}
           {r.age_days !== null && r.age_days !== undefined && <Badge>Age {r.age_days.toFixed(1)} days</Badge>}
           <Badge tone={covered ? "emerald" : "stone"}>{covered ? "Compared" : "Not covered"}</Badge>
         </div>
@@ -78,7 +80,7 @@ export function TokenCard({ r }: { r: any }) {
 
 function Badge({ children, tone = "stone" }: { children: React.ReactNode; tone?: "stone" | "emerald" }) {
   const cls = tone === "emerald" ? "bg-emerald-400/10 text-emerald-300 ring-emerald-400/20" : "bg-white/[0.06] text-zinc-300 ring-white/10";
-  return <span className={`inline-flex items-center rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${cls}`}>{children}</span>;
+  return <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium ring-1 ring-inset ${cls}`}>{children}</span>;
 }
 
 function Fact({ k, v, mono, href }: { k: string; v: string; mono?: boolean; href?: string }) {

@@ -2,6 +2,8 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { connection } from "next/server";
 import { BackLink, Measuring, Notice } from "@/components/States";
+import { Info } from "@/components/Info";
+import { GRADUATE } from "@/lib/terms";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, ordinal, short, usd } from "@/lib/format";
 import { UpstreamBusy, UpstreamConfig } from "@/lib/server/upstream";
@@ -140,7 +142,10 @@ export default function WalletPage({ params }: PageProps<"/wallet/[address]">) {
       <div>
         <p className="eyebrow">Wallet</p>
         <h1 className="mt-1 text-3xl font-semibold tracking-tight text-white">Holdings, compared</h1>
-        <p className="section-lead">Each recent launchpad graduate this wallet holds, measured against graduates at the same age.</p>
+        <p className="section-lead">
+          Each recent launchpad graduate <Info label="What a graduate is">{GRADUATE}</Info> this wallet holds, measured
+          against sampled graduates at the same age.
+        </p>
       </div>
       <Suspense fallback={<Measuring label="Looking up this wallet’s holdings… this can take a little while." cards={4} />}>
         <Cards params={params} />
