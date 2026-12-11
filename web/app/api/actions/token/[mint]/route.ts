@@ -28,7 +28,7 @@ export async function GET(req: NextRequest, ctx: RouteContext<"/api/actions/toke
   const { mint } = await ctx.params;
   if (!isAddress(mint)) return fail("Not a Solana address");
   const origin = req.nextUrl.origin;
-  let description = "Compare this token with every launchpad graduate at the same age.";
+  let description = "Compare this token with sampled launchpad graduates at the same age.";
   try {
     const { body } = await lookup(mint);
     description = summary(body);

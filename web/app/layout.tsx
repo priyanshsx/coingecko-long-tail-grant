@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: "Launch Lab",
   applicationName: "Launch Lab",
   description:
-    "What really happens to Solana tokens after they graduate from a launchpad, and where any new token stands against every graduate at the same age.",
+    "What really happens to Solana tokens after they graduate from a launchpad, and where any new token stands against sampled graduates at the same age.",
 };
 
 // Dark browser chrome on mobile, matching the page

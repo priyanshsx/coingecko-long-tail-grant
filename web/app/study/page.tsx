@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { AgeCurve, DailyGraduations, type CurvePoint, type DayCount } from "@/components/Charts";
+import { Info } from "@/components/Info";
+import { GRADUATE } from "@/lib/terms";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, pct, short, signedPct, usd } from "@/lib/format";
 import { STUDY } from "@/lib/study";
@@ -66,7 +68,7 @@ export default function StudyPage() {
             30 days after graduation
           </h1>
           <p className="text-lg leading-relaxed text-pretty text-zinc-400">
-            Every token that graduated from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
+            Every token that graduated <Info label="What graduating means" align="start">{GRADUATE}</Info> from pump.fun to PumpSwap, or from Meteora&rsquo;s launchpad (DBC) to DAMM v2, on
             each UTC day from {s.launch_days[0]} to {s.launch_days[1]}, read from the chain. From each day we measured
             2 graduates per hour, picked by a hash of the pool address, and followed them for up to 30 days.
           </p>
@@ -168,7 +170,7 @@ export default function StudyPage() {
           <ChartCard title="Share active on each day" note="At least $500 traded that day">
             <AgeCurve data={curve("share_active")} y="Active" />
           </ChartCard>
-          <ChartCard title="Median return since launch" note="Last price against the first traded hour">
+          <ChartCard title="Median return since graduating" note="Last price against the first traded hour">
             <AgeCurve data={curve("median_return")} y="Median return" />
           </ChartCard>
         </div>
