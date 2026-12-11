@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Brand } from "@/components/Brand";
 import { NavLinks } from "@/components/NavLinks";
-import { STUDY } from "@/lib/study";
+import { FREEZE_LABEL } from "@/lib/study";
 import "./globals.css";
 
 const sans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -22,7 +22,6 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
-const freezeDay = STUDY.freeze.slice(0, 10);
 // One container width for header, page and footer: wider on very large screens
 const WRAP = "mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 2xl:max-w-7xl";
 
@@ -39,7 +38,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             </div>
             <span className="hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-zinc-400 md:inline-flex">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-              Study snapshot · frozen {freezeDay}
+              Study snapshot · {FREEZE_LABEL}
             </span>
           </nav>
         </header>

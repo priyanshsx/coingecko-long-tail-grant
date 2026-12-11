@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ConnectWallet } from "@/components/ConnectWallet";
 import { SearchBox } from "@/components/SearchBox";
-import { STUDY } from "@/lib/study";
+import { FROZEN, STUDY, freezeDay } from "@/lib/study";
 import { VENUE_NAMES, type Venue } from "@/lib/constants";
 import { int, pct } from "@/lib/format";
 
@@ -31,7 +31,9 @@ const FEATURES = [
 const TRUST = [
   ["Read from the chain", "Every migration transaction is read onchain, so quiet pools are never dropped."],
   ["Sampled by hash", "2 graduates per hour, picked by the hash of the pool address, not by how they did."],
-  ["Frozen and verifiable", "The snapshot is frozen, and its SHA-256 hash is written onchain in a Memo."],
+  FROZEN
+    ? ["Frozen and verifiable", "The snapshot is frozen, and its SHA-256 hash is written onchain in a Memo."]
+    : [`Frozen on ${freezeDay(STUDY.freeze)}, then verifiable`, `The snapshot freezes on ${freezeDay(STUDY.freeze)} at 00:00 UTC, and its SHA-256 hash is then written onchain in a Memo.`],
 ];
 
 export default function Home() {
