@@ -5,7 +5,7 @@ import { Info } from "@/components/Info";
 import { GRADUATE, TERMS, walletLabel, walletRule } from "@/lib/terms";
 import { REPEAT_PULL_MIN_POOLS, VENUE_NAMES, WALLET_TABLE_MIN_USD, type Venue } from "@/lib/constants";
 import { int, pct, short, signedPct, usd } from "@/lib/format";
-import { STUDY } from "@/lib/study";
+import { FROZEN, STUDY, freezeDay } from "@/lib/study";
 
 export const metadata: Metadata = { title: "Launch Lab · Study" };
 
@@ -106,7 +106,7 @@ export default function StudyPage() {
           <Meta k="Graduations counted" v={int(counted)} info={TERMS.counted} />
           <Meta k="Graduates measured" v={int(measured)} info={TERMS.measured} />
           <Meta k="Launch days" v={`${s.launch_days[0].slice(5)} → ${s.launch_days[1].slice(5)}`} info={TERMS.launchDays} />
-          <Meta k="Snapshot frozen" v={s.freeze.slice(0, 10)} />
+          <Meta k={FROZEN ? "Snapshot frozen" : "Snapshot freezes"} v={`${freezeDay(s.freeze)}, 00:00 UTC`} />
         </dl>
         <nav aria-label="On this page" className="flex flex-wrap gap-2 text-sm">
           {SECTIONS.map(([id, label]) => (
@@ -253,8 +253,10 @@ export default function StudyPage() {
 
       {/* Non-graduates */}
       <section id="non-graduates" className="space-y-6">
-        <SectionHead eyebrow="Comparison group" title="Pools that did not graduate"
-          lead={<>{young.label}. Day 1 and pull windows only.</>} />
+        <SectionHead eyebrow="Comparison group"
+          title={young.pools ? `Pools that did not graduate: ${int(young.pools)} pools` : "Pools that did not graduate"}
+          lead={<>{young.label}. Day 1 and pull windows only{young.pools ? <>; day 1 rests on the {int(young.eligible_d1)} old
+            enough to reach it, a small group next to {int(measured)} graduates</> : null}.</>} />
         {young.pools ? (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Tile k="Pools measured" v={int(young.pools)} info={TERMS.youngPools} />
@@ -327,7 +329,7 @@ export default function StudyPage() {
               <p className="mt-1.5 font-mono text-xs break-all text-zinc-300">{s.study_hash}</p>
             </div>
             <div className="text-xs text-zinc-500">
-              Snapshot frozen {s.freeze}
+              {FROZEN ? "Snapshot frozen" : "Snapshot freezes"} {freezeDay(s.freeze)}, 00:00 UTC{!FROZEN && "; this hash is from a build before the freeze"}
               {s.memo_signature && <> · <a className="link" href={`https://solscan.io/tx/${s.memo_signature}`} target="_blank" rel="noopener noreferrer">written onchain</a></>}
             </div>
           </div>
