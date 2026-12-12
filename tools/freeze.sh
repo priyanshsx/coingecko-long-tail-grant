@@ -62,8 +62,9 @@ if not $rehearse and len(days) != COHORT_DAYS:
 EOF
 
 step "3. Dataset"
-young_last=$(ls data/registry/pumpswap | tail -1)
-echo "Latest non-graduate snapshot: $young_last"
+# The non-graduate group comes from data/young/ (ADR 0011), not data/registry/
+young_last=$("$PY" -c "import json; print(max(json.loads(l)['run_at'] for l in open('data/young/runs.jsonl') if l.strip())[:16] + 'Z')")
+echo "Latest non-graduate capture: $young_last"
 run dataset "$PY" launchlab/build_dataset.py
 
 step "4. Web data and parity fixtures"
