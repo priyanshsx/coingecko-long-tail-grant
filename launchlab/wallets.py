@@ -120,7 +120,7 @@ def token_creator(rpc, mint, max_pages=10):
     return None
 #--------------------------------------------------------------#
 
-def label_wallets(rpc, cg, pools, removals):
+def label_wallets(rpc, cg, pools, removals, now=None):
     cols = ["wallet", "label", "rule", "pools_pulled", "pulled_usd", "first_pull", "last_pull",
             "example_pools"]
     if removals.empty or "pull_share" not in removals:
@@ -149,7 +149,7 @@ def label_wallets(rpc, cg, pools, removals):
         events_by_pool = {}
         for p in pool_ids:
             _, ev = cg.liquidity_events(p)
-            ev = in_horizon(ev, created_of[p]) if p in created_of else ev
+            ev = in_horizon(ev, created_of[p], now) if p in created_of else ev
             events_by_pool[p] = [e.get("attributes", e) for e in ev or []]
 
         lab, rule = label(wallet, mine, creators, tx_programs, routers, events_by_pool)
