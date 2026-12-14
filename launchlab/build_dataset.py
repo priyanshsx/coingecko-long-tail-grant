@@ -110,7 +110,12 @@ def measure_pool(cg, rpc, record, now):
     _, body = cg.hourly_candles(record["pool"])
     quote = ((((body or {}).get("meta") or {}).get("quote")) or {}).get("address")
     row["quote_token"] = quote
-    df, status, flags = inspect(candles_to_frame(body), pd.Timestamp(created))
+    # The API answers as of today, so everything after `now` is cut here:
+    # the real freeze runs after the freeze time
+    frame = candles_to_frame(body)
+    if not frame.empty:
+        frame = frame[frame["ts"] < pd.Timestamp(now)].reset_index(drop=True)
+    df, status, flags = inspect(frame, pd.Timestamp(created))
     row["status"] = status
     row["inspector_flags"] = ";".join(flags)
     if status != "excluded":
@@ -118,10 +123,10 @@ def measure_pool(cg, rpc, record, now):
 
     # Holders and liquidity are recorded for every pool, excluded or not
     _, holders = cg.holders_chart(record["base_token"])
-    row.update(holder_metrics(holders, created))
+    row.update(holder_metrics(holders, created, now))
 
     _, events = cg.liquidity_events(record["pool"])
-    events = in_horizon(events, created)
+    events = in_horizon(events, created, now)
     row.update(liquidity_metrics(events, created, now))
     removals = []
     if events is not None:
@@ -299,7 +304,7 @@ def main():
     # Repeat-pull wallets (spec 04)
     removals_df = pd.DataFrame(removals)
     from wallets import label_wallets
-    wallets = label_wallets(rpc, cg, pools, removals_df)
+    wallets = label_wallets(rpc, cg, pools, removals_df, now)
     summary["repeat_pull_wallets"] = len(wallets)
 
     # Publish

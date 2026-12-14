@@ -111,7 +111,7 @@ def liquidity_metrics(events, created, now):
 #--------------------------------------------------------------#
 
 # Holder counts at day 1, day 7, the peak, and the latest reading
-def holder_metrics(body, created):
+def holder_metrics(body, created, now=None):
     points = ((((body or {}).get("data") or {}).get("attributes") or {}).get("token_holders_list")) or []
     if not points:
         return {}
@@ -120,6 +120,10 @@ def holder_metrics(body, created):
     df["date"] = pd.to_datetime(df["date"], utc=True)
     df["holders"] = pd.to_numeric(df["holders"], errors="coerce")
     df = df.dropna().sort_values("date")
+    if now is not None:   # nothing after the measuring time (the freeze)
+        df = df[df["date"] <= pd.Timestamp(now)]
+        if df.empty:
+            return {}
 
     created = pd.Timestamp(created)
     out = {"holders_peak": df["holders"].max(), "holders_latest": df["holders"].iloc[-1]}

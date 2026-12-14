@@ -85,10 +85,12 @@ def pull_share(tx, vault):
 # including) day HORIZON_DAYS. Removals after day 30 are outside the study,
 # like every other figure (decided 2026-12-10, after a sweep of dust removals
 # from 49 long-dead pools on 2026-12-09). Events without a time are dropped.
-def in_horizon(events, created):
+def in_horizon(events, created, now=None):
     if events is None:
         return None
     end = created + timedelta(days=HORIZON_DAYS)
+    if now is not None:   # nothing after the measuring time (the freeze)
+        end = min(end, now)
     out = []
     for e in events:
         t = parse_ts(e.get("attributes", e).get("block_timestamp"))
