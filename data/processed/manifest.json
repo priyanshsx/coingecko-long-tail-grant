@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:00:00Z",
+  "generated_at": "2026-12-15T00:00:00Z",
   "settings": {
     "venues": [
       "pumpswap",
@@ -15,26 +15,26 @@
     "active_day_volume_usd": 500,
     "pull_share": 0.5,
     "graduates_per_hour": 2,
-    "freeze": "2026-12-14T00:00:00Z",
+    "freeze": "2026-12-15T00:00:00Z",
     "limit": null
   },
   "api": {
     "coingecko_plan": "pro",
-    "coingecko_calls": 10674,
-    "coingecko_cache_hits": 361,
+    "coingecko_calls": 11197,
+    "coingecko_cache_hits": 367,
     "coingecko_errors": 0,
     "first_errors": [],
-    "rpc_calls": 883,
-    "rpc_cache_hits": 2920
+    "rpc_calls": 574,
+    "rpc_cache_hits": 3409
   },
   "sha256": {
-    "pools.csv": "30b17ddbcdd5d031000dd3a35442a2a50a580733f0d568d6525d3bf87b1e7b21",
-    "ages.csv": "63e1ce06347468f8e400270faf39f1fa3695d808ecc166cd237098b61f39acb6",
-    "young_pools.csv": "58052ce6b2436a88da2284c78ede233960b3a4a532e1aa910ca03ca57aaee7b7",
-    "cohorts.csv": "564950cd21fd0d024024d7e80b972ddbdf1fe484d0cabb4f769ae7a67ee5e460",
-    "removals.csv": "3f25343e688f5289ce33120fa6206e09c2e6df62b3ba5ddf005bff8b3591bb5a",
-    "wallets.csv": "d876c561f2e75bd5457801db0bd5d5d06a95790a7c1c31e2457bedcdb381687e",
-    "graduations_per_day.csv": "01e1038676aa1bbe1bdbf86fea2b9e4e3bb1cd276496e1a41623e48ba25f4a39",
-    "summary.json": "ee63159d7c84da72aaa7a63dfb70dea19015dd37488210a04d3a1bcd37446c06"
+    "pools.csv": "0b2f8384a31b3d10458fd630aa17321d470bd0c8455ae90ca518d7d9c5cf55e3",
+    "ages.csv": "a8b5656487c6ccfbae8d60b331e387599d79c687d215d1aeb68cba939e5531d1",
+    "young_pools.csv": "f3ee19667e6f430ad18fe658353c523ec3bf98b7b02684aba529c9ebf56fa1b2",
+    "cohorts.csv": "59bd03b5589912bb7c5b90568047d87532c3b33800ccc8b0c7db39d2f500777c",
+    "removals.csv": "bfeb8d5cb66be7f81735bd7f1e8fd584daf3f7e7f12a8af00f2f2698c0979a6c",
+    "wallets.csv": "69cf61d703bd906d99939d8939637c44b00f89b23974a4a61f3d1df9302a1ed8",
+    "graduations_per_day.csv": "f4c33c1fbce8d8bafe4939ba1c88a8061b992ba76f1527b858137298b7f610d3",
+    "summary.json": "638d5f880b7bf16767abce45bf74cc75dfaa64403893967a0454e6df4f72b7cf"
   }
 }
