@@ -37,7 +37,7 @@ VENUES = {
 #--------------------------------------------------------------#
 
 # Cohorts: one cohort = one venue x one UTC launch day
-COHORT_DAYS = 35          # launch days covered, counting back from yesterday
+COHORT_DAYS = 36          # launch days covered, counting back from yesterday
 POOLS_PER_DAY = 24        # pools sampled per venue per launch day
 DAY_SLICES = 24           # the day is sampled hour by hour, so the sample
                           # covers every hour, not one busy stretch
@@ -89,7 +89,7 @@ ANY_REMOVAL_MIN_SHARE = 0.01   # "any removal" ignores dust (decided 2026-12-10,
 # reported next to pulls so splitting one into smaller transactions shows
 SPLIT_WINDOW_MIN = 60
 REPEAT_PULL_MIN_POOLS = 3
-FREEZE_UTC = "2026-12-14T00:00:00Z"
+FREEZE_UTC = "2026-12-15T00:00:00Z"
 #--------------------------------------------------------------#
 
 # API behaviour

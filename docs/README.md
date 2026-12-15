@@ -13,7 +13,7 @@ To change a decision, write a new ADR that supersedes the old one. Changes to de
 | [0003](adr/0003-hourly-hash-sampling.md) | 48 per venue per day: 2 per UTC hour, by address hash |
 | [0004](adr/0004-pull-definition.md) | A pull is removing at least 50% of the pool's SOL in one transaction |
 | [0005](adr/0005-same-age-comparison.md) | Same-age comparison with at least 30 per bucket |
-| [0006](adr/0006-frozen-snapshot.md) | Frozen snapshot (14 Dec 00:00 UTC) with an onchain hash |
+| [0006](adr/0006-frozen-snapshot.md) | Frozen snapshot (15 Dec 00:00 UTC, moved from 14 Dec) with an onchain hash |
 | [0007](adr/0007-vercel-nextjs.md) | Everything on Vercel; Next.js and TypeScript |
 | [0008](adr/0008-typescript-lookup-parity.md) | Lookup ported to TypeScript, kept in sync by a parity test |
 | [0009](adr/0009-helius-rpc.md) | Helius Free as the RPC provider |
