@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useLayoutEffect, useState } from "react";
 
 // One box for a token mint or a wallet address; the chain decides which
 export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
@@ -9,6 +9,13 @@ export function SearchBox({ autoFocus = false }: { autoFocus?: boolean }) {
   const [value, setValue] = useState("");
   const [state, setState] = useState<"idle" | "busy" | "error">("idle");
   const [message, setMessage] = useState("");
+
+  // Next keeps this page alive while hidden (cacheComponents), so going back
+  // would show the button still "Checking". Reset on hide; keep the address.
+  useLayoutEffect(() => () => {
+    setState("idle");
+    setMessage("");
+  }, []);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
