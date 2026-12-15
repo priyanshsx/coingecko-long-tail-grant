@@ -49,7 +49,7 @@ export const TERMS = {
   perDay:
     "Graduations each UTC day, counted from every migration transaction onchain, including tokens quoted in " +
     "something other than SOL.",
-  youngPools: "Non-graduate PumpSwap pools captured within 48 hours of creation and measured. Day 1 and the pull windows only.",
+  youngPools: "Non-graduate PumpSwap pools captured within 48 hours of creation and measured. Day 1 and the pull windows only. None were captured for pools created 11 Dec 12:16 to 13 Dec 08:38 UTC.",
 } as const;
 
 // Wallet labels as shown. "deployer" rests on the fee payer of the mint's
