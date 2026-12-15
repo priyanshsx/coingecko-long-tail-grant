@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The freeze in one command (spec 01, ADR 0006). Run it after 2026-12-14 00:00 UTC:
+# The freeze in one command (spec 01, ADR 0006). Run it after 2026-12-15 00:00 UTC:
 #
 #   tools/freeze.sh             the real freeze
 #   tools/freeze.sh --rehearse  a full run before the freeze, measured as of now;
@@ -21,7 +21,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 PY="$ROOT/.venv/bin/python"
 LOGS="$ROOT/data/probe/freeze"
-FREEZE="2026-12-14T00:00:00Z"
+FREEZE="2026-12-15T00:00:00Z"
 mkdir -p "$LOGS"
 
 rehearse=0

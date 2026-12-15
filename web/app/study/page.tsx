@@ -256,7 +256,8 @@ export default function StudyPage() {
         <SectionHead eyebrow="Comparison group"
           title={young.pools ? `Pools that did not graduate: ${int(young.pools)} pools` : "Pools that did not graduate"}
           lead={<>{young.label}. Day 1 and pull windows only{young.pools ? <>; day 1 rests on the {int(young.eligible_d1)} old
-            enough to reach it, a small group next to {int(measured)} graduates</> : null}.</>} />
+            enough to reach it, a small group next to {int(measured)} graduates</> : null}. No pools created between
+            11 Dec 12:16 and 13 Dec 08:38 UTC are included: the collector runs for that window were missed.</>} />
         {young.pools ? (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Tile k="Pools measured" v={int(young.pools)} info={TERMS.youngPools} />

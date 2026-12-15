@@ -60,7 +60,7 @@ The words below mean exactly this in code, UI copy, the README and the docs. If 
 |---|---|
 | **Sample** | The 48 graduates per venue per launch day picked for measurement (2 per UTC hour, by address hash). |
 | **Snapshot** | The frozen study outputs built at the freeze. |
-| **Freeze** | 2026-12-14 00:00 UTC. After it, the study's figures do not change. |
+| **Freeze** | 2026-12-15 00:00 UTC (moved from 2026-12-14, ADR 0006). After it, the study's figures do not change. |
 | **Manifest** | `data/processed/manifest.json`: run settings, API usage and the SHA-256 of every output file. |
 | **Study hash** | SHA-256 of the manifest, written onchain as `launchlab:v1:study:<sha256>`. |
 | **Report hash** | SHA-256 of one token report's canonical JSON, written onchain by a user as `launchlab:v1:<sha256>`. |

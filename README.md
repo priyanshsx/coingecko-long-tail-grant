@@ -8,10 +8,11 @@ Then it does the same for any token you paste: its figures at its age, as percen
 
 Every figure describes the past. Nothing here predicts anything or recommends a trade.
 
-> Status: built for the CoinGecko "Long Tail" track (Superteam Earn, December 2026). The study is frozen at 2026-12-14 00:00 UTC.
+> Status: built for the CoinGecko "Long Tail" track (Superteam Earn, December 2026). The study is frozen at 2026-12-15 00:00 UTC.
 
-- **App:** _URL added at deploy_
-- **Study hash memo:** _signature added after the freeze_ (team wallet _added after the freeze_)
+- **App:** https://coingecko-long-tail-grant.vercel.app/
+- **Study hash:** `6cce499fb7632d5031e4c9baffe4cd8b955f2f39195096bc06ecdc7819ce0190` (SHA-256 of `data/processed/manifest.json`)
+- **Study hash memo:** _signature added once sent_ (team wallet _added once sent_)
 
 ---
 
@@ -19,7 +20,7 @@ Every figure describes the past. Nothing here predicts anything or recommends a 
 
 | | |
 |---|---|
-| **Study** (`/study`) | Survival, returns, holders and pulls for 2,880 sampled graduates over 30 launch days, plus pools that did not graduate |
+| **Study** (`/study`) | Survival, returns, holders and pulls for 3,456 sampled graduates over 36 launch days (9 Nov to 14 Dec 2026), plus 276 pools that did not graduate |
 | **Token lookup** (`/token/<mint>`) | A compared card (figures and percentiles among graduates at the same age, a base rate, pull status), or a not-covered card with the reason |
 | **Wallet** (`/wallet/<address>`) | Connect or paste a wallet: a card for each of its 25 largest holdings |
 | **Blink** | Share a token card as a Solana Action; anyone can stamp the report's hash onchain with a Memo they sign |
@@ -130,7 +131,7 @@ The freeze and the deployed app each have one command:
 
 ```bash
 tools/freeze.sh --rehearse                            # the whole freeze run, as of now (outputs not for commit)
-tools/freeze.sh                                       # after 2026-12-14 00:00 UTC: lists, dataset, exports, tests, memo dry run
+tools/freeze.sh                                       # after 2026-12-15 00:00 UTC: lists, dataset, exports, tests, memo dry run
 .venv/bin/python tools/smoke.py https://<app>.vercel.app   # 20 live checks: pages, lookups, wallet, Blink, no key leaks
 ```
 
